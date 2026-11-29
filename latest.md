@@ -1,143 +1,143 @@
-# Morgen-Digest · Samstag, 28. November 2026
+# Morgen-Digest · Sonntag, 29. November 2026
 
-_Der EU-Sondergipfel zum Finanzrahmen ist ohne Einigung zu Ende gegangen, die Ukraine bietet eine Waffenruhe im Schwarzen Meer an. In Österreich rücken die steigenden Pensionszuschüsse in den Fokus, Spanien wählt am Sonntag._
+_Spanien wählt am Sonntag ein neues Parlament, in Israel verhandeln Netanjahu und Eisenkot über eine Rotation im Premiersamt. In Österreich geht es um mehr Hitzeschutz an Schulen und die Finanzierung der Gratis-Ganztagsschule._
 
 ## Innenpolitik
 
-### Pensionszuschüsse steigen bis 2031 auf 27 Milliarden Euro
+### Hitzeschutz-Paket für Schulen geht in Begutachtung
 
-Laut der neuen Pensionsprognose steigen die Ausgaben für Pensionen bis 2031 auf 77 Milliarden Euro, der Zuschuss aus dem Budget auf 27 Milliarden. Die Lage ist etwas günstiger als in der Vorjahresprognose, die eigenen Vorgaben dürfte die Regierung nach heutigem Stand aber verfehlen. Die Neos drängen auf weitere Schritte.
+Die Regierung hat eine Gesetzesänderung in Begutachtung geschickt: An Schulen soll ein früherer Unterrichtsbeginn um 7 Uhr möglich werden. Erleichterungen bei Hitze sollen nur für nicht klimafitte Schulen gelten, besonders betroffene Standorte werden priorisiert.
 
-→ [ORF](https://orf.at/stories/3449469/) · [Der Standard](https://www.derstandard.at/story/3000000351302/entspannung-oder-alarmsignal-die-neue-pensionsprognose-zeigt-beides?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41496452/27-milliarden-euro-zuschuss-ausgaben-fuer-pensionen-steigen-staerker-als-erwartet)
+→ [Der Standard](https://www.derstandard.at/story/3000000351494/hitzeschutz-paket-an-schulen-frueherer-beginn-um-7-uhr-moeglich?ref=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/innenpolitik/schulen-in-allen-laendern-profitieren-von-mehr-hitzeschutz-art-686666)
 
-### Kickl fordert von der Ukraine Rücknahme abgelehnter Asylwerber
+### Wiederkehr will Länderbeitrag für Gratis-Ganztagsschule
 
-FPÖ-Chef Herbert Kickl will, dass die EU von der Ukraine als Gegenleistung für die erhaltene Hilfe die Aufnahme abgelehnter Asylwerber verlangt. Die anderen Parteien kritisieren den Vorschlag scharf.
+Bildungsminister Wiederkehr will, dass der Bund die Finanzierung der Ganztagsschule von den bisher zuständigen Ländern übernimmt und zusätzlich mittelfristig 100 Millionen Euro jährlich bereitstellt. Dafür verlangt er einen Beitrag der Länder.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351418/asyl-kickl-fordert-von-ukraine-aufnahme-von-abgelehnten-asylwerbern?ref=rss) · [Die Presse](https://www.diepresse.com/41497761/gegenleistung-fpoe-chef-kickl-fordert-von-der-ukraine-die-aufnahme-abgelehnter-asylwerber)
+→ [Die Presse](https://www.diepresse.com/41500020/wiederkehr-will-fuer-gratis-ganztagsschule-beitrag-der-laender)
 
 ## EU
 
-### EU-Sondergipfel zum Finanzrahmen endet ohne Einigung
+### Spanien wählt: Rechtsruck und Vox-Regierungsbeteiligung möglich
 
-Der Gipfel zum EU-Budget bis 2034 wurde vorzeitig und ohne Konsens beendet; Italiens Premierin Meloni sprach von „Lichtjahren“ bis zu einer Einigung. Im Dezember muss weiterverhandelt werden, der Zeitdruck wächst. Kanzler Stocker wertete das vorzeitige Ende nicht als Reinfall.
+Bei der vorgezogenen Parlamentswahl am Sonntag gilt die konservative Opposition als Favorit. Premier Sánchez regiert seit acht Jahren; erstmals seit dem Ende der Franco-Diktatur könnte die rechtspopulistische Vox in eine Regierung eintreten.
 
-→ [ORF](https://orf.at/stories/3449431/) · [Der Standard](https://www.derstandard.at/story/3000000351313/gipfel-zu-eu-budget-vorzeitiges-ende-f252r-stocker-kein-reinfall?ref=rss) · [ZDFheute](https://www.zdfheute.de/politik/eu-haushalt-finanzrahmen-ausgaben-100.html)
+→ [ORF](https://orf.at/stories/3449564/) · [Der Standard](https://www.derstandard.at/story/3000000350816/aufgeben-ist-fuer-pedro-sanchez-keine-option?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco)
 
-### Spanien wählt: Sánchez gegen konservative PP
+### Über 1.200 Migranten erreichen Kreta und Gavdos
 
-Am Sonntag wird in Spanien das Parlament gewählt. Die konservative Volkspartei PP hat Umfragen zufolge gute Chancen, stärkste Kraft zu werden, Premier Sánchez will den Umfragen trotzen. Wohnungsnot und Migration sind zentrale Themen.
+Trotz schlechter werdender Witterung vor dem Winter sind binnen 48 Stunden mehr als 1.200 Migranten auf den griechischen Inseln angekommen. Laut Küstenwache starben zwei Menschen.
 
-→ [Tagesschau](https://www.tagesschau.de/ausland/europa/spanien-wahl-volkspartei-100.html) · [Der Standard](https://www.derstandard.at/story/3000000350589/migrationsland-spanien-einwanderer-gebraucht-aber-wohnraum-eng?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss)
+→ [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/mehr-als-1200-migranten-erreichen-kreta-und-gavdos-art-686658) · [Al Jazeera](https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss)
 
 ## Welt
 
-### Ukraine bietet Waffenruhe im Schwarzen Meer an
+### Russische und ukrainische Angriffe auf Energieanlagen fordern Tote
 
-Kiew hat Verbündeten einen Vorschlag für eine Waffenruhe im Schwarzen Meer übermittelt, um Lebensmittelexporte zu sichern. Die Ukraine wartet auf eine Antwort Russlands, das laut Kiew auch Öltransporte in das Abkommen einbeziehen will.
+Bei russischen Angriffen auf die Ukraine wurden mindestens acht Menschen getötet, auch Russland meldet Tote in besetzten Gebieten und den Abschuss von mehr als 1.200 Drohnen. Kiew beschränkt zudem die Berichterstattung über die Folgen von Angriffen auf kritische Infrastruktur.
 
-→ [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000351299/iaea-warnt-nach-stromausfall-im-atomkraftwerk-saporischschja-vor-prekaerer-sicherheitslage?ref=rss) · [Die Presse](https://www.diepresse.com/41499435/kiew-bietet-waffenruhe-im-schwarzen-meer-an) · [France 24](https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response)
+→ [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000351460/iaea-warnt-nach-stromausfall-im-atomkraftwerk-saporischschja-vor-prekaerer-sicherheitslage?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html) · [France 24](https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes)
 
-### Putin stellt neues Atom-U-Boot „Perm“ in Dienst
+### Taiwan: Kuomintang-Bürgermeister behält Taipeh
 
-Russland hat ein neues nuklear angetriebenes U-Boot mit Hyperschallwaffen präsentiert. Bis 2030 sollen fünf weitere neue Atom-U-Boote folgen. Das geschieht inmitten der Spannungen mit dem Westen.
+Bei den Kommunalwahlen setzte sich Amtsinhaber Chiang Wan-an knapp gegen den Peking-Kritiker Puma Shen durch. Die Regierungspartei DPP erzielte landesweit dennoch ihr bestes Ergebnis seit einem Jahrzehnt; China pocht weiter auf „Wiedervereinigung“.
 
-→ [Die Presse](https://www.diepresse.com/41499620/putin-praesentiert-neues-russisches-atom-u-boot-perm) · [ORF](https://orf.at/stories/3449492/) · [Al Jazeera](https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons?traffic_source=rss)
+→ [ORF](https://orf.at/stories/3449532/) · [BBC](https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss) · [The Guardian](https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china)
+
+### Gewaltsame Proteste in Albaniens Hauptstadt Tirana
+
+Bei einer Demonstration gegen die Regierung von Edi Rama warfen Protestierende Steine und Molotowcocktails auf Polizeiautos, die Polizei setzte Tränengas und Wasserwerfer ein. Mindestens elf Menschen wurden verletzt.
+
+→ [Der Standard](https://www.derstandard.at/story/3000000351506/elf-menschen-bei-ausschreitungen-in-tirana-verletzt?ref=rss) · [Die Presse](https://www.diepresse.com/41501191/polizei-setzt-bei-protesten-in-tirana-traenengas-und-wasserwerfer-ein) · [ZDFheute](https://www.zdfheute.de/politik/ausland/albanien-gewalt-regierungskritische-proteste-100.html)
 
 ## Wirtschaft
 
-### S&P stuft Ausblick für Frankreich auf „negativ“
+### DR Kongo verhängt Exportverbot für Kobalt
 
-Die Ratingagentur S&P hat den Ausblick für Frankreichs Kreditwürdigkeit von „stabil“ auf „negativ“ gesenkt. Begründet wird das mit wachsendem Budgetdruck bei schwachem Wachstum und höheren Zinsen. Das erhöht die Sorgen vor der Frankreich-Wahl.
+Der weltweit größte Kobaltproduzent will mit dem umfassenden Ausfuhrstopp höhere Preise für das für Batterien wichtige Metall durchsetzen. Das Verbot könnte die Lieferketten der Elektroindustrie belasten.
 
-→ [ORF](https://orf.at/stories/3449496/) · [France 24](https://www.france24.com/en/france/20261127-s-p-revises-france-s-outlook-from-stable-to-negative)
+→ [ORF](https://orf.at/stories/3449357/)
 
-### Deutscher Bundestag beschließt Rekordhaushalt für 2027
+### Goldpreis fällt rund 38 Prozent unter sein Allzeithoch
 
-Der Haushalt 2027 sieht Ausgaben von 556 Milliarden Euro vor, so viel wie nie, bei steigender Neuverschuldung. Die Stromsteuer sinkt für ein Jahr, eine Zuckersteuer auf Getränke kommt.
+Gold hat seit seinem Rekordhoch etwa 38 Prozent an Wert verloren, obwohl es in Krisenzeiten üblicherweise als sicherer Hafen gilt. Das ZDF beleuchtet, warum das Edelmetall diesmal nicht profitiert.
 
-→ [ORF](https://orf.at/stories/3449471/) · [Die Presse](https://www.diepresse.com/41499170/deutscher-bundestag-beschliesst-budget) · [ZDFheute](https://www.zdfheute.de/politik/deutschland/haushalt-2027-beschlossen-abstimmung-bundestag-100.html)
+→ [ZDFheute](https://www.zdfheute.de/wirtschaft/goldpreis-gold-kaufen-goldkurs-aktuell-anleger-100.html)
 
 ## Klima
 
-### Herbst in Österreich war zu warm und zu trocken
+### El Niño: Schwere Überschwemmungen in Peru und Ecuador
 
-Trotz des kräftigen Wintereinbruchs am Ende war der Herbst über weite Strecken deutlich zu warm und zu trocken. Die Schneefälle konnten die lang anhaltende Trockenheit bisher nicht mildern, Landwirte klagen über Futtermangel.
+Dutzende Menschen sind bei Hochwasser ums Leben gekommen, allein in Ecuador mindestens 34 seit August; rund 47.000 sind betroffen. Beide Länder haben den nationalen Notstand ausgerufen, Meteorologen erwarten weiteren Regen.
 
-→ [ORF](https://orf.at/stories/3449458/) · [Der Standard](https://www.derstandard.at/story/3000000351394/von-hitze-zu-frau-holle-herbst-war-zu-warm-und-zu-trocken?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000351487/el-ni241o-dutzende-tote-bei-hochwasser-in-peru-und-ecuador?ref=rss) · [Die Presse](https://www.diepresse.com/41500559/el-nino-dutzende-tote-bei-hochwasser-in-peru-und-ecuador) · [The Guardian](https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region)
 
 ## Tech/KI
 
-### Belgien stoppt Bau von Google-Rechenzentrum
+### Google muss Bau von Rechenzentrum in Belgien stoppen
 
-Belgische Behörden haben Google einen Baustopp für ein Rechenzentrum auferlegt, weil keine ordentliche Baugenehmigung vorliege. Laut Greenpeace wurde trotz laufender Berufung weitergebaut.
+Belgische Behörden haben Google angewiesen, den Bau eines KI-Rechenzentrums einzustellen, da eine Baugenehmigung fehlt. Laut Greenpeace wurde trotz laufenden Einspruchs weitergebaut; Streitpunkt ist auch der Wasserverbrauch.
 
-→ [ORF](https://orf.at/stories/3449491/) · [Der Standard](https://www.derstandard.at/story/3000000351463/belgische-beh246rden-erzwingen-baustopp-f252r-google-rechenzentrum?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits)
-
-### OpenAI klagt Apple wegen Geschäftsgeheimnissen
-
-OpenAI hat Gegenklage gegen Apple eingereicht und wirft dem Konzern vor, Geschäftsgeheimnisse gestohlen und Hardware-Zulieferer unter Druck gesetzt zu haben. Zuvor hatte Apple OpenAI verklagt, weil es Mitarbeiter abgeworben haben soll.
-
-→ [Der Standard](https://www.derstandard.at/story/3000000351467/openai-reicht-im-streit-um-ki-technologie-gegenklage-gegen-apple-ein?ref=rss) · [The Guardian](https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets) · [Al Jazeera](https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up?traffic_source=rss)
+→ [The Guardian](https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits) · [BBC](https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/google-halts-construction-of-belgian-data-centre-on-authorities-order/)
 
 ## IT-Security
 
-### Hacker dringen offenbar in US-Luftwaffen-Cloud „Cloud One“ ein
+### Britisches Arbeitsministerium bestätigt Cyberangriff
 
-Laut Reuters sind Angreifer in die zentrale Cloud-Plattform der US-Luftwaffe eingedrungen. Updates sind blockiert, der Umfang des Einbruchs ist unklar; betroffen sein könnten Personal-, Logistik- und taktische Daten.
+Das Department for Work and Pensions hat Rentenportal und Leistungsdienste vom Netz genommen und einen Cyberangriff bestätigt. Laufende Zahlungen sollen nicht betroffen sein; die Ursache wird noch untersucht.
 
-→ [heise Security](https://www.heise.de/news/Hacker-brechen-angeblich-in-Cloud-Plattform-der-US-Air-Force-ein-11541212.html) · [Der Standard](https://www.derstandard.at/story/3000000351411/insider-hacker-dringen-in-zentrale-cloud-plattform-der-us-luftwaffe-ein?ref=rss) · [Die Presse](https://www.diepresse.com/41499316/hacker-dringen-offenbar-in-zentrale-cloud-plattform-der-us-luftwaffe-ein)
+→ [The Guardian](https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services) · [BBC](https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss) · [The Guardian](https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott)
 
-### SAP räumt IT-Vorfall in Entwicklungssystemen ein
+### Gerüchte: KI könnte Grundlagen der Verschlüsselung geknackt haben
 
-SAP bestätigt einen Sicherheitsvorfall; betroffen sind Berichten zufolge Entwicklungssysteme auf der GitHub-Plattform. Mitarbeiter sollen prüfen, ob Zugangsdaten zu ändern sind. Hinweise auf Kundenschäden gibt es laut SAP bisher nicht.
+Laut Experten könnten KI-Labore Entdeckungen zu jahrzehntealten mathematischen Problemen gemacht haben, die RSA-Verfahren zugrunde liegen. Belegt ist das nicht; Fachleute sprechen von einer möglichen „Bombe“ für Banken und Behörden.
 
-→ [heise online](https://www.heise.de/news/IT-Vorfall-bei-SAP-Entwicklungssysteme-betroffen-11539973.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [The Record](https://therecord.media/sap-germany-cyberattack-github) · [Tagesschau](https://www.tagesschau.de/wirtschaft/unternehmen/sap-hacker-angriff-100.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000351471/geruechte-um-grosse-ki-entdeckung-zu-verschluesselung?ref=rss) · [The Guardian](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos) · [The Guardian](https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity)
 
-### Kritische Lücke im Linux-NFS-Server
+### Hackerangriff auf Plattform der US-Luftwaffe gemeldet
 
-Über den NFS-Server im Linux-Kernel können Angreifer ein System kompromittieren. Anwender sollen Patches einspielen oder den NFS-Server vorübergehend abschalten bzw. einschränken.
+Medienberichten zufolge haben Cyberkriminelle eine Plattform der US-Luftwaffe kompromittiert. Das Pentagon beschwichtigt und bezeichnet die betroffenen IT-Systeme als unkritisch.
 
-→ [heise Security](https://www.heise.de/news/Kritische-Luecke-in-Linux-NFS-Server-11540361.html)
+→ [Deutsche Welle](https://www.dw.com/de/pentagon-beschwichtigt-nach-bericht-über-cyberangriff-auf-us-luftwaffe/a-80083610?maca=de-rss-de-all-1119-rdf)
 
 ## Wissenschaft
 
-### KI-Beweis zur Riemannschen Vermutung wird geprüft
+### KI-Beweis der Riemannschen Vermutung beschäftigt Mathematiker
 
-Fachleute arbeiten daran, den von Levent Alpöge veröffentlichten, in Lean formulierten Beweis zu entschlüsseln. Die KI griff dabei offenbar auf historische mathematische Ideen zurück. Ob der Beweis hält, ist noch Gegenstand der Prüfung.
+Fachleute analysieren einen von Levent Alpöge veröffentlichten, in Lean formalisierten KI-Beweis der Riemannschen Vermutung. Die KI griff dabei offenbar auf historische mathematische Ideen zurück.
 
 → [Der Standard](https://www.derstandard.at/story/3000000351002/was-in-dem-monumentalen-ki-beweis-der-riemannschen-vermutung-steht?ref=rss)
 
-### KI-Ergebnis stellt Annahme zur Matrixmultiplikation infrage
+### Ägyptischer Papyrus mit antiken Flüchen entdeckt
 
-Ein KI-Ergebnis erschüttert eine alte Annahme der Informatik zur Multiplikation von Matrizen, einer der wichtigsten Rechenoperationen. Effizienz ist hier besonders wichtig.
+Ein verbrannter und durchbohrter Papyrus belegt das Ritual, bei dem die „Chaosschlange“ bespuckt, getreten und angekokelt wurde. Es ist demnach rund tausend Jahre älter als bisher angenommen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351358/ein-ki-ergebnis-erschuettert-eine-alte-annahme-der-informatik?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000351354/verbrannter-und-durchbohrter-papyrus-mit-antiken-fluechen-entdeckt?ref=rss)
 
 ## Nahost
 
-### Israelischer Angriff auf Klinik von Ärzte ohne Grenzen in Gaza
+### Netanjahu bietet Eisenkot zuerst das Premiersamt an
 
-Bei einem israelischen Angriff auf eine Klinik von Ärzte ohne Grenzen in Gaza wurden zwei Mitarbeiter getötet. Die Organisation spricht von einem direkten Treffer und fordert, die Verantwortlichen zur Rechenschaft zu ziehen.
+Vier Wochen nach der Wahl schlägt Israels geschäftsführender Premier eine Einheitsregierung mit Rotation vor, in der Oppositionsführer Eisenkot zuerst regieren soll. Beide treffen sich am Sonntag; Eisenkot hat eine Woche Zeit zur Regierungsbildung.
 
-→ [SRF](https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-aerzte-ohne-grenzen-mitarbeiter-bei-israelischem-angriff-getoetet) · [Al Jazeera](https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss) · [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic?traffic_source=rss)
+→ [ORF](https://orf.at/stories/3449562/) · [Der Standard](https://www.derstandard.at/story/3000000351509/netanjahu-bereit-eisenkot-zuerst-als-premier-dienen-zu-lassen?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
 
-### US-Militär setzt Frachter bei Iran-Blockade außer Gefecht
+### Zwei Mitarbeiter von Ärzte ohne Grenzen in Gaza getötet
 
-Das US-Militär hat im Golf von Oman ein Handelsschiff beschossen, das den Antrieb verlor. Es soll die US-Blockade iranischer Häfen durchbrochen haben; die Besatzung blieb unverletzt.
+Ein israelischer Angriff auf eine Klinik in Gaza-Stadt tötete zwei Wachleute der Organisation. Israel sagt, sie seien Hamas-Mitglieder gewesen; Ärzte ohne Grenzen und die WHO verurteilen den Angriff.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351462/us-milit228r-haben-handelsschiff-im-golf-von-oman-angegriffen?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/iran-usa-frachter-beschuss-golf-oman-100.html) · [Al Jazeera](https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000351489/nahost-zwei-196rzte-ohne-grenzen-mitarbeiter-im-gazastreifen-get246tet?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/gaza-israel-angriff-hamas-aerzte-ohne-grenzen-100.html) · [The Guardian](https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike)
 
 ## USA
 
-### Selenskyj kritisiert „seltsame“ Freundschaft von Trump und Putin
+### Demokraten: Schumer als Senatschef unter Druck
 
-Im BBC-Interview zeigt sich der ukrainische Präsident frustriert: Die USA setzten Russland in den Friedensgesprächen nicht hart genug unter Druck. Auch Kushners Aussagen zu Putin lösten in Europa Empörung aus.
+Trotz des Triumphs bei den Zwischenwahlen wackelt die Position von Chuck Schumer. Es geht um mehr Kampfeslust gegenüber Trump, aber auch um den Umgang mit Israel.
 
-→ [ORF](https://orf.at/stories/3449486/) · [BBC](https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss) · [Politico Europe](https://www.politico.eu/article/an-advocate-for-russia-jared-kushner-vladimir-putin-comments-spark-outrage-europe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+→ [Der Standard](https://www.derstandard.at/story/3000000351338/machtkampf-im-senat-warum-die-us-demokraten-ihren-wahlsieger-stuerzen-koennten?ref=rss)
 
-### Thanksgiving-Sturm: Hunderttausende weiter ohne Strom
+### Erdbeben der Stärke 5,0 erschüttert Los Angeles
 
-Starkregen und Sturmböen haben an beiden US-Küsten Flüge gestrichen und Straßen überflutet. Am Freitag waren vor allem in Pennsylvania und Nachbarstaaten noch Hunderttausende ohne Strom; die New Yorker Thanksgiving-Parade wurde erstmals verschoben.
+Das Beben verursachte leichte Schäden und Verzögerungen am Flughafen, eine Maschine brach die Landung ab. Es folgten mehr als 40 Nachbeben.
 
-→ [SRF](https://www.srf.ch/news/international/unwetter-an-thanksgiving-hunderttausende-an-us-ostkueste-ohne-strom) · [BBC](https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/usa-stuerme-thanksgiving-100.html)
+→ [ORF](https://orf.at/stories/3449558/) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html) · [The Guardian](https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake)
