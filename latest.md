@@ -1,143 +1,143 @@
-# Morgen-Digest · Sonntag, 29. November 2026
+# Morgen-Digest · Montag, 30. November 2026
 
-_Spanien wählt am Sonntag ein neues Parlament, in Israel verhandeln Netanjahu und Eisenkot über eine Rotation im Premiersamt. In Österreich geht es um mehr Hitzeschutz an Schulen und die Finanzierung der Gratis-Ganztagsschule._
+_Spanien rückt nach der Parlamentswahl klar nach rechts: PP und Vox haben eine Mehrheit. International bleiben Hormuz, die Gaza-Stabilisierungstruppe und Israels Regierungsbildung im Fokus; Estland schließt seine Grenze zu Russland._
 
 ## Innenpolitik
 
-### Hitzeschutz-Paket für Schulen geht in Begutachtung
+### Thomas Schmid sagt im Wolf-Prozess als Zeuge aus
 
-Die Regierung hat eine Gesetzesänderung in Begutachtung geschickt: An Schulen soll ein früherer Unterrichtsbeginn um 7 Uhr möglich werden. Erleichterungen bei Hitze sollen nur für nicht klimafitte Schulen gelten, besonders betroffene Standorte werden priorisiert.
+Am Landesgericht Wiener Neustadt wird am Montag der frühere Generalsekretär im Finanzministerium, Thomas Schmid, im Korruptionsprozess gegen den Angeklagten Wolf befragt. Seine Aussage gilt als wichtiger Teil des Verfahrens.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351494/hitzeschutz-paket-an-schulen-frueherer-beginn-um-7-uhr-moeglich?ref=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/innenpolitik/schulen-in-allen-laendern-profitieren-von-mehr-hitzeschutz-art-686666)
+→ [Salzburger Nachrichten 🔒](https://www.sn.at/politik/innenpolitik/thomas-schmid-sagt-als-zeuge-im-wolf-prozess-aus-art-686779)
 
-### Wiederkehr will Länderbeitrag für Gratis-Ganztagsschule
+### SPÖ fordert Verschärfung nach Fall mit K.-o.-Tropfen
 
-Bildungsminister Wiederkehr will, dass der Bund die Finanzierung der Ganztagsschule von den bisher zuständigen Ländern übernimmt und zusätzlich mittelfristig 100 Millionen Euro jährlich bereitstellt. Dafür verlangt er einen Beitrag der Länder.
+Nach einer Vergewaltigung nach Betäubung mit K.-o.-Tropfen am Rande eines Konzerts in der Wiener Stadthalle fordert die SPÖ einen beschränkten Zugang zu den betreffenden Substanzen. Sie will damit eine Gesetzesverschärfung erreichen.
 
-→ [Die Presse](https://www.diepresse.com/41500020/wiederkehr-will-fuer-gratis-ganztagsschule-beitrag-der-laender)
+→ [ORF](https://orf.at/stories/3449593/) · [Der Standard](https://www.derstandard.at/story/3000000351560/vergewaltigung-mit-ko-tropfen-sp214-f252r-gesetzesversch228rfung?ref=rss)
 
 ## EU
 
-### Spanien wählt: Rechtsruck und Vox-Regierungsbeteiligung möglich
+### Spanien wählt rechts: PP und Vox erreichen Mehrheit
 
-Bei der vorgezogenen Parlamentswahl am Sonntag gilt die konservative Opposition als Favorit. Premier Sánchez regiert seit acht Jahren; erstmals seit dem Ende der Franco-Diktatur könnte die rechtspopulistische Vox in eine Regierung eintreten.
+Bei der Parlamentswahl kommen die konservative Volkspartei von Alberto Núñez Feijóo und die rechtsradikale Vox laut Auszählung auf rund 187 Sitze, die Mehrheit liegt bei 176. Premier Pedro Sánchez gestand die Niederlage ein; erstmals seit der Rückkehr zur Demokratie könnte Vox an einer Regierung beteiligt sein, was auch für die EU-Politik Gewicht hat.
 
-→ [ORF](https://orf.at/stories/3449564/) · [Der Standard](https://www.derstandard.at/story/3000000350816/aufgeben-ist-fuer-pedro-sanchez-keine-option?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco)
+→ [ORF](https://orf.at/stories/3449620/) · [Der Standard](https://www.derstandard.at/story/3000000351668/spanien-entschied-sich-fuer-die-rechtswende?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html)
 
-### Über 1.200 Migranten erreichen Kreta und Gavdos
+### EU zwingt Temu zu ehrlichen Preisen
 
-Trotz schlechter werdender Witterung vor dem Winter sind binnen 48 Stunden mehr als 1.200 Migranten auf den griechischen Inseln angekommen. Laut Küstenwache starben zwei Menschen.
+Die chinesische Plattform Temu muss falsche Rabatte, Glücksräder und Fake-Bewertungen streichen. Bei Verstößen drohen empfindliche Umsatzstrafen.
 
-→ [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/mehr-als-1200-migranten-erreichen-kreta-und-gavdos-art-686658) · [Al Jazeera](https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000351557/auf-wiederschaun-gluecksrad-die-eu-zwingt-temu-zu-echten-preisen?ref=rss)
 
 ## Welt
 
-### Russische und ukrainische Angriffe auf Energieanlagen fordern Tote
+### Estland schließt Grenze zu Russland für mindestens sechs Monate
 
-Bei russischen Angriffen auf die Ukraine wurden mindestens acht Menschen getötet, auch Russland meldet Tote in besetzten Gebieten und den Abschuss von mehr als 1.200 Drohnen. Kiew beschränkt zudem die Berichterstattung über die Folgen von Angriffen auf kritische Infrastruktur.
+Estland ließ am Montag die letzten Reisenden nach Russland passieren und riegelt die Grenze danach für mindestens ein halbes Jahr ab. Anlass ist ein vereitelter Brandanschlag, hinter dem ein mutmaßlicher Sabotageplan vermutet wird.
 
-→ [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000351460/iaea-warnt-nach-stromausfall-im-atomkraftwerk-saporischschja-vor-prekaerer-sicherheitslage?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html) · [France 24](https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes)
+→ [France 24](https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot)
 
-### Taiwan: Kuomintang-Bürgermeister behält Taipeh
+### Duterte-Prozess vor dem Strafgerichtshof beginnt
 
-Bei den Kommunalwahlen setzte sich Amtsinhaber Chiang Wan-an knapp gegen den Peking-Kritiker Puma Shen durch. Die Regierungspartei DPP erzielte landesweit dennoch ihr bestes Ergebnis seit einem Jahrzehnt; China pocht weiter auf „Wiedervereinigung“.
+Der frühere philippinische Präsident Rodrigo Duterte muss sich vor dem Internationalen Strafgerichtshof wegen mutmaßlicher Verbrechen gegen die Menschlichkeit verantworten. Im Zentrum steht sein blutiger „Krieg gegen die Drogen“, bei dem Tausende Menschen starben.
 
-→ [ORF](https://orf.at/stories/3449532/) · [BBC](https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss) · [The Guardian](https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china)
+→ [ORF](https://orf.at/stories/3449602/) · [Tagesschau](https://www.tagesschau.de/ausland/europa/duterte-prozess-internationaler-strafgerichtshof-100.html) · [The Guardian](https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs)
 
-### Gewaltsame Proteste in Albaniens Hauptstadt Tirana
+### Ebola-Ausbruch im Kongo fordert über 6.000 Tote
 
-Bei einer Demonstration gegen die Regierung von Edi Rama warfen Protestierende Steine und Molotowcocktails auf Polizeiautos, die Polizei setzte Tränengas und Wasserwerfer ein. Mindestens elf Menschen wurden verletzt.
+Seit Beginn des schwersten je verzeichneten Ausbruchs vor gut sechs Monaten sind in der Demokratischen Republik Kongo laut offiziellen Zahlen 6.025 Menschen an Ebola gestorben.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351506/elf-menschen-bei-ausschreitungen-in-tirana-verletzt?ref=rss) · [Die Presse](https://www.diepresse.com/41501191/polizei-setzt-bei-protesten-in-tirana-traenengas-und-wasserwerfer-ein) · [ZDFheute](https://www.zdfheute.de/politik/ausland/albanien-gewalt-regierungskritische-proteste-100.html)
+→ [France 24](https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak)
 
 ## Wirtschaft
 
-### DR Kongo verhängt Exportverbot für Kobalt
+### Handels-KV: Verhärtete Fronten vor vierter Runde
 
-Der weltweit größte Kobaltproduzent will mit dem umfassenden Ausfuhrstopp höhere Preise für das für Batterien wichtige Metall durchsetzen. Das Verbot könnte die Lieferketten der Elektroindustrie belasten.
+Am Montag geht die Kollektivvertragsverhandlung für den Handel in die vierte Runde. Das Angebot der Arbeitgeber und die Forderungen der Gewerkschaft liegen weiterhin weit auseinander.
 
-→ [ORF](https://orf.at/stories/3449357/)
+→ [Salzburger Nachrichten 🔒](https://www.sn.at/wirtschaft/oesterreich/verhaertete-fronten-vor-vierter-handels-kv-verhandlungsrunde-art-686781)
 
-### Goldpreis fällt rund 38 Prozent unter sein Allzeithoch
+### KI-Boom löst neuen Chipmangel bei Autobauern aus
 
-Gold hat seit seinem Rekordhoch etwa 38 Prozent an Wert verloren, obwohl es in Krisenzeiten üblicherweise als sicherer Hafen gilt. Das ZDF beleuchtet, warum das Edelmetall diesmal nicht profitiert.
+Bei Stellantis standen in Italien bereits Werke wegen fehlender Halbleiter still, auch BMW meldet Produktionsausfälle. Die Autoindustrie ist damit das jüngste Opfer der hohen Chipnachfrage durch KI.
 
-→ [ZDFheute](https://www.zdfheute.de/wirtschaft/goldpreis-gold-kaufen-goldkurs-aktuell-anleger-100.html)
+→ [Die Presse 🔒](https://www.diepresse.com/41474634/ki-boom-der-naechste-chipmangel-trifft-die-autobauer)
 
 ## Klima
 
-### El Niño: Schwere Überschwemmungen in Peru und Ecuador
+### Kleines E-Auto über zehn Jahre rund 10.000 Euro günstiger
 
-Dutzende Menschen sind bei Hochwasser ums Leben gekommen, allein in Ecuador mindestens 34 seit August; rund 47.000 sind betroffen. Beide Länder haben den nationalen Notstand ausgerufen, Meteorologen erwarten weiteren Regen.
+Eine Kostenrechnung im Auftrag des Mobilitätsministeriums zeigt, dass ein kleines E-Auto über zehn Jahre etwa 10.000 Euro billiger kommt als ein Verbrenner. Das stützt die Debatte um den Umstieg auf Elektromobilität.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351487/el-ni241o-dutzende-tote-bei-hochwasser-in-peru-und-ecuador?ref=rss) · [Die Presse](https://www.diepresse.com/41500559/el-nino-dutzende-tote-bei-hochwasser-in-peru-und-ecuador) · [The Guardian](https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region)
+→ [Der Standard](https://www.derstandard.at/story/3000000351436/um-wieviel-ein-e-auto-in-zehn-jahren-guenstiger-ist-als-ein-verbrenner?ref=rss) · [Die Presse](https://www.diepresse.com/41505890/kleines-e-auto-ueber-zehn-jahre-um-10000-euro-billiger-als-verbrenner)
 
 ## Tech/KI
 
-### Google muss Bau von Rechenzentrum in Belgien stoppen
+### Smart Glasses werden an Schulen verboten
 
-Belgische Behörden haben Google angewiesen, den Bau eines KI-Rechenzentrums einzustellen, da eine Baugenehmigung fehlt. Laut Greenpeace wurde trotz laufenden Einspruchs weitergebaut; Streitpunkt ist auch der Wasserverbrauch.
+Bildungsminister Christoph Wiederkehr kündigte eine Verordnung an, nach der Smart Glasses ab dem Sommersemester 2027 an Schulen verboten sind. Medizinische Sehhilfen sind ausgenommen.
 
-→ [The Guardian](https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits) · [BBC](https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/google-halts-construction-of-belgian-data-centre-on-authorities-order/)
+→ [Der Standard](https://www.derstandard.at/story/3000000351537/smart-glasses-werden-ab-sommersemester-an-schulen-verboten?ref=rss)
+
+### Google stoppt Bau eines Rechenzentrums in Belgien
+
+Google hat den Bau eines Rechenzentrums in Belgien gestoppt, nachdem der Vorwurf einer „schweren Straftat“ im Raum steht. Eine ordentliche Baugenehmigung soll demnach nicht vorliegen.
+
+→ [Der Standard](https://www.derstandard.at/story/3000000351567/google-stoppt-bau-von-rechenzentrum-in-belgien?ref=rss)
 
 ## IT-Security
 
-### Britisches Arbeitsministerium bestätigt Cyberangriff
+### Hackerangriff auf britisches Arbeitsministerium DWP
 
-Das Department for Work and Pensions hat Rentenportal und Leistungsdienste vom Netz genommen und einen Cyberangriff bestätigt. Laufende Zahlungen sollen nicht betroffen sein; die Ursache wird noch untersucht.
+Nach einem Cyberangriff auf das Department for Work and Pensions können Millionen Menschen weiterhin Dienste nicht nutzen. Ministerin Lucy Powell warnt vor weiteren Angriffen und wollte nicht spekulieren, ob Russland dahintersteckt.
 
-→ [The Guardian](https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services) · [BBC](https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss) · [The Guardian](https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott)
+→ [The Guardian](https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack)
 
-### Gerüchte: KI könnte Grundlagen der Verschlüsselung geknackt haben
+### Ausfall bei handyticket.de legt Fahrkarten-Apps lahm
 
-Laut Experten könnten KI-Labore Entdeckungen zu jahrzehntealten mathematischen Problemen gemacht haben, die RSA-Verfahren zugrunde liegen. Belegt ist das nicht; Fachleute sprechen von einer möglichen „Bombe“ für Banken und Behörden.
+Seit einigen Tagen zeigen viele Fahrkarten-Apps gebuchte Tickets nicht an. Ursache ist offenbar ein Ausfall beim Dienstleister handyticket.de.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351471/geruechte-um-grosse-ki-entdeckung-zu-verschluesselung?ref=rss) · [The Guardian](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos) · [The Guardian](https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity)
-
-### Hackerangriff auf Plattform der US-Luftwaffe gemeldet
-
-Medienberichten zufolge haben Cyberkriminelle eine Plattform der US-Luftwaffe kompromittiert. Das Pentagon beschwichtigt und bezeichnet die betroffenen IT-Systeme als unkritisch.
-
-→ [Deutsche Welle](https://www.dw.com/de/pentagon-beschwichtigt-nach-bericht-über-cyberangriff-auf-us-luftwaffe/a-80083610?maca=de-rss-de-all-1119-rdf)
+→ [heise online](https://www.heise.de/news/handyticket-de-ausgefallen-zahlreiche-Fahrkarten-Apps-gestoert-11541650.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
 
 ## Wissenschaft
 
-### KI-Beweis der Riemannschen Vermutung beschäftigt Mathematiker
+### Erster ausländischer Astronaut von Chinas Raumstation zurück
 
-Fachleute analysieren einen von Levent Alpöge veröffentlichten, in Lean formalisierten KI-Beweis der Riemannschen Vermutung. Die KI griff dabei offenbar auf historische mathematische Ideen zurück.
+Der Pakistaner Muhammad Zeeshan Ali ist als erster Nicht-Chinese nach einer Mission auf der Station Tiangong wohlbehalten auf der Erde gelandet, gemeinsam mit zwei chinesischen Astronauten.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351002/was-in-dem-monumentalen-ki-beweis-der-riemannschen-vermutung-steht?ref=rss)
-
-### Ägyptischer Papyrus mit antiken Flüchen entdeckt
-
-Ein verbrannter und durchbohrter Papyrus belegt das Ritual, bei dem die „Chaosschlange“ bespuckt, getreten und angekokelt wurde. Es ist demnach rund tausend Jahre älter als bisher angenommen.
-
-→ [Der Standard](https://www.derstandard.at/story/3000000351354/verbrannter-und-durchbohrter-papyrus-mit-antiken-fluechen-entdeckt?ref=rss)
+→ [Die Presse](https://www.diepresse.com/41505893/erster-auslaendischer-astronaut-kehrt-von-chinas-raumstation-zurueck) · [France 24](https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station)
 
 ## Nahost
 
-### Netanjahu bietet Eisenkot zuerst das Premiersamt an
+### Netanjahu und Eisenkot ohne Einigung bei Regierungsbildung
 
-Vier Wochen nach der Wahl schlägt Israels geschäftsführender Premier eine Einheitsregierung mit Rotation vor, in der Oppositionsführer Eisenkot zuerst regieren soll. Beide treffen sich am Sonntag; Eisenkot hat eine Woche Zeit zur Regierungsbildung.
+Das Spitzentreffen zwischen Premier Benjamin Netanjahu und Oppositionschef Gadi Eisenkot endete ohne Ergebnis. Netanjahu bot Eisenkot in einer Rotation den Vortritt im Amt an, dieser spielt eine Einheitsregierung aber herunter.
 
-→ [ORF](https://orf.at/stories/3449562/) · [Der Standard](https://www.derstandard.at/story/3000000351509/netanjahu-bereit-eisenkot-zuerst-als-premier-dienen-zu-lassen?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
+→ [ORF](https://orf.at/stories/3449609/) · [Der Standard](https://www.derstandard.at/story/3000000351531/eisenkot-trifft-netanyahu-zu-gespr228ch-252ber-einheitsregierung?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html)
 
-### Zwei Mitarbeiter von Ärzte ohne Grenzen in Gaza getötet
+### Israel billigt Entsendung einer Stabilisierungstruppe nach Gaza
 
-Ein israelischer Angriff auf eine Klinik in Gaza-Stadt tötete zwei Wachleute der Organisation. Israel sagt, sie seien Hamas-Mitglieder gewesen; Ärzte ohne Grenzen und die WHO verurteilen den Angriff.
+Das israelische Kabinett hat unter US-Druck einer ersten, pilotartigen Entsendung der internationalen Stabilisierungstruppe in den Gazastreifen zugestimmt. Sie soll die Waffenruhe absichern und die Hamas entwaffnen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351489/nahost-zwei-196rzte-ohne-grenzen-mitarbeiter-im-gazastreifen-get246tet?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/gaza-israel-angriff-hamas-aerzte-ohne-grenzen-100.html) · [The Guardian](https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike)
+→ [Tagesschau](https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html) · [Al Jazeera](https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss)
+
+### Hormuz: USA zerstören iranische Drohne, Streit um Starlink
+
+Das US-Militär will in der Meerenge von Hormuz eine iranische Seedrohne zerstört haben, die Spannungen nehmen zu. Zudem berichtet die Washington Post, der Iran habe Starlink bei Angriffen auf US-Truppen genutzt; SpaceX bestreitet das als falsch.
+
+→ [Die Presse](https://www.diepresse.com/41505892/us-militaer-zerstoert-mutmassliche-iranische-seedrohne-in-hormuz) · [ORF](https://orf.at/stories/3449588/) · [Al Jazeera](https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss)
 
 ## USA
 
-### Demokraten: Schumer als Senatschef unter Druck
+### Erdbeben der Stärke 7,5 bei Alaska löst Tsunami-Warnung aus
 
-Trotz des Triumphs bei den Zwischenwahlen wackelt die Position von Chuck Schumer. Es geht um mehr Kampfeslust gegenüber Trump, aber auch um den Umgang mit Israel.
+Ein Seebeben westlich der Aleuten in rund 31 Kilometern Tiefe führte zu einer Tsunami-Warnung für die Region.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351338/machtkampf-im-senat-warum-die-us-demokraten-ihren-wahlsieger-stuerzen-koennten?ref=rss)
+→ [Die Presse](https://www.diepresse.com/41505891/tsunami-warnung-nach-erdbeben-der-staerke-7-5-in-der-naehe-von-alaska) · [Salzburger Nachrichten 🔒](https://www.sn.at/panorama/international/schweres-erdbeben-nahe-des-us-staats-alaska-art-686789)
 
-### Erdbeben der Stärke 5,0 erschüttert Los Angeles
+### US-Behörden schließen United Fidelity Bank
 
-Das Beben verursachte leichte Schäden und Verzögerungen am Flughafen, eine Maschine brach die Landung ab. Es folgten mehr als 40 Nachbeben.
+Die Aufsicht hat die United Fidelity Bank wegen eines „unsicheren oder unsoliden“ Zustands geschlossen. Es ist der größte Bankenzusammenbruch in den USA seit 2024.
 
-→ [ORF](https://orf.at/stories/3449558/) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html) · [The Guardian](https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake)
+→ [The Guardian](https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized)

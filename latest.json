@@ -1,36 +1,36 @@
 {
- "date": "2026-11-29",
- "title": "Morgen-Digest · Sonntag, 29. November 2026",
- "generated": "2026-11-29T06:06+01:00",
- "intro": "Spanien wählt am Sonntag ein neues Parlament, in Israel verhandeln Netanjahu und Eisenkot über eine Rotation im Premiersamt. In Österreich geht es um mehr Hitzeschutz an Schulen und die Finanzierung der Gratis-Ganztagsschule.",
+ "date": "2026-11-30",
+ "title": "Morgen-Digest · Montag, 30. November 2026",
+ "generated": "2026-11-30T06:07+01:00",
+ "intro": "Spanien rückt nach der Parlamentswahl klar nach rechts: PP und Vox haben eine Mehrheit. International bleiben Hormuz, die Gaza-Stabilisierungstruppe und Israels Regierungsbildung im Fokus; Estland schließt seine Grenze zu Russland.",
  "topics": [
   {
    "name": "Innenpolitik",
    "items": [
     {
-     "id": "2026-11-29-01",
-     "title": "Hitzeschutz-Paket für Schulen geht in Begutachtung",
-     "summary": "Die Regierung hat eine Gesetzesänderung in Begutachtung geschickt: An Schulen soll ein früherer Unterrichtsbeginn um 7 Uhr möglich werden. Erleichterungen bei Hitze sollen nur für nicht klimafitte Schulen gelten, besonders betroffene Standorte werden priorisiert.",
+     "id": "2026-11-30-01",
+     "title": "Thomas Schmid sagt im Wolf-Prozess als Zeuge aus",
+     "summary": "Am Landesgericht Wiener Neustadt wird am Montag der frühere Generalsekretär im Finanzministerium, Thomas Schmid, im Korruptionsprozess gegen den Angeklagten Wolf befragt. Seine Aussage gilt als wichtiger Teil des Verfahrens.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000351494/hitzeschutz-paket-an-schulen-frueherer-beginn-um-7-uhr-moeglich?ref=rss"
-      },
-      {
        "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/politik/innenpolitik/schulen-in-allen-laendern-profitieren-von-mehr-hitzeschutz-art-686666",
+       "url": "https://www.sn.at/politik/innenpolitik/thomas-schmid-sagt-als-zeuge-im-wolf-prozess-aus-art-686779",
        "paywall": true
       }
      ]
     },
     {
-     "id": "2026-11-29-02",
-     "title": "Wiederkehr will Länderbeitrag für Gratis-Ganztagsschule",
-     "summary": "Bildungsminister Wiederkehr will, dass der Bund die Finanzierung der Ganztagsschule von den bisher zuständigen Ländern übernimmt und zusätzlich mittelfristig 100 Millionen Euro jährlich bereitstellt. Dafür verlangt er einen Beitrag der Länder.",
+     "id": "2026-11-30-02",
+     "title": "SPÖ fordert Verschärfung nach Fall mit K.-o.-Tropfen",
+     "summary": "Nach einer Vergewaltigung nach Betäubung mit K.-o.-Tropfen am Rande eines Konzerts in der Wiener Stadthalle fordert die SPÖ einen beschränkten Zugang zu den betreffenden Substanzen. Sie will damit eine Gesetzesverschärfung erreichen.",
      "sources": [
       {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41500020/wiederkehr-will-fuer-gratis-ganztagsschule-beitrag-der-laender"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3449593/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000351560/vergewaltigung-mit-ko-tropfen-sp214-f252r-gesetzesversch228rfung?ref=rss"
       }
      ]
     }
@@ -40,37 +40,32 @@
    "name": "EU",
    "items": [
     {
-     "id": "2026-11-29-03",
-     "title": "Spanien wählt: Rechtsruck und Vox-Regierungsbeteiligung möglich",
-     "summary": "Bei der vorgezogenen Parlamentswahl am Sonntag gilt die konservative Opposition als Favorit. Premier Sánchez regiert seit acht Jahren; erstmals seit dem Ende der Franco-Diktatur könnte die rechtspopulistische Vox in eine Regierung eintreten.",
+     "id": "2026-11-30-03",
+     "title": "Spanien wählt rechts: PP und Vox erreichen Mehrheit",
+     "summary": "Bei der Parlamentswahl kommen die konservative Volkspartei von Alberto Núñez Feijóo und die rechtsradikale Vox laut Auszählung auf rund 187 Sitze, die Mehrheit liegt bei 176. Premier Pedro Sánchez gestand die Niederlage ein; erstmals seit der Rückkehr zur Demokratie könnte Vox an einer Regierung beteiligt sein, was auch für die EU-Politik Gewicht hat.",
      "sources": [
       {
        "name": "ORF",
-       "url": "https://orf.at/stories/3449564/"
+       "url": "https://orf.at/stories/3449620/"
       },
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000350816/aufgeben-ist-fuer-pedro-sanchez-keine-option?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000351668/spanien-entschied-sich-fuer-die-rechtswende?ref=rss"
       },
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html"
       }
      ]
     },
     {
-     "id": "2026-11-29-04",
-     "title": "Über 1.200 Migranten erreichen Kreta und Gavdos",
-     "summary": "Trotz schlechter werdender Witterung vor dem Winter sind binnen 48 Stunden mehr als 1.200 Migranten auf den griechischen Inseln angekommen. Laut Küstenwache starben zwei Menschen.",
+     "id": "2026-11-30-04",
+     "title": "EU zwingt Temu zu ehrlichen Preisen",
+     "summary": "Die chinesische Plattform Temu muss falsche Rabatte, Glücksräder und Fake-Bewertungen streichen. Bei Verstößen drohen empfindliche Umsatzstrafen.",
      "sources": [
       {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/politik/weltpolitik/mehr-als-1200-migranten-erreichen-kreta-und-gavdos-art-686658",
-       "paywall": true
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000351557/auf-wiederschaun-gluecksrad-die-eu-zwingt-temu-zu-echten-preisen?ref=rss"
       }
      ]
     }
@@ -80,59 +75,43 @@
    "name": "Welt",
    "items": [
     {
-     "id": "2026-11-29-05",
-     "title": "Russische und ukrainische Angriffe auf Energieanlagen fordern Tote",
-     "summary": "Bei russischen Angriffen auf die Ukraine wurden mindestens acht Menschen getötet, auch Russland meldet Tote in besetzten Gebieten und den Abschuss von mehr als 1.200 Drohnen. Kiew beschränkt zudem die Berichterstattung über die Folgen von Angriffen auf kritische Infrastruktur.",
+     "id": "2026-11-30-05",
+     "title": "Estland schließt Grenze zu Russland für mindestens sechs Monate",
+     "summary": "Estland ließ am Montag die letzten Reisenden nach Russland passieren und riegelt die Grenze danach für mindestens ein halbes Jahr ab. Anlass ist ein vereitelter Brandanschlag, hinter dem ein mutmaßlicher Sabotageplan vermutet wird.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/jetzt/livebericht/3000000351460/iaea-warnt-nach-stromausfall-im-atomkraftwerk-saporischschja-vor-prekaerer-sicherheitslage?ref=rss"
-      },
-      {
-       "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html"
-      },
-      {
        "name": "France 24",
-       "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes"
+       "url": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot"
       }
      ]
     },
     {
-     "id": "2026-11-29-06",
-     "title": "Taiwan: Kuomintang-Bürgermeister behält Taipeh",
-     "summary": "Bei den Kommunalwahlen setzte sich Amtsinhaber Chiang Wan-an knapp gegen den Peking-Kritiker Puma Shen durch. Die Regierungspartei DPP erzielte landesweit dennoch ihr bestes Ergebnis seit einem Jahrzehnt; China pocht weiter auf „Wiedervereinigung“.",
+     "id": "2026-11-30-06",
+     "title": "Duterte-Prozess vor dem Strafgerichtshof beginnt",
+     "summary": "Der frühere philippinische Präsident Rodrigo Duterte muss sich vor dem Internationalen Strafgerichtshof wegen mutmaßlicher Verbrechen gegen die Menschlichkeit verantworten. Im Zentrum steht sein blutiger „Krieg gegen die Drogen“, bei dem Tausende Menschen starben.",
      "sources": [
       {
        "name": "ORF",
-       "url": "https://orf.at/stories/3449532/"
+       "url": "https://orf.at/stories/3449602/"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/duterte-prozess-internationaler-strafgerichtshof-100.html"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+       "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
       }
      ]
     },
     {
-     "id": "2026-11-29-07",
-     "title": "Gewaltsame Proteste in Albaniens Hauptstadt Tirana",
-     "summary": "Bei einer Demonstration gegen die Regierung von Edi Rama warfen Protestierende Steine und Molotowcocktails auf Polizeiautos, die Polizei setzte Tränengas und Wasserwerfer ein. Mindestens elf Menschen wurden verletzt.",
+     "id": "2026-11-30-07",
+     "title": "Ebola-Ausbruch im Kongo fordert über 6.000 Tote",
+     "summary": "Seit Beginn des schwersten je verzeichneten Ausbruchs vor gut sechs Monaten sind in der Demokratischen Republik Kongo laut offiziellen Zahlen 6.025 Menschen an Ebola gestorben.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000351506/elf-menschen-bei-ausschreitungen-in-tirana-verletzt?ref=rss"
-      },
-      {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41501191/polizei-setzt-bei-protesten-in-tirana-traenengas-und-wasserwerfer-ein"
-      },
-      {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/politik/ausland/albanien-gewalt-regierungskritische-proteste-100.html"
+       "name": "France 24",
+       "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak"
       }
      ]
     }
@@ -142,24 +121,26 @@
    "name": "Wirtschaft",
    "items": [
     {
-     "id": "2026-11-29-08",
-     "title": "DR Kongo verhängt Exportverbot für Kobalt",
-     "summary": "Der weltweit größte Kobaltproduzent will mit dem umfassenden Ausfuhrstopp höhere Preise für das für Batterien wichtige Metall durchsetzen. Das Verbot könnte die Lieferketten der Elektroindustrie belasten.",
+     "id": "2026-11-30-08",
+     "title": "Handels-KV: Verhärtete Fronten vor vierter Runde",
+     "summary": "Am Montag geht die Kollektivvertragsverhandlung für den Handel in die vierte Runde. Das Angebot der Arbeitgeber und die Forderungen der Gewerkschaft liegen weiterhin weit auseinander.",
      "sources": [
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3449357/"
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/wirtschaft/oesterreich/verhaertete-fronten-vor-vierter-handels-kv-verhandlungsrunde-art-686781",
+       "paywall": true
       }
      ]
     },
     {
-     "id": "2026-11-29-09",
-     "title": "Goldpreis fällt rund 38 Prozent unter sein Allzeithoch",
-     "summary": "Gold hat seit seinem Rekordhoch etwa 38 Prozent an Wert verloren, obwohl es in Krisenzeiten üblicherweise als sicherer Hafen gilt. Das ZDF beleuchtet, warum das Edelmetall diesmal nicht profitiert.",
+     "id": "2026-11-30-09",
+     "title": "KI-Boom löst neuen Chipmangel bei Autobauern aus",
+     "summary": "Bei Stellantis standen in Italien bereits Werke wegen fehlender Halbleiter still, auch BMW meldet Produktionsausfälle. Die Autoindustrie ist damit das jüngste Opfer der hohen Chipnachfrage durch KI.",
      "sources": [
       {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/wirtschaft/goldpreis-gold-kaufen-goldkurs-aktuell-anleger-100.html"
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41474634/ki-boom-der-naechste-chipmangel-trifft-die-autobauer",
+       "paywall": true
       }
      ]
     }
@@ -169,21 +150,17 @@
    "name": "Klima",
    "items": [
     {
-     "id": "2026-11-29-10",
-     "title": "El Niño: Schwere Überschwemmungen in Peru und Ecuador",
-     "summary": "Dutzende Menschen sind bei Hochwasser ums Leben gekommen, allein in Ecuador mindestens 34 seit August; rund 47.000 sind betroffen. Beide Länder haben den nationalen Notstand ausgerufen, Meteorologen erwarten weiteren Regen.",
+     "id": "2026-11-30-10",
+     "title": "Kleines E-Auto über zehn Jahre rund 10.000 Euro günstiger",
+     "summary": "Eine Kostenrechnung im Auftrag des Mobilitätsministeriums zeigt, dass ein kleines E-Auto über zehn Jahre etwa 10.000 Euro billiger kommt als ein Verbrenner. Das stützt die Debatte um den Umstieg auf Elektromobilität.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000351487/el-ni241o-dutzende-tote-bei-hochwasser-in-peru-und-ecuador?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000351436/um-wieviel-ein-e-auto-in-zehn-jahren-guenstiger-ist-als-ein-verbrenner?ref=rss"
       },
       {
        "name": "Die Presse",
-       "url": "https://www.diepresse.com/41500559/el-nino-dutzende-tote-bei-hochwasser-in-peru-und-ecuador"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
+       "url": "https://www.diepresse.com/41505890/kleines-e-auto-ueber-zehn-jahre-um-10000-euro-billiger-als-verbrenner"
       }
      ]
     }
@@ -193,21 +170,24 @@
    "name": "Tech/KI",
    "items": [
     {
-     "id": "2026-11-29-11",
-     "title": "Google muss Bau von Rechenzentrum in Belgien stoppen",
-     "summary": "Belgische Behörden haben Google angewiesen, den Bau eines KI-Rechenzentrums einzustellen, da eine Baugenehmigung fehlt. Laut Greenpeace wurde trotz laufenden Einspruchs weitergebaut; Streitpunkt ist auch der Wasserverbrauch.",
+     "id": "2026-11-30-11",
+     "title": "Smart Glasses werden an Schulen verboten",
+     "summary": "Bildungsminister Christoph Wiederkehr kündigte eine Verordnung an, nach der Smart Glasses ab dem Sommersemester 2027 an Schulen verboten sind. Medizinische Sehhilfen sind ausgenommen.",
      "sources": [
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits"
-      },
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000351537/smart-glasses-werden-ab-sommersemester-an-schulen-verboten?ref=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-11-30-12",
+     "title": "Google stoppt Bau eines Rechenzentrums in Belgien",
+     "summary": "Google hat den Bau eines Rechenzentrums in Belgien gestoppt, nachdem der Vorwurf einer „schweren Straftat“ im Raum steht. Eine ordentliche Baugenehmigung soll demnach nicht vorliegen.",
+     "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Rapporteur (ex-Euractiv)",
-       "url": "https://www.rapporteur.com/news/google-halts-construction-of-belgian-data-centre-on-authorities-order/"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000351567/google-stoppt-bau-von-rechenzentrum-in-belgien?ref=rss"
       }
      ]
     }
@@ -217,51 +197,24 @@
    "name": "IT-Security",
    "items": [
     {
-     "id": "2026-11-29-12",
-     "title": "Britisches Arbeitsministerium bestätigt Cyberangriff",
-     "summary": "Das Department for Work and Pensions hat Rentenportal und Leistungsdienste vom Netz genommen und einen Cyberangriff bestätigt. Laufende Zahlungen sollen nicht betroffen sein; die Ursache wird noch untersucht.",
+     "id": "2026-11-30-13",
+     "title": "Hackerangriff auf britisches Arbeitsministerium DWP",
+     "summary": "Nach einem Cyberangriff auf das Department for Work and Pensions können Millionen Menschen weiterhin Dienste nicht nutzen. Ministerin Lucy Powell warnt vor weiteren Angriffen und wollte nicht spekulieren, ob Russland dahintersteckt.",
      "sources": [
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott"
+       "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
       }
      ]
     },
     {
-     "id": "2026-11-29-13",
-     "title": "Gerüchte: KI könnte Grundlagen der Verschlüsselung geknackt haben",
-     "summary": "Laut Experten könnten KI-Labore Entdeckungen zu jahrzehntealten mathematischen Problemen gemacht haben, die RSA-Verfahren zugrunde liegen. Belegt ist das nicht; Fachleute sprechen von einer möglichen „Bombe“ für Banken und Behörden.",
+     "id": "2026-11-30-14",
+     "title": "Ausfall bei handyticket.de legt Fahrkarten-Apps lahm",
+     "summary": "Seit einigen Tagen zeigen viele Fahrkarten-Apps gebuchte Tickets nicht an. Ursache ist offenbar ein Ausfall beim Dienstleister handyticket.de.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000351471/geruechte-um-grosse-ki-entdeckung-zu-verschluesselung?ref=rss"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity"
-      }
-     ]
-    },
-    {
-     "id": "2026-11-29-14",
-     "title": "Hackerangriff auf Plattform der US-Luftwaffe gemeldet",
-     "summary": "Medienberichten zufolge haben Cyberkriminelle eine Plattform der US-Luftwaffe kompromittiert. Das Pentagon beschwichtigt und bezeichnet die betroffenen IT-Systeme als unkritisch.",
-     "sources": [
-      {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/pentagon-beschwichtigt-nach-bericht-über-cyberangriff-auf-us-luftwaffe/a-80083610?maca=de-rss-de-all-1119-rdf"
+       "name": "heise online",
+       "url": "https://www.heise.de/news/handyticket-de-ausgefallen-zahlreiche-Fahrkarten-Apps-gestoert-11541650.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
       }
      ]
     }
@@ -271,24 +224,17 @@
    "name": "Wissenschaft",
    "items": [
     {
-     "id": "2026-11-29-15",
-     "title": "KI-Beweis der Riemannschen Vermutung beschäftigt Mathematiker",
-     "summary": "Fachleute analysieren einen von Levent Alpöge veröffentlichten, in Lean formalisierten KI-Beweis der Riemannschen Vermutung. Die KI griff dabei offenbar auf historische mathematische Ideen zurück.",
+     "id": "2026-11-30-15",
+     "title": "Erster ausländischer Astronaut von Chinas Raumstation zurück",
+     "summary": "Der Pakistaner Muhammad Zeeshan Ali ist als erster Nicht-Chinese nach einer Mission auf der Station Tiangong wohlbehalten auf der Erde gelandet, gemeinsam mit zwei chinesischen Astronauten.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000351002/was-in-dem-monumentalen-ki-beweis-der-riemannschen-vermutung-steht?ref=rss"
-      }
-     ]
-    },
-    {
-     "id": "2026-11-29-16",
-     "title": "Ägyptischer Papyrus mit antiken Flüchen entdeckt",
-     "summary": "Ein verbrannter und durchbohrter Papyrus belegt das Ritual, bei dem die „Chaosschlange“ bespuckt, getreten und angekokelt wurde. Es ist demnach rund tausend Jahre älter als bisher angenommen.",
-     "sources": [
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41505893/erster-auslaendischer-astronaut-kehrt-von-chinas-raumstation-zurueck"
+      },
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000351354/verbrannter-und-durchbohrter-papyrus-mit-antiken-fluechen-entdeckt?ref=rss"
+       "name": "France 24",
+       "url": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station"
       }
      ]
     }
@@ -298,40 +244,55 @@
    "name": "Nahost",
    "items": [
     {
-     "id": "2026-11-29-17",
-     "title": "Netanjahu bietet Eisenkot zuerst das Premiersamt an",
-     "summary": "Vier Wochen nach der Wahl schlägt Israels geschäftsführender Premier eine Einheitsregierung mit Rotation vor, in der Oppositionsführer Eisenkot zuerst regieren soll. Beide treffen sich am Sonntag; Eisenkot hat eine Woche Zeit zur Regierungsbildung.",
+     "id": "2026-11-30-16",
+     "title": "Netanjahu und Eisenkot ohne Einigung bei Regierungsbildung",
+     "summary": "Das Spitzentreffen zwischen Premier Benjamin Netanjahu und Oppositionschef Gadi Eisenkot endete ohne Ergebnis. Netanjahu bot Eisenkot in einer Rotation den Vortritt im Amt an, dieser spielt eine Einheitsregierung aber herunter.",
      "sources": [
       {
        "name": "ORF",
-       "url": "https://orf.at/stories/3449562/"
+       "url": "https://orf.at/stories/3449609/"
       },
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000351509/netanjahu-bereit-eisenkot-zuerst-als-premier-dienen-zu-lassen?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000351531/eisenkot-trifft-netanyahu-zu-gespr228ch-252ber-einheitsregierung?ref=rss"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html"
       }
      ]
     },
     {
-     "id": "2026-11-29-18",
-     "title": "Zwei Mitarbeiter von Ärzte ohne Grenzen in Gaza getötet",
-     "summary": "Ein israelischer Angriff auf eine Klinik in Gaza-Stadt tötete zwei Wachleute der Organisation. Israel sagt, sie seien Hamas-Mitglieder gewesen; Ärzte ohne Grenzen und die WHO verurteilen den Angriff.",
+     "id": "2026-11-30-17",
+     "title": "Israel billigt Entsendung einer Stabilisierungstruppe nach Gaza",
+     "summary": "Das israelische Kabinett hat unter US-Druck einer ersten, pilotartigen Entsendung der internationalen Stabilisierungstruppe in den Gazastreifen zugestimmt. Sie soll die Waffenruhe absichern und die Hamas entwaffnen.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000351489/nahost-zwei-196rzte-ohne-grenzen-mitarbeiter-im-gazastreifen-get246tet?ref=rss"
-      },
-      {
        "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/ausland/asien/gaza-israel-angriff-hamas-aerzte-ohne-grenzen-100.html"
+       "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html"
       },
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-11-30-18",
+     "title": "Hormuz: USA zerstören iranische Drohne, Streit um Starlink",
+     "summary": "Das US-Militär will in der Meerenge von Hormuz eine iranische Seedrohne zerstört haben, die Spannungen nehmen zu. Zudem berichtet die Washington Post, der Iran habe Starlink bei Angriffen auf US-Truppen genutzt; SpaceX bestreitet das als falsch.",
+     "sources": [
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41505892/us-militaer-zerstoert-mutmassliche-iranische-seedrohne-in-hormuz"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3449588/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss"
       }
      ]
     }
@@ -341,32 +302,29 @@
    "name": "USA",
    "items": [
     {
-     "id": "2026-11-29-19",
-     "title": "Demokraten: Schumer als Senatschef unter Druck",
-     "summary": "Trotz des Triumphs bei den Zwischenwahlen wackelt die Position von Chuck Schumer. Es geht um mehr Kampfeslust gegenüber Trump, aber auch um den Umgang mit Israel.",
+     "id": "2026-11-30-19",
+     "title": "Erdbeben der Stärke 7,5 bei Alaska löst Tsunami-Warnung aus",
+     "summary": "Ein Seebeben westlich der Aleuten in rund 31 Kilometern Tiefe führte zu einer Tsunami-Warnung für die Region.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000351338/machtkampf-im-senat-warum-die-us-demokraten-ihren-wahlsieger-stuerzen-koennten?ref=rss"
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41505891/tsunami-warnung-nach-erdbeben-der-staerke-7-5-in-der-naehe-von-alaska"
+      },
+      {
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/panorama/international/schweres-erdbeben-nahe-des-us-staats-alaska-art-686789",
+       "paywall": true
       }
      ]
     },
     {
-     "id": "2026-11-29-20",
-     "title": "Erdbeben der Stärke 5,0 erschüttert Los Angeles",
-     "summary": "Das Beben verursachte leichte Schäden und Verzögerungen am Flughafen, eine Maschine brach die Landung ab. Es folgten mehr als 40 Nachbeben.",
+     "id": "2026-11-30-20",
+     "title": "US-Behörden schließen United Fidelity Bank",
+     "summary": "Die Aufsicht hat die United Fidelity Bank wegen eines „unsicheren oder unsoliden“ Zustands geschlossen. Es ist der größte Bankenzusammenbruch in den USA seit 2024.",
      "sources": [
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3449558/"
-      },
-      {
-       "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html"
-      },
-      {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake"
+       "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized"
       }
      ]
     }
