@@ -1,36 +1,64 @@
 {
- "date": "2026-11-30",
- "title": "Morgen-Digest · Montag, 30. November 2026",
- "generated": "2026-11-30T06:07+01:00",
- "intro": "Spanien rückt nach der Parlamentswahl klar nach rechts: PP und Vox haben eine Mehrheit. International bleiben Hormuz, die Gaza-Stabilisierungstruppe und Israels Regierungsbildung im Fokus; Estland schließt seine Grenze zu Russland.",
+ "date": "2026-12-01",
+ "title": "Morgen-Digest · Dienstag, 1. Dezember 2026",
+ "generated": "2026-12-01T06:06+01:00",
+ "intro": "Im Handel beginnen nach der ergebnislosen vierten KV-Runde Warnstreiks, Spanien steuert nach dem Wahlsieg von PP und Vox auf einen Rechtsruck zu. International sorgen Estlands Grenzschließung zu Russland und Anthropics Verschlüsselungs-Durchbruch samt Modellverzögerung für Aufmerksamkeit.",
  "topics": [
   {
    "name": "Innenpolitik",
    "items": [
     {
-     "id": "2026-11-30-01",
-     "title": "Thomas Schmid sagt im Wolf-Prozess als Zeuge aus",
-     "summary": "Am Landesgericht Wiener Neustadt wird am Montag der frühere Generalsekretär im Finanzministerium, Thomas Schmid, im Korruptionsprozess gegen den Angeklagten Wolf befragt. Seine Aussage gilt als wichtiger Teil des Verfahrens.",
+     "id": "2026-12-01-01",
+     "title": "Handels-KV: Warnstreiks nach ergebnisloser vierter Runde",
+     "summary": "Die vierte Verhandlungsrunde für die rund 420.000 Handelsangestellten und 19.000 Lehrlinge blieb nach sechs Stunden ohne Ergebnis, die Positionen von Gewerkschaft und Arbeitgebern liegen weit auseinander. Nun gibt es Warnstreiks; Medien berichten zugleich von einer möglichen Annäherung.",
      "sources": [
       {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/politik/innenpolitik/thomas-schmid-sagt-als-zeuge-im-wolf-prozess-aus-art-686779",
+       "name": "ORF",
+       "url": "https://orf.at/stories/3449722/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000351789/handels-kv-vierte-verhandlungsrunde-gestartet?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41506426/warnstreiks-im-handel-millionenschaden-fuer-geschaefte-droht",
        "paywall": true
       }
      ]
     },
     {
-     "id": "2026-11-30-02",
-     "title": "SPÖ fordert Verschärfung nach Fall mit K.-o.-Tropfen",
-     "summary": "Nach einer Vergewaltigung nach Betäubung mit K.-o.-Tropfen am Rande eines Konzerts in der Wiener Stadthalle fordert die SPÖ einen beschränkten Zugang zu den betreffenden Substanzen. Sie will damit eine Gesetzesverschärfung erreichen.",
+     "id": "2026-12-01-02",
+     "title": "Spritpreisbremse wird nur in Mini-Variante verlängert",
+     "summary": "Die Koalition hat sich geeinigt, die Mineralölsteuer im Dezember um 1,5 Cent je Liter zu senken. Die Begrenzung der Margen für Konzerne läuft dagegen aus.",
      "sources": [
       {
        "name": "ORF",
-       "url": "https://orf.at/stories/3449593/"
+       "url": "https://orf.at/stories/3449708/"
       },
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000351560/vergewaltigung-mit-ko-tropfen-sp214-f252r-gesetzesversch228rfung?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000351811/1spritpreisbremse-wird-nur-noch-in-mini-variante-weitergefuehrt?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41510964/regierung-lockert-spritpreisbremse"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-01-03",
+     "title": "Gewaltschutzgipfel: Regierung plant schärfere Gesetze gegen digitale Gewalt",
+     "summary": "Fünf Regierungsmitglieder kündigten Maßnahmen gegen Deepfakes, K.-o.-Tropfen und Missbrauch von Smartbrillen an. Ein entsprechendes Paket soll noch vor Jahresende beschlossen werden.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000351812/deepfakes-k-o-tropfen-smartbrillen-was-die-regierung-gegen-digitale-gewalt-plant?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41506469/es-darf-niemand-angst-haben-muessen-nach-der-arbeit-noch-auf-das-handy-zu-schauen",
+       "paywall": true
       }
      ]
     }
@@ -40,32 +68,21 @@
    "name": "EU",
    "items": [
     {
-     "id": "2026-11-30-03",
-     "title": "Spanien wählt rechts: PP und Vox erreichen Mehrheit",
-     "summary": "Bei der Parlamentswahl kommen die konservative Volkspartei von Alberto Núñez Feijóo und die rechtsradikale Vox laut Auszählung auf rund 187 Sitze, die Mehrheit liegt bei 176. Premier Pedro Sánchez gestand die Niederlage ein; erstmals seit der Rückkehr zur Demokratie könnte Vox an einer Regierung beteiligt sein, was auch für die EU-Politik Gewicht hat.",
-     "sources": [
-      {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3449620/"
-      },
-      {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000351668/spanien-entschied-sich-fuer-die-rechtswende?ref=rss"
-      },
-      {
-       "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html"
-      }
-     ]
-    },
-    {
-     "id": "2026-11-30-04",
-     "title": "EU zwingt Temu zu ehrlichen Preisen",
-     "summary": "Die chinesische Plattform Temu muss falsche Rabatte, Glücksräder und Fake-Bewertungen streichen. Bei Verstößen drohen empfindliche Umsatzstrafen.",
+     "id": "2026-12-01-04",
+     "title": "EU warnt USA vor Zwangsmaßnahmen gegen Chipausrüster",
+     "summary": "Die USA wollen Verbündete wie die Niederlande zu Exportbeschränkungen für Chipausrüstung nach China verpflichten, was vor allem ASML betreffen würde. EU-Handelskommissar Šefčovič äußerte ernsthafte Bedenken: Kontrollen zwischen Verbündeten müssten vereinbart, nicht auferlegt werden.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000351557/auf-wiederschaun-gluecksrad-die-eu-zwingt-temu-zu-echten-preisen?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000351875/eu-warnt-usa-vor-zwangsma223nahmen-gegen-chipausr252ster?ref=rss"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china"
+      },
+      {
+       "name": "Rapporteur (ex-Euractiv)",
+       "url": "https://www.rapporteur.com/news/brussels-warns-us-against-curbing-eu-chipmaking-exports-to-china/"
       }
      ]
     }
@@ -75,43 +92,60 @@
    "name": "Welt",
    "items": [
     {
-     "id": "2026-11-30-05",
-     "title": "Estland schließt Grenze zu Russland für mindestens sechs Monate",
-     "summary": "Estland ließ am Montag die letzten Reisenden nach Russland passieren und riegelt die Grenze danach für mindestens ein halbes Jahr ab. Anlass ist ein vereitelter Brandanschlag, hinter dem ein mutmaßlicher Sabotageplan vermutet wird.",
+     "id": "2026-12-01-05",
+     "title": "Spanien: Rechtes Lager gewinnt Wahl, Sánchez tritt als Parteichef zurück",
+     "summary": "Die konservative PP unter Alberto Núñez Feijóo kann mit der rechtsextremen Vox eine Mehrheit bilden. Pedro Sánchez legt nach acht Jahren den Vorsitz der Sozialisten zurück. Vox würde erstmals seit Jahrzehnten an einer Regierung beteiligt; Streitpunkte dürften Migration und „Remigration“ sein.",
      "sources": [
       {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000351780/sanchez-tritt-nach-wahlniederlage-als-parteichef-der-spanischen-sozialisten-zurueck?ref=rss"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000351682/der-konservative-verwalter-feij243o-triumphiert?ref=rss"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "id": "2026-11-30-06",
-     "title": "Duterte-Prozess vor dem Strafgerichtshof beginnt",
-     "summary": "Der frühere philippinische Präsident Rodrigo Duterte muss sich vor dem Internationalen Strafgerichtshof wegen mutmaßlicher Verbrechen gegen die Menschlichkeit verantworten. Im Zentrum steht sein blutiger „Krieg gegen die Drogen“, bei dem Tausende Menschen starben.",
+     "id": "2026-12-01-06",
+     "title": "Estland schließt alle Grenzübergänge zu Russland",
+     "summary": "Nach Anschlägen hat Estland seine fünf Übergänge für Fußgänger und Autos geschlossen, vorerst für mindestens sechs Monate. Reisende müssen über Lettland oder per Flug ausweichen; Russland bedauert den Schritt.",
      "sources": [
       {
        "name": "ORF",
-       "url": "https://orf.at/stories/3449602/"
+       "url": "https://orf.at/stories/3449715/"
       },
       {
        "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/ausland/europa/duterte-prozess-internationaler-strafgerichtshof-100.html"
+       "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html"
       },
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
+       "name": "SRF",
+       "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-estland-schliesst-alle-grenzuebergaenge-nach-russland"
       }
      ]
     },
     {
-     "id": "2026-11-30-07",
-     "title": "Ebola-Ausbruch im Kongo fordert über 6.000 Tote",
-     "summary": "Seit Beginn des schwersten je verzeichneten Ausbruchs vor gut sechs Monaten sind in der Demokratischen Republik Kongo laut offiziellen Zahlen 6.025 Menschen an Ebola gestorben.",
+     "id": "2026-12-01-07",
+     "title": "Sarkozy-Berufung gescheitert: Fünf Jahre Haft bestätigt",
+     "summary": "Ein Pariser Berufungsgericht bestätigte die Verurteilung des Ex-Präsidenten wegen Bandenbildung im Zusammenhang mit Wahlkampfgeldern aus Libyen. Sarkozy bleibt vorerst frei und will vor das höchste Gericht ziehen.",
      "sources": [
       {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3449695/"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41510238/sarkozy-scheitert-mit-berufung-gericht-verurteilt-frankreichs-ex-praesidenten-zu-fuenf-jahren-haft",
+       "paywall": true
+      },
+      {
        "name": "France 24",
-       "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak"
+       "url": "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court"
       }
      ]
     }
@@ -121,21 +155,28 @@
    "name": "Wirtschaft",
    "items": [
     {
-     "id": "2026-11-30-08",
-     "title": "Handels-KV: Verhärtete Fronten vor vierter Runde",
-     "summary": "Am Montag geht die Kollektivvertragsverhandlung für den Handel in die vierte Runde. Das Angebot der Arbeitgeber und die Forderungen der Gewerkschaft liegen weiterhin weit auseinander.",
+     "id": "2026-12-01-08",
+     "title": "Nvidia-Chef Huang muss vor dem US-Kongress aussagen",
+     "summary": "Jensen Huang wird wegen mutmaßlich illegal nach China gelangter KI-Chips von mehreren Ausschüssen befragt. Zugleich warnt die US-Regierung Unternehmen vor erhöhten Risiken im China-Geschäft.",
      "sources": [
       {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/wirtschaft/oesterreich/verhaertete-fronten-vor-vierter-handels-kv-verhandlungsrunde-art-686781",
-       "paywall": true
+       "name": "ORF",
+       "url": "https://orf.at/stories/3449740/"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks"
       }
      ]
     },
     {
-     "id": "2026-11-30-09",
-     "title": "KI-Boom löst neuen Chipmangel bei Autobauern aus",
-     "summary": "Bei Stellantis standen in Italien bereits Werke wegen fehlender Halbleiter still, auch BMW meldet Produktionsausfälle. Die Autoindustrie ist damit das jüngste Opfer der hohen Chipnachfrage durch KI.",
+     "id": "2026-12-01-09",
+     "title": "KI-Boom verursacht Chipmangel bei Autobauern",
+     "summary": "Bei Stellantis standen in Italien bereits Werke wegen fehlender Halbleiter still, auch BMW meldet Produktionsausfälle. Die Autoindustrie wird damit zum jüngsten Opfer der KI-Nachfrage nach Chips.",
      "sources": [
       {
        "name": "Die Presse",
@@ -147,47 +188,24 @@
    ]
   },
   {
-   "name": "Klima",
-   "items": [
-    {
-     "id": "2026-11-30-10",
-     "title": "Kleines E-Auto über zehn Jahre rund 10.000 Euro günstiger",
-     "summary": "Eine Kostenrechnung im Auftrag des Mobilitätsministeriums zeigt, dass ein kleines E-Auto über zehn Jahre etwa 10.000 Euro billiger kommt als ein Verbrenner. Das stützt die Debatte um den Umstieg auf Elektromobilität.",
-     "sources": [
-      {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000351436/um-wieviel-ein-e-auto-in-zehn-jahren-guenstiger-ist-als-ein-verbrenner?ref=rss"
-      },
-      {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41505890/kleines-e-auto-ueber-zehn-jahre-um-10000-euro-billiger-als-verbrenner"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "name": "Tech/KI",
    "items": [
     {
-     "id": "2026-11-30-11",
-     "title": "Smart Glasses werden an Schulen verboten",
-     "summary": "Bildungsminister Christoph Wiederkehr kündigte eine Verordnung an, nach der Smart Glasses ab dem Sommersemester 2027 an Schulen verboten sind. Medizinische Sehhilfen sind ausgenommen.",
+     "id": "2026-12-01-10",
+     "title": "Anthropic verzögert nächstes KI-Modell um mindestens sechs Wochen",
+     "summary": "Das Unternehmen begründet den Schritt mit Sicherheitsbedenken, insbesondere der „Selbstverbesserung“ von Modellen, und führt eine 14-tägige Wartefrist als „Tempolimit“ ein. Zugleich fordert es Regeln, die der US-Regierung das Stoppen übermächtiger Modelle erlauben.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000351537/smart-glasses-werden-ab-sommersemester-an-schulen-verboten?ref=rss"
-      }
-     ]
-    },
-    {
-     "id": "2026-11-30-12",
-     "title": "Google stoppt Bau eines Rechenzentrums in Belgien",
-     "summary": "Google hat den Bau eines Rechenzentrums in Belgien gestoppt, nachdem der Vorwurf einer „schweren Straftat“ im Raum steht. Eine ordentliche Baugenehmigung soll demnach nicht vorliegen.",
-     "sources": [
+       "name": "ORF",
+       "url": "https://orf.at/stories/3449720/"
+      },
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000351567/google-stoppt-bau-von-rechenzentrum-in-belgien?ref=rss"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss"
+      },
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
       }
      ]
     }
@@ -197,24 +215,51 @@
    "name": "IT-Security",
    "items": [
     {
-     "id": "2026-11-30-13",
-     "title": "Hackerangriff auf britisches Arbeitsministerium DWP",
-     "summary": "Nach einem Cyberangriff auf das Department for Work and Pensions können Millionen Menschen weiterhin Dienste nicht nutzen. Ministerin Lucy Powell warnt vor weiteren Angriffen und wollte nicht spekulieren, ob Russland dahintersteckt.",
+     "id": "2026-12-01-11",
+     "title": "KI findet theoretischen Angriff auf Post-Quanten-Verschlüsselung",
+     "summary": "Anthropic meldet einen Ansatz, mit dem sich ein Verfahren der fortgeschrittenen Datenverschlüsselung theoretisch knacken lässt; eine praktische Bedrohung bestehe nicht. Ein neues Expertengremium (Cryptography Incident Review Group) soll die Ergebnisse bewerten.",
      "sources": [
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/wirtschaft/unternehmen/anthropic-schwachstellen-verschluesselung-kuenstliche-intelligenz-100.html"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss"
+      },
+      {
+       "name": "heise Security",
+       "url": "https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html"
       }
      ]
     },
     {
-     "id": "2026-11-30-14",
-     "title": "Ausfall bei handyticket.de legt Fahrkarten-Apps lahm",
-     "summary": "Seit einigen Tagen zeigen viele Fahrkarten-Apps gebuchte Tickets nicht an. Ursache ist offenbar ein Ausfall beim Dienstleister handyticket.de.",
+     "id": "2026-12-01-12",
+     "title": "KI-gestützte Hacks: DWP in Großbritannien und Behörden in Kanada betroffen",
+     "summary": "Premier Burnham bestätigte, dass der Angriff auf die IT des Arbeits- und Rentenministeriums per KI ermöglicht wurde; die Online-Systeme sind seit Tagen offline. Kanada warnt, dass nach KI-gestützten Einbrüchen öffentliche Websites vorübergehend abgeschaltet werden könnten.",
      "sources": [
       {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/handyticket-de-ausgefallen-zahlreiche-Fahrkarten-Apps-gestoert-11541650.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-01-13",
+     "title": "Wireshark 4.6.10 schließt Dutzende Sicherheitslücken",
+     "summary": "Mehrere Schwachstellen im Netzwerkanalyse-Tool erlauben Angriffe. Die Brotli-Lücke wird laut heise bereits andernorts ausgenutzt; ein Update auf 4.6.10 ist ratsam.",
+     "sources": [
+      {
+       "name": "heise Security",
+       "url": "https://www.heise.de/news/Dutzende-Sicherheitsprobleme-in-Wireshark-4-6-10-geloest-11542058.html"
       }
      ]
     }
@@ -224,17 +269,24 @@
    "name": "Wissenschaft",
    "items": [
     {
-     "id": "2026-11-30-15",
-     "title": "Erster ausländischer Astronaut von Chinas Raumstation zurück",
-     "summary": "Der Pakistaner Muhammad Zeeshan Ali ist als erster Nicht-Chinese nach einer Mission auf der Station Tiangong wohlbehalten auf der Erde gelandet, gemeinsam mit zwei chinesischen Astronauten.",
+     "id": "2026-12-01-14",
+     "title": "Webb entdeckt Hinweise auf zwei verschmelzende Schwarze Löcher",
+     "summary": "In einer staubreichen Galaxie fand das Weltraumteleskop Anzeichen für zwei supermassive Schwarze Löcher kurz vor ihrer Kollision.",
      "sources": [
       {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41505893/erster-auslaendischer-astronaut-kehrt-von-chinas-raumstation-zurueck"
-      },
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000351704/webb-findet-hinweis-auf-todestanz-zweier-riesiger-schwarzer-loecher?ref=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-01-15",
+     "title": "Esa wirbt für eigenes europäisches Astronautenprogramm",
+     "summary": "Die Raumfahrtagentur will Astronauten künftig im Alleingang ins All bringen. Eine Entscheidung über den Kurswechsel könnte Mitte Dezember fallen.",
+     "sources": [
       {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000351718/historischer-moment-europa-will-im-alleingang-astronauten-ins-all-bringen?ref=rss"
       }
      ]
     }
@@ -244,55 +296,40 @@
    "name": "Nahost",
    "items": [
     {
-     "id": "2026-11-30-16",
-     "title": "Netanjahu und Eisenkot ohne Einigung bei Regierungsbildung",
-     "summary": "Das Spitzentreffen zwischen Premier Benjamin Netanjahu und Oppositionschef Gadi Eisenkot endete ohne Ergebnis. Netanjahu bot Eisenkot in einer Rotation den Vortritt im Amt an, dieser spielt eine Einheitsregierung aber herunter.",
+     "id": "2026-12-01-16",
+     "title": "Israel billigt Gaza-Stabilisierungstruppe",
+     "summary": "Israel stimmte dem Einsatz der internationalen Truppe unter US-Kommando zu; eine erste Entsendung ist genehmigt. Sie soll die Waffenruhe sichern und die Hamas entwaffnen, Vertreter des Board of Peace informierten Präsident Trump.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000351678/israel-billigt-entsendung-einer-internationalen-friedenstruppe-nach-gaza?ref=rss"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120?maca=de-rss-de-all-1119-rdf"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-01-17",
+     "title": "Israel beantragt erstmals Todesstrafe für Palästinenser",
+     "summary": "Dem Beschuldigten wird die Tötung eines jüdischen Siedlers vorgeworfen. Es ist der erste Fall seit Inkrafttreten des umstrittenen Todesstrafengesetzes.",
      "sources": [
       {
        "name": "ORF",
-       "url": "https://orf.at/stories/3449609/"
+       "url": "https://orf.at/stories/3449734/"
       },
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000351531/eisenkot-trifft-netanyahu-zu-gespr228ch-252ber-einheitsregierung?ref=rss"
-      },
-      {
-       "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html"
-      }
-     ]
-    },
-    {
-     "id": "2026-11-30-17",
-     "title": "Israel billigt Entsendung einer Stabilisierungstruppe nach Gaza",
-     "summary": "Das israelische Kabinett hat unter US-Druck einer ersten, pilotartigen Entsendung der internationalen Stabilisierungstruppe in den Gazastreifen zugestimmt. Sie soll die Waffenruhe absichern und die Hamas entwaffnen.",
-     "sources": [
-      {
-       "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html"
+       "url": "https://www.derstandard.at/story/3000000351878/israel-beantragt-erstmals-todesstrafe-f252r-pal228stinenser?ref=rss"
       },
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
-      }
-     ]
-    },
-    {
-     "id": "2026-11-30-18",
-     "title": "Hormuz: USA zerstören iranische Drohne, Streit um Starlink",
-     "summary": "Das US-Militär will in der Meerenge von Hormuz eine iranische Seedrohne zerstört haben, die Spannungen nehmen zu. Zudem berichtet die Washington Post, der Iran habe Starlink bei Angriffen auf US-Truppen genutzt; SpaceX bestreitet das als falsch.",
-     "sources": [
-      {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41505892/us-militaer-zerstoert-mutmassliche-iranische-seedrohne-in-hormuz"
-      },
-      {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3449588/"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss"
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss"
       }
      ]
     }
@@ -302,29 +339,40 @@
    "name": "USA",
    "items": [
     {
-     "id": "2026-11-30-19",
-     "title": "Erdbeben der Stärke 7,5 bei Alaska löst Tsunami-Warnung aus",
-     "summary": "Ein Seebeben westlich der Aleuten in rund 31 Kilometern Tiefe führte zu einer Tsunami-Warnung für die Region.",
+     "id": "2026-12-01-18",
+     "title": "Gericht stoppt vorerst Hinrichtung des Fort-Hood-Attentäters",
+     "summary": "Ein Bundesrichter in Kansas setzte die für Donnerstag geplante Erschießung von Nidal Hasan aus, der 2009 13 Menschen tötete. Die Regierung will Berufung einlegen.",
      "sources": [
       {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41505891/tsunami-warnung-nach-erdbeben-der-staerke-7-5-in-der-naehe-von-alaska"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000351887/gericht-stoppt-vorerst-milit228rhinrichtung-in-texas?ref=rss"
       },
       {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/panorama/international/schweres-erdbeben-nahe-des-us-staats-alaska-art-686789",
-       "paywall": true
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "id": "2026-11-30-20",
-     "title": "US-Behörden schließen United Fidelity Bank",
-     "summary": "Die Aufsicht hat die United Fidelity Bank wegen eines „unsicheren oder unsoliden“ Zustands geschlossen. Es ist der größte Bankenzusammenbruch in den USA seit 2024.",
+     "id": "2026-12-01-19",
+     "title": "Senatsdemokraten wählen neuen Fraktionschef",
+     "summary": "Chuck Schumer tritt gegen den progressiven Herausforderer Chris Van Hollen an, der unter anderem das Filibuster reformieren will.",
      "sources": [
       {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000351882/us-demokraten-w228hlen-k252nftigen-mehrheitsf252hrer-im-senat?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41511064/us-demokraten-waehlen-neuen-mehrheitsfuehrer-im-senat"
+      },
+      {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized"
+       "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates"
       }
      ]
     }
