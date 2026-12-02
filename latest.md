@@ -1,135 +1,137 @@
-# Morgen-Digest · Dienstag, 1. Dezember 2026
+# Morgen-Digest · Mittwoch, 2. Dezember 2026
 
-_Im Handel beginnen nach der ergebnislosen vierten KV-Runde Warnstreiks, Spanien steuert nach dem Wahlsieg von PP und Vox auf einen Rechtsruck zu. International sorgen Estlands Grenzschließung zu Russland und Anthropics Verschlüsselungs-Durchbruch samt Modellverzögerung für Aufmerksamkeit._
+_Die Regierung einigt sich auf die Rettung des Insolvenzentgeltfonds, im Handel beginnen die Warnstreiks, und Russland greift die Ukraine erneut massiv an. International sorgen der Tod von Warren Buffett, die Anhörung von Nvidia-Chef Jensen Huang und die Angriffe radikaler Siedler auf Kirchen im Westjordanland für Schlagzeilen._
 
 ## Innenpolitik
 
-### Handels-KV: Warnstreiks nach ergebnisloser vierter Runde
+### Koalition einigt sich auf Rettung des Insolvenzentgeltfonds
 
-Die vierte Verhandlungsrunde für die rund 420.000 Handelsangestellten und 19.000 Lehrlinge blieb nach sechs Stunden ohne Ergebnis, die Positionen von Gewerkschaft und Arbeitgebern liegen weit auseinander. Nun gibt es Warnstreiks; Medien berichten zugleich von einer möglichen Annäherung.
+ÖVP, SPÖ und NEOS haben sich nach monatelangen Verhandlungen auf eine höhere Dotierung des Insolvenzentgeltfonds geeinigt. Vorgesehen sind höhere Arbeitgeberbeiträge und ein einmaliger staatlicher Zuschuss von 25 Millionen Euro. Kritiker bemängeln, dass dadurch die Lohnnebenkosten doch steigen.
 
-→ [ORF](https://orf.at/stories/3449722/) · [Der Standard](https://www.derstandard.at/story/3000000351789/handels-kv-vierte-verhandlungsrunde-gestartet?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41506426/warnstreiks-im-handel-millionenschaden-fuer-geschaefte-droht)
+→ [ORF](https://orf.at/stories/3449827/) · [Die Presse](https://www.diepresse.com/41513571/regierung-einigt-sich-auf-millionenpaket-fuer-insolvenzfonds) · [Der Standard](https://www.derstandard.at/story/3000000351966/der-pleitefonds-war-fast-selbst-pleite-nun-schickt-die-regierung-eine-halbe-milliarde-im-kreis-um-ihn-zu-retten?ref=rss)
 
-### Spritpreisbremse wird nur in Mini-Variante verlängert
+### Reformpartnerschaft: Länder geben Kompetenzen ab, Streitpunkte bleiben
 
-Die Koalition hat sich geeinigt, die Mineralölsteuer im Dezember um 1,5 Cent je Liter zu senken. Die Begrenzung der Margen für Konzerne läuft dagegen aus.
+Bund, Länder und Gemeinden wollen ihre Zuständigkeiten in Bereichen wie Gesundheit, Bildung und Energie besser aufteilen. Vor dem finalen Treffen am Montag sind aber zentrale Fragen offen, etwa bei der Bildungsfinanzierung. Eine große Gesundheitsreform ist laut Beteiligten kaum in Sicht.
 
-→ [ORF](https://orf.at/stories/3449708/) · [Der Standard](https://www.derstandard.at/story/3000000351811/1spritpreisbremse-wird-nur-noch-in-mini-variante-weitergefuehrt?ref=rss) · [Die Presse](https://www.diepresse.com/41510964/regierung-lockert-spritpreisbremse)
+→ [Der Standard](https://www.derstandard.at/story/3000000351848/die-republik-entwirrt-sich-laender-geben-kompetenzen-ab?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41511202/reformpartnerschaft-grosse-gesundheitsreform-kaum-in-sicht-bildungsfinanzierung-offen)
 
-### Gewaltschutzgipfel: Regierung plant schärfere Gesetze gegen digitale Gewalt
+### Erste Warnstreiks im Handel nach gescheiterten KV-Verhandlungen
 
-Fünf Regierungsmitglieder kündigten Maßnahmen gegen Deepfakes, K.-o.-Tropfen und Missbrauch von Smartbrillen an. Ein entsprechendes Paket soll noch vor Jahresende beschlossen werden.
+Nach der gescheiterten vierten Verhandlungsrunde ruft die Gewerkschaft GPA von 2. bis 4. Dezember österreichweit zu Warnstreiks in etlichen Betrieben auf. Den Anfang machen mehrstündige Arbeitsniederlegungen in Supermärkten und großen Ketten in Eisenstadt.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351812/deepfakes-k-o-tropfen-smartbrillen-was-die-regierung-gegen-digitale-gewalt-plant?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41506469/es-darf-niemand-angst-haben-muessen-nach-der-arbeit-noch-auf-das-handy-zu-schauen)
+→ [Der Standard](https://www.derstandard.at/story/3000000352037/gescheiterte-handels-kv-verhandlungsrunde-erste-warnstreiks-anfang-dezember?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000351957/warnstreiks-im-handel-sollen-geldboersen-der-arbeitgeber-oeffnen?ref=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/wirtschaft/oesterreich/nach-handels-kv-patt-erste-warnstreiks-im-handel-art-687195)
 
 ## EU
 
-### EU warnt USA vor Zwangsmaßnahmen gegen Chipausrüster
+### AfD-Parteienfamilie ESN droht Verlust von EU-Förderung
 
-Die USA wollen Verbündete wie die Niederlande zu Exportbeschränkungen für Chipausrüstung nach China verpflichten, was vor allem ASML betreffen würde. EU-Handelskommissar Šefčovič äußerte ernsthafte Bedenken: Kontrollen zwischen Verbündeten müssten vereinbart, nicht auferlegt werden.
+Eine EU-Behörde entscheidet demnächst, ob dem rechten Bündnis „Europa der Souveränen Nationen“ der Status als europäische Partei aberkannt wird. Hintergrund sind rassistische und menschenverachtende Aussagen von Mitgliedern. Der AfD und ihren Partnern drohen dadurch Einbußen in Millionenhöhe.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351875/eu-warnt-usa-vor-zwangsma223nahmen-gegen-chipausr252ster?ref=rss) · [France 24](https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/brussels-warns-us-against-curbing-eu-chipmaking-exports-to-china/)
+→ [Der Standard](https://www.derstandard.at/story/3000000351890/parteienfamilie-der-afd-droht-verlust-von-eu-millionen?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41511232/rechter-parteifamilie-droht-wegen-rassismus-und-antisemitismus-kuerzung-von-eu-foerderung) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/afd-faces-eu-funding-ban/)
+
+### EU nimmt kleine Online-Händler von Verpackungsbevollmächtigten aus
+
+Kleine Händler müssen in der EU keinen Verpackungsbeauftragten mehr in jedem Land benennen, wenn sie weniger als eine Tonne Verpackung jährlich in andere Mitgliedstaaten liefern. Regierungen und Europaparlament haben sich darauf geeinigt.
+
+→ [Der Standard](https://www.derstandard.at/story/3000000352084/eu-kippt-umstrittene-pflicht-f252r-kleine-online-h228ndler?ref=rss) · [ORF](https://orf.at/stories/3449841/) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/eu-eases-packaging-rules-for-small-cross-border-sellers/)
 
 ## Welt
 
-### Spanien: Rechtes Lager gewinnt Wahl, Sánchez tritt als Parteichef zurück
+### Schwerer russischer Luftangriff auf die Ukraine, fünf Tote in Kiew
 
-Die konservative PP unter Alberto Núñez Feijóo kann mit der rechtsextremen Vox eine Mehrheit bilden. Pedro Sánchez legt nach acht Jahren den Vorsitz der Sozialisten zurück. Vox würde erstmals seit Jahrzehnten an einer Regierung beteiligt; Streitpunkte dürften Migration und „Remigration“ sein.
+Russland hat laut Selenskyj mit vier ballistischen Raketen, 36 Marschflugkörpern und fast 100 Drohnen angegriffen. In Kiew starben fünf Menschen, über 50 wurden verletzt; auch eine wichtige Brücke wurde getroffen. Die Residenz des britischen Botschafters in Kiew wurde beschädigt.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351780/sanchez-tritt-nach-wahlniederlage-als-parteichef-der-spanischen-sozialisten-zurueck?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000351682/der-konservative-verwalter-feij243o-triumphiert?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss)
+→ [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000351872/estland-schloss-grenze-zu-russland-russischer-angriff-auf-saporischschja-gemeldet?ref=rss) · [SRF](https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-massive-russische-luftangriffe-auf-ukraine-fuenf-tote-in-kiew) · [BBC](https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss)
 
-### Estland schließt alle Grenzübergänge zu Russland
+### Estland schließt Grenze zu Russland nach Sabotagevorwürfen
 
-Nach Anschlägen hat Estland seine fünf Übergänge für Fußgänger und Autos geschlossen, vorerst für mindestens sechs Monate. Reisende müssen über Lettland oder per Flug ausweichen; Russland bedauert den Schritt.
+Estland hat seine Grenzübergänge zu Russland für mindestens sechs Monate geschlossen, nur Gütertransporte per Bahn bleiben möglich. Auslöser ist ein Anschlagsversuch auf ein Rüstungsunternehmen, hinter dem Tallinn Moskau vermutet. Betroffen sind vor allem Familien beiderseits der Grenze.
 
-→ [ORF](https://orf.at/stories/3449715/) · [Tagesschau](https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html) · [SRF](https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-estland-schliesst-alle-grenzuebergaenge-nach-russland)
-
-### Sarkozy-Berufung gescheitert: Fünf Jahre Haft bestätigt
-
-Ein Pariser Berufungsgericht bestätigte die Verurteilung des Ex-Präsidenten wegen Bandenbildung im Zusammenhang mit Wahlkampfgeldern aus Libyen. Sarkozy bleibt vorerst frei und will vor das höchste Gericht ziehen.
-
-→ [ORF](https://orf.at/stories/3449695/) · [Die Presse 🔒](https://www.diepresse.com/41510238/sarkozy-scheitert-mit-berufung-gericht-verurteilt-frankreichs-ex-praesidenten-zu-fuenf-jahren-haft) · [France 24](https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court)
+→ [Der Standard](https://www.derstandard.at/story/3000000351902/estland-schliesst-grenze-zu-russland-die-massnahme-die-familien-entzweit?ref=rss) · [France 24](https://www.france24.com/en/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage) · [The Guardian](https://www.theguardian.com/world/2026/dec/01/estonia-border-city-narva-russia-crossing-closed)
 
 ## Wirtschaft
 
-### Nvidia-Chef Huang muss vor dem US-Kongress aussagen
+### Investorenlegende Warren Buffett mit 96 Jahren gestorben
 
-Jensen Huang wird wegen mutmaßlich illegal nach China gelangter KI-Chips von mehreren Ausschüssen befragt. Zugleich warnt die US-Regierung Unternehmen vor erhöhten Risiken im China-Geschäft.
+Warren Buffett ist laut seiner Firma Berkshire Hathaway am Dienstag friedlich gestorben. Er hatte das Unternehmen von einem maroden Textilkonzern zu einem Konglomerat mit rund 1,1 Billionen Dollar Wert gemacht und führte es über 50 Jahre lang.
 
-→ [ORF](https://orf.at/stories/3449740/) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html) · [The Guardian](https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks)
+→ [Der Standard](https://www.derstandard.at/story/3000000352104/legend228rer-us-investor-warren-buffett-gestorben?ref=rss) · [ORF](https://orf.at/stories/3449851/) · [France 24](https://www.france24.com/en/americas/20261201-warren-buffett-legendary-investor-and-former-berkshire-hathaway-ceo-dies-at-96)
 
-### KI-Boom verursacht Chipmangel bei Autobauern
+### Ford beendet 2028 die Autoproduktion in Köln
 
-Bei Stellantis standen in Italien bereits Werke wegen fehlender Halbleiter still, auch BMW meldet Produktionsausfälle. Die Autoindustrie wird damit zum jüngsten Opfer der KI-Nachfrage nach Chips.
+Der US-Autobauer stellt die Fahrzeugproduktion in Köln Mitte 2028 nach rund einem Jahrhundert ein, etwa 2.300 Jobs fallen weg. Ford nennt anhaltende Verluste in Europa, schwache Nachfrage nach E-Autos und chinesische Konkurrenz als Gründe.
 
-→ [Die Presse 🔒](https://www.diepresse.com/41474634/ki-boom-der-naechste-chipmangel-trifft-die-autobauer)
+→ [Der Standard](https://www.derstandard.at/story/3000000351951/eil-ntv-ford-beendet-fahrzeugproduktion-in-k246ln-bis-mitte-2028?ref=rss) · [ORF](https://orf.at/stories/3449785/) · [Tagesschau](https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html)
+
+## Klima
+
+### Erde verbrachte erstmals eine ganze Woche über 2 Grad Erwärmung
+
+Die globale Temperatur lag erstmals eine volle Woche lang mehr als 2 Grad Celsius über dem vorindustriellen Niveau. Das gilt als weiterer Warnhinweis auf die fortschreitende Erderwärmung.
+
+→ [Ars Technica](https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/)
 
 ## Tech/KI
 
-### Anthropic verzögert nächstes KI-Modell um mindestens sechs Wochen
+### Nvidia-Chef Huang sagt zwölf Stunden vor US-Kongress aus
 
-Das Unternehmen begründet den Schritt mit Sicherheitsbedenken, insbesondere der „Selbstverbesserung“ von Modellen, und führt eine 14-tägige Wartefrist als „Tempolimit“ ein. Zugleich fordert es Regeln, die der US-Regierung das Stoppen übermächtiger Modelle erlauben.
+Jensen Huang bestreitet, sensible Informationen an die mutmaßliche chinesische Spionin Alice Huang weitergegeben zu haben, mit der er eine Affäre hatte. Ein führender Republikaner warf ihm „vorsätzliche Blindheit“ gegenüber Risiken für die nationale Sicherheit vor. Es geht auch um die Umleitung von Nvidia-Chips nach China.
 
-→ [ORF](https://orf.at/stories/3449720/) · [Al Jazeera](https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss) · [Ars Technica](https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/)
+→ [Der Standard](https://www.derstandard.at/story/3000000352105/nvidia-chef-r228umt-wissen-252ber-chip-umleitung-nach-china-ein?ref=rss) · [ORF](https://orf.at/stories/3449819/) · [The Guardian](https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair)
+
+### OpenAI droht 2026 laut Bericht Mittelabfluss von 45 Milliarden Dollar
+
+Wegen hoher Investitionen in Rechenkapazitäten gibt OpenAI laut Medienbericht heuer 45 Milliarden Dollar mehr aus, als es einnimmt. Laut Financial Times zögern zudem Investoren bei einer Finanzierungsrunde über 20 Milliarden Dollar.
+
+→ [Der Standard](https://www.derstandard.at/story/3000000352091/openai-droht-2026-laut-bericht-mittelabfluss-von-45-milliarden-dollar?ref=rss) · [Die Presse](https://www.diepresse.com/41513942/bericht-openai-droht-2026-mittelabfluss-von-45-milliarden-dollar) · [Der Standard](https://www.derstandard.at/story/3000000351920/investoren-z246gern-bei-neuer-kapitalspritze-f252r-openai-bericht?ref=rss)
 
 ## IT-Security
 
-### KI findet theoretischen Angriff auf Post-Quanten-Verschlüsselung
+### Anthropic findet theoretische Schwächen in Post-Quanten-Verschlüsselung
 
-Anthropic meldet einen Ansatz, mit dem sich ein Verfahren der fortgeschrittenen Datenverschlüsselung theoretisch knacken lässt; eine praktische Bedrohung bestehe nicht. Ein neues Expertengremium (Cryptography Incident Review Group) soll die Ergebnisse bewerten.
+Anthropic hat eine mögliche Angriffsmethode auf Post-Quanten-Verfahren beschrieben. Laut Fachmedien ist der Algorithmus völlig unpraktikabel und hat für heutige Systeme keine Folgen, wirft aber Fragen für die Zukunft auf. Zuvor hatten Spekulationen Ängste vor Mega-Hacks geschürt.
 
-→ [ZDFheute](https://www.zdfheute.de/wirtschaft/unternehmen/anthropic-schwachstellen-verschluesselung-kuenstliche-intelligenz-100.html) · [Al Jazeera](https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss) · [heise Security](https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html)
+→ [heise online](https://www.heise.de/news/Anthropic-knackt-Post-Quanten-Verschluesselung-nur-auf-dem-Papier-11543704.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [Der Standard](https://www.derstandard.at/story/3000000351972/viel-aufregung-um-reichlich-wenig-ki-findet-theoretische-schwaechen-bei-verschluesselung?ref=rss) · [Ars Technica](https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/)
 
-### KI-gestützte Hacks: DWP in Großbritannien und Behörden in Kanada betroffen
+### Kanada meldet mutmaßlich KI-gestützte Cyberangriffe auf Regierungsnetze
 
-Premier Burnham bestätigte, dass der Angriff auf die IT des Arbeits- und Rentenministeriums per KI ermöglicht wurde; die Online-Systeme sind seit Tagen offline. Kanada warnt, dass nach KI-gestützten Einbrüchen öffentliche Websites vorübergehend abgeschaltet werden könnten.
+Die kanadische Regierung hat unbefugte Aktivitäten in ihren Netzwerken entdeckt, hinter denen Angreifer mit KI-Werkzeugen vermutet werden. Laut Medienberichten waren 125.000 Dateien des Außenministeriums betroffen; einige öffentliche Websites könnten vorsorglich offline gehen.
 
-→ [BBC](https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack) · [Al Jazeera](https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss)
-
-### Wireshark 4.6.10 schließt Dutzende Sicherheitslücken
-
-Mehrere Schwachstellen im Netzwerkanalyse-Tool erlauben Angriffe. Die Brotli-Lücke wird laut heise bereits andernorts ausgenutzt; ein Update auf 4.6.10 ist ratsam.
-
-→ [heise Security](https://www.heise.de/news/Dutzende-Sicherheitsprobleme-in-Wireshark-4-6-10-geloest-11542058.html)
+→ [ORF](https://orf.at/stories/3449836/) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss) · [heise Security](https://www.heise.de/news/Kanada-meldet-mutmasslich-KI-gestuetzte-Cyberangriffe-11543752.html)
 
 ## Wissenschaft
 
-### Webb entdeckt Hinweise auf zwei verschmelzende Schwarze Löcher
+### USA melden zwölf Tote und über 6000 Masernfälle
 
-In einer staubreichen Galaxie fand das Weltraumteleskop Anzeichen für zwei supermassive Schwarze Löcher kurz vor ihrer Kollision.
+Die US-Gesundheitsbehörde CDC zählt so viele Masernfälle wie seit 35 Jahren nicht mehr. Zwölf Menschen sind gestorben; 96 Prozent der Erkrankten waren nicht geimpft oder ihr Impfstatus war unbekannt.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351704/webb-findet-hinweis-auf-todestanz-zweier-riesiger-schwarzer-loecher?ref=rss)
-
-### Esa wirbt für eigenes europäisches Astronautenprogramm
-
-Die Raumfahrtagentur will Astronauten künftig im Alleingang ins All bringen. Eine Entscheidung über den Kurswechsel könnte Mitte Dezember fallen.
-
-→ [Der Standard](https://www.derstandard.at/story/3000000351718/historischer-moment-europa-will-im-alleingang-astronauten-ins-all-bringen?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000352093/masern-ausbruch-in-den-usa-beh246rde-meldet-zw246lf-tote-und-252ber-6000-f228lle?ref=rss) · [Die Presse](https://www.diepresse.com/41513979/masern-ausbruch-us-behoerde-meldet-zwoelf-tote-und-ueber-6000-faelle)
 
 ## Nahost
 
-### Israel billigt Gaza-Stabilisierungstruppe
+### Radikale Siedler greifen Kirchen im Westjordanland an
 
-Israel stimmte dem Einsatz der internationalen Truppe unter US-Kommando zu; eine erste Entsendung ist genehmigt. Sie soll die Waffenruhe sichern und die Hamas entwaffnen, Vertreter des Board of Peace informierten Präsident Trump.
+Extremistische israelische Siedler haben zwei Kirchen und ein Kloster attackiert und das Auto eines Priesters angezündet. Premier Netanjahu und das Militär verurteilten die Taten, auch ein US-Gesandter sprach von „abscheulichen Taten“.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351678/israel-billigt-entsendung-einer-internationalen-friedenstruppe-nach-gaza?ref=rss) · [Deutsche Welle](https://www.dw.com/de/israel-billigt-internationale-friedenstruppe-im-gazastreifen/a-80096120?maca=de-rss-de-all-1119-rdf) · [Al Jazeera](https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000351925/brandanschl228ge-auf-kirchen-im-westjordanland?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41511583/christen-raus-israelische-siedler-extremisten-attackieren-kirchen-von-palaestinensern) · [BBC](https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss)
 
-### Israel beantragt erstmals Todesstrafe für Palästinenser
+### Eisenkot kommt einer Regierungsbildung in Israel näher
 
-Dem Beschuldigten wird die Tötung eines jüdischen Siedlers vorgeworfen. Es ist der erste Fall seit Inkrafttreten des umstrittenen Todesstrafengesetzes.
+Gadi Eisenkots Partei Yashar hat ein Koalitionsabkommen mit der zentristischen Partei „Together“ geschlossen. Damit könnte die Amtszeit von Premier Netanjahu enden, doch Eisenkot braucht weitere Unterstützung.
 
-→ [ORF](https://orf.at/stories/3449734/) · [Der Standard](https://www.derstandard.at/story/3000000351878/israel-beantragt-erstmals-todesstrafe-f252r-pal228stinenser?ref=rss) · [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000351991/eisenkot-sprach-mit-trump-ueber-sicherheit-im-nahen-osten?ref=rss) · [ZDFheute](https://www.zdfheute.de/politik/ausland/israel-regierungsbildung-eisenkot-netanjahu-100.html) · [The Guardian](https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks)
 
 ## USA
 
-### Gericht stoppt vorerst Hinrichtung des Fort-Hood-Attentäters
+### Demokraten wählen Schumer erneut zum Senatsführer
 
-Ein Bundesrichter in Kansas setzte die für Donnerstag geplante Erschießung von Nidal Hasan aus, der 2009 13 Menschen tötete. Die Regierung will Berufung einlegen.
+Chuck Schumer setzte sich mit 38 zu 12 Stimmen gegen den progressiven Herausforderer Chris Van Hollen durch. Junge Aktivisten kritisieren die Wahl als Votum für den Status quo.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351887/gericht-stoppt-vorerst-milit228rhinrichtung-in-texas?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html) · [BBC](https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000352065/us-senat-schumer-erneut-zum-mehrheitsfuehrer-der-us-demokraten-gewaehlt?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/usa-schumer-senat-mehrheitsfuehrer-100.html) · [France 24](https://www.france24.com/en/americas/20261201-schumer-re-elected-senate-democratic-leader-vows-to-stand-up-to-trump)
 
-### Senatsdemokraten wählen neuen Fraktionschef
+### Schweres Unwetter in Südkalifornien: Fluten und Rettungseinsätze
 
-Chuck Schumer tritt gegen den progressiven Herausforderer Chris Van Hollen an, der unter anderem das Filibuster reformieren will.
+Ein Sturm löste rund um Los Angeles Überschwemmungen aus, Einsatzkräfte retteten zahlreiche Menschen. Eine Person wird vermisst, rund 20.000 Haushalte waren ohne Strom.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351882/us-demokraten-w228hlen-k252nftigen-mehrheitsf252hrer-im-senat?ref=rss) · [Die Presse](https://www.diepresse.com/41511064/us-demokraten-waehlen-neuen-mehrheitsfuehrer-im-senat) · [The Guardian](https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates)
+→ [ORF](https://orf.at/stories/3449848/) · [SRF](https://www.srf.ch/news/international/usa/hoechste-warnstufe-4-schweres-unwetter-in-suedkalifornien-20-000-haushalte-ohne-strom) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california)
