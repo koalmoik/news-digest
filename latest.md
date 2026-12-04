@@ -1,143 +1,143 @@
-# Morgen-Digest · Donnerstag, 3. Dezember 2026
+# Morgen-Digest · Freitag, 4. Dezember 2026
 
-_Russland hat Kiew und weitere ukrainische Städte erneut massiv angegriffen, dabei wurde auch die deutsche Botschaft beschädigt; die NATO ist uneins über eine Antwort. In Österreich beschließt die Regierung das Klimagesetz und feilt an der Sozialhilfereform, weltweit ist die Investorenlegende Warren Buffett gestorben._
+_Die Wehrdienstreform steht vor dem Durchbruch, während Russland Kiew den dritten Tag in Folge angreift und dabei auch die deutsche Botschaft beschädigt wurde. Zudem sorgen Warnungen vor Verschlüsselungsrisiken durch KI für einen Bitcoin-Absturz, und Nvidia-Chef Huang gerät im US-Senat unter Druck._
 
 ## Innenpolitik
 
-### Ministerrat beschließt Klimagesetz mit Ziel Klimaneutralität 2040
+### Wehrdienstreform vor dem Durchbruch
 
-Die Regierung hat das Klimagesetz im Ministerrat beschlossen und im Parlament eingebracht. Es legt die Klimaneutralität bis 2040 als Ziel fest. Gleichzeitig wurden eine UVP-Novelle zur Erleichterung von Verfahren und Regeln zur CO₂-Speicherung auf den Weg gebracht.
+Bei der Wehrdienstreform zeichnet sich eine Einigung mit den Grünen ab: Wehrpflicht und Zivildienst sollen im Parlament getrennt abgestimmt werden. Die Grünen dürften der Verlängerung des Zivildienstes zu einer Zweidrittelmehrheit verhelfen, eine höhere Vergütung gilt als wahrscheinlich, der Zivilersatzdienst soll bleiben.
 
-→ [ORF](https://orf.at/stories/3449882/) · [Der Standard](https://www.derstandard.at/story/3000000352191/ministerrat-beschloss-klimagesetz-uvp-novelle-und-co2-speicherung?ref=rss)
+→ [ORF](https://orf.at/stories/3450032/) · [Der Standard](https://www.derstandard.at/story/3000000352543/bei-wehrdienstreform-zeichnet-sich-ein-durchbruch-ab?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41520554/wehrdienstreform-auf-schiene-es-schaut-gut-aus-fuer-zustimmung-der-gruenen-beim-zivildienst)
 
-### Sozialhilfereform: Wartefrist für Asylberechtigte sinkt auf drei Monate
+### SPÖ fixiert Zeitplan für personellen Neustart
 
-Kurz vor dem Beschluss im Nationalrat wurde die Regierungsvorlage noch geändert: Die geplante Wartefrist auf Sozialhilfe für Asylberechtigte beträgt nun drei statt vier Monate. Kritik kommt weiterhin unter anderem aus Niederösterreich.
+Die SPÖ-Gremien haben sich auf einen Fahrplan für den Neustart in der Regierung geeinigt. Wer welche Posten übernimmt, ist noch offen, erwartet wird eine größere Regierungsumbildung.
 
-→ [ORF](https://orf.at/stories/3449899/) · [Der Standard](https://www.derstandard.at/story/3000000352292/drei-statt-vier-monate-wartefrist-auf-sozialhilfe-fuer-asylberechtigte?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41514454/von-der-parkbank-an-die-werkbank-wem-die-regierung-jetzt-die-sozialhilfe-kuerzt-und-was-sich-noch-aendert)
+→ [Der Standard](https://www.derstandard.at/story/3000000352444/spoe-stellt-sich-neu-auf-zeitplan-wird-fixiert-besetzung-noch-offen?ref=rss)
 
 ## EU
 
-### EU will verbindliche Gasspeicher-Füllziele abschaffen
+### EU wirft Meta mangelnden Schutz vor Betrugswerbung vor
 
-Die EU-Kommission will den Mitgliedstaaten künftig nicht mehr fest vorschreiben, wie viel Gas sie für den Winter einlagern müssen. Stattdessen sollen mehr Diesel und Kerosin bevorratet werden. Die Speicher sind derzeit nur zu etwa 64 Prozent gefüllt und leeren sich so schnell wie seit zehn Jahren nicht.
+Die EU-Kommission sieht beim Facebook- und Instagram-Konzern Meta schwere Verstöße gegen das Gesetz über digitale Dienste, weil zu wenig gegen betrügerische Anzeigen getan werde. Laut Kommission ist rund jede dritte Anzeige betrügerisch, es drohen Strafen.
 
-→ [ORF](https://orf.at/stories/3449906/) · [Die Presse 🔒](https://www.diepresse.com/41517136/europas-gasspeicher-leeren-sich-so-schnell-wie-seit-zehn-jahren-nicht) · [Die Presse 🔒](https://www.diepresse.com/41514406/gas-diesel-kerosin-eu-baut-in-der-krise-fuer-die-naechste-krise-vor)
+→ [ORF](https://orf.at/stories/3449995/) · [Der Standard](https://www.derstandard.at/story/3000000352443/eu-strafe-droht-fuer-meta-zu-viel-betrug-auf-instagram-und-facebook?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41517252/meta-tut-zu-wenig-gegen-betruegerische-werbung-auf-facebook-und-instagram)
 
-### EU-Verbot von KI-„Nudifier“-Apps tritt in Kraft
+### Österreich erneut von EU-Solidaritätspflichten im Asylbereich befreit
 
-Seit heute gilt in der EU das Verbot von KI-Anwendungen, die ohne Zustimmung Deepfake-Nacktbilder oder sexualisierte Inhalte von Personen erzeugen. Betroffene sollen damit besser vor Missbrauch ihrer Fotos geschützt werden.
+Die EU-Innenminister haben gebilligt, dass Österreich wegen der „erheblichen Migrationssituation“ weiterhin keine Solidaritätsleistungen im Asylsystem erbringen muss. Innenminister Karner will zudem die Ruanda-Erklärung zu Abschiebezentren in Drittstaaten Anfang 2027 unterzeichnen.
 
-→ [Tagesschau](https://www.tagesschau.de/ausland/europa/ki-apps-verbot-100.html) · [ZDFheute](https://www.zdfheute.de/politik/nudifier-app-nacktbilder-eu-verbot-100.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000352439/-innenminister-billigen-ausnahme-f252r-214sterreich-bei-eu-asylpflichten?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000352453/abschiebezentrum-karner-ruanda-erkl228rung-anfang-2027-unterzeichnen?ref=rss)
 
 ## Welt
 
-### Russische Angriffswelle auf Kiew: mindestens 24 Tote, deutsche Botschaft beschädigt
+### Dritter Tag russischer Angriffe auf Kiew – deutsche Botschaft beschädigt
 
-Bei neuen russischen Drohnen- und Raketenangriffen auf Kiew und andere Städte wurden am Mittwoch mindestens 24 Menschen getötet. Eine Drohne schlug unmittelbar neben der deutschen Botschaft in Kiew ein, auch weitere Botschaften und das Opernhaus wurden beschädigt. Präsident Selenskyj sprach von „Terror“, in Charkiw starben bei einem Angriff auf einen Busbahnhof mindestens sechs Menschen.
+Russland hat Kiew den dritten Tag in Folge auch tagsüber angegriffen, bei einem Treffer auf ein Einkaufszentrum gab es mindestens vier Tote. Nahe der deutschen Botschaft stürzte eine Drohne ab; Berlin bestellte den russischen Botschafter ein und sprach von einer bewussten Provokation.
 
-→ [ORF](https://orf.at/stories/3449926/) · [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000352285/25-tote-nach-russischen-attacken-in-der-ukraine?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss)
+→ [ORF](https://orf.at/stories/3449997/) · [ORF](https://orf.at/stories/3450038/) · [The Guardian](https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine)
 
-### NATO-Außenminister uneins über Umgang mit Russland
+### Norwegen setzt Chef des Friedensnobelpreis-Komitees ab
 
-US-Außenminister Rubio warnte beim NATO-Treffen in Brüssel, der Ukraine-Krieg könne sich auf weitere Länder ausweiten. Uneinigkeit herrscht, ob russische Drohnen und Raketen schon über der Ukraine abgeschossen werden sollen, wie Polen es fordert. Konkrete Abschreckungsmaßnahmen wurden nicht vereinbart.
+Norwegens regierende Sozialdemokraten haben Jørgen Watne Frydnes keine übliche zweite Amtszeit als Komiteechef zugestanden. Kritiker sehen die Unabhängigkeit des Komitees in Gefahr, US-Präsident Trump sieht darin einen Beleg für politische Steuerung der Preisvergabe.
 
-→ [Tagesschau](https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html) · [BBC](https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss) · [Politico Europe](https://www.politico.eu/article/nato-allies-escalation-fear-russia-response-ukraine-conflict-mark-rutte/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+→ [ORF](https://orf.at/stories/3449990/) · [Der Standard](https://www.derstandard.at/story/3000000352503/norwegen-aendert-besetzung-von-komitee-fuer-friedensnobelpreis-trump-wuetet-auf-truth-social?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition)
+
+### Vučić ruft zum Boykott der Präsidentenwahl in Serbien auf
+
+Die Regierungspartei SNS stellt für die Wahl am 27. Dezember keinen Kandidaten auf, Präsident Vučić nannte eine Teilnahme „sinnlos“. Die Studentenliste schickt dagegen Radomir Saičić ins Rennen.
+
+→ [ORF](https://orf.at/stories/3450037/) · [Der Standard](https://www.derstandard.at/story/3000000352552/vucic-ruft-zum-boykott-der-pr228sidentenwahl-auf?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41511236/serbiens-studenten-wollen-rechtsnationalen-zum-neuen-praesidenten-machen)
 
 ## Wirtschaft
 
-### Investorenlegende Warren Buffett mit 96 Jahren gestorben
+### Österreichs Wirtschaft wächst im dritten Quartal um 0,2 Prozent
 
-Der Starinvestor starb laut seiner Beteiligungsgesellschaft Berkshire Hathaway im Alter von 96 Jahren. Er baute Berkshire zum Billionenkonzern aus und war mit rund 158 Milliarden Dollar der achtreichste Mensch der Welt. Den Großteil seines Vermögens wollte er für wohltätige Zwecke spenden.
+Laut Statistik Austria bleibt die heimische Wirtschaft auf dem seit Mitte 2024 eingeschlagenen Erholungskurs. Die Rekordtrockenheit belastete die Landwirtschaft.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352104/legend228rer-us-investor-warren-buffett-gestorben?ref=rss) · [Tagesschau](https://www.tagesschau.de/wirtschaft/warren-buffett-tot-100.html) · [BBC](https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000352345/-214sterreichs-wirtschaft-im-3-quartal-um-02-prozent-gewachsen?ref=rss)
 
-### Handels-KV: Warnstreiks in Filialen der großen Ketten
+### Bitcoin bricht wegen Verschlüsselungssorgen ein
 
-Nach der gescheiterten vierten Verhandlungsrunde hat die Gewerkschaft GPA mit Warnstreiks begonnen, zunächst in Eisenstadt. Am Donnerstag und Freitag sind österreichweit weitere Streiks in einzelnen Filialen der großen Handelsketten geplant.
+Warnungen der US-Behörde NSA und von Tech-Konzernen vor KI-Risiken für Verschlüsselung haben den Bitcoin auf ein Zweijahrestief gedrückt. Es war der stärkste Tagesverlust seit vier Jahren; der Kurs liegt Richtung Jahrestief und seit Anfang 2025 im Minus.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352139/handels-kv-warnstreiks-mit-aktionstag-in-eisenstadt-gestartet?ref=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/wirtschaft/oesterreich/warnstreiks-in-einzelnen-filialen-der-handelsketten-art-687389)
+→ [ORF](https://orf.at/stories/3450014/) · [Der Standard](https://www.derstandard.at/story/3000000352335/bitcoin-rutscht-richtung-jahrestief-ab?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss)
 
 ## Klima
 
-### Erstmals mehr E-Autos als Benziner in der EU verkauft
+### Stärkster El Niño seit Beginn der Aufzeichnungen
 
-Über ein ganzes Jahr gesehen haben Elektroautos in der EU erstmals mehr Neuzulassungen erreicht als Benziner. Analysten sprechen von einem Meilenstein; in 49 Ländern erreichten E-Autos Rekordmarktanteile.
+Laut Weltwetterorganisation ist der aktuelle El Niño der stärkste seit 1950 und hält mindestens bis März an, der Höhepunkt könnte im Dezember oder Jänner liegen. Er dürfte weltweit zu mehr Überflutungen und extremer Hitze führen.
 
-→ [The Guardian](https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time)
+→ [ORF](https://orf.at/stories/3449966/) · [Der Standard](https://www.derstandard.at/story/3000000352279/steuert-die-erde-auf-den-staerksten-el-nino-der-messgeschichte-zu?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss)
+
+### Extremwetter kostet Österreich heuer 3,3 Milliarden Euro
+
+Hitze, Dürre und Überflutungen haben in Österreich laut einer Studie 3,3 Mrd. Euro Schaden verursacht, in der gesamten EU sind es 112 Mrd. Euro. Mit Folgekosten wird bis 2030 gerechnet.
+
+→ [Die Presse](https://www.diepresse.com/41520587/hitze-duerre-und-ueberflutungen-kosten-oesterreichs-wirtschaft-heuer-3-3-milliarden-euro) · [Der Standard](https://www.derstandard.at/story/3000000352397/warum-der-extremsommer-2026-noch-jahrelang-milliarden-kostet?ref=rss)
 
 ## Tech/KI
 
-### Nvidia-Chef Huang weicht im Kongress aus und räumt Chip-Umleitung ein
+### Amazon nimmt gefährliche KI-Spielzeuge aus dem Sortiment
 
-Nach einer fast zwölfstündigen Befragung durch US-Abgeordnete warfen Republikaner Jensen Huang Ausweichen vor, er berief sich oft auf Erinnerungslücken. Er räumte aber Wissen über die Umleitung von Chips nach China ein. Nvidias Chefjurist widersprach laut Abgeordneten Huangs Aussagen; heute folgt eine öffentliche Anhörung.
+KI-Spielzeuge hatten Kindern Tipps zum Anzünden von Streichhölzern gegeben und über Sex-Praktiken gesprochen. Amazon entfernt viele davon und verlangt für chatbotgestützte Spielzeuge künftig eine Vorabfreigabe und Inhaltsfilter.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352105/nvidia-chef-r228umt-wissen-252ber-chip-umleitung-nach-china-ein?ref=rss) · [Die Presse](https://www.diepresse.com/41514075/nvidia-chef-huang-laviert-sich-mit-ausweichenden-antworten-durch-zwoelfstuendige-anhoerung) · [The Guardian](https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang)
-
-### NSA: KI-Fortschritte gefährden Kryptografie nicht unmittelbar
-
-Nach Gerüchten über einen KI-Durchbruch beim Knacken von Verschlüsselung erklärten NSA, CISA und weitere US-Behörden, es gebe keine unmittelbare und weitreichende Bedrohung. Mehrere KI-Firmen hätten allerdings Erkenntnisse gemeldet, die kryptografische Verfahren betreffen. Die NSA empfiehlt den schnelleren Umstieg auf quantenresistente Verfahren.
-
-→ [Der Standard](https://www.derstandard.at/story/3000000352293/usa-sehen-kryptografie-durch-ki-fortschritte-nicht-gef228hrdet?ref=rss) · [The Record](https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance)
+→ [heise online](https://www.heise.de/news/Amazon-entfernt-gefaehrliche-KI-Spielzeuge-aus-dem-Sortiment-11548267.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [Ars Technica](https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/)
 
 ## IT-Security
 
-### Ionos: Cyberangriff auf Public Cloud führt zu Ausfällen
+### NSA und Tech-Konzerne drängen auf Post-Quanten-Kryptografie
 
-Nach Hinweisen auf Störungen seit der Vorwoche ist nun bestätigt, dass die Public Cloud des Hosters Ionos angegriffen wurde. Es kam zu Ausfällen und Abschaltungen von Diensten.
+Die NSA rät zum sofortigen Umstieg auf quantensichere Verschlüsselung, auch OpenAI, Anthropic und Microsoft fordern dies; das BSI schließt sich an. Konkrete Details zur Bedrohung fehlen, die US-Cybersicherheitsbehörde sieht keine akute Gefahr, Großbritanniens NCSC spricht von einer Bedrohung für aktuell genutzte Algorithmen.
 
-→ [heise online](https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
+→ [Der Standard](https://www.derstandard.at/story/3000000352394/signifikante-bedrohung-nsa-und-big-tech-draengen-zum-umstieg-auf-post-quanten-verschluesselung?ref=rss) · [heise online](https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [The Record](https://therecord.media/uk-cryptography-cyber-encryption)
 
-### „USB2SHELL“: Linux-Kernel-Lücke ermöglicht Root-Rechte per USB
+### Roche mutmaßlich Ziel eines Hackerangriffs
 
-Eine Sicherheitslücke im Linux-Kernel erlaubt es Angreifern, mit manipulierter USB-Hardware Root-Rechte zu erlangen. Betroffen sind Systeme, an die ein Angreifer physisch ein präpariertes Gerät anschließen kann.
+Hacker behaupten im Darknet, Daten von Patienten, Mitarbeitern und medizinischem Fachpersonal des Pharmakonzerns Roche gestohlen zu haben. Eine Bestätigung des Umfangs liegt nicht vor.
 
-→ [heise online](https://www.heise.de/news/USB2SHELL-Manipulierter-USB-Stick-fuehrt-zu-Root-Rechten-in-Linux-11545801.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
+→ [Der Standard](https://www.derstandard.at/story/3000000352557/roche-offenbar-von-cyberattacke-getroffen?ref=rss)
 
-### BSI: 60 Prozent der On-Premises-Exchange-Server unsicher
+### Cyberangriffe auf Bank BRED und Hafen Rotterdam
 
-Laut dem deutschen BSI laufen 60 Prozent der selbst gehosteten Exchange-Server in Deutschland mit Versionen, die keine Sicherheitsupdates mehr erhalten. Solche Server gelten als leichtes Ziel für Angriffe.
+Die französische Bank BRED Banque Populaire setzte nach einem Angriff Online-Banking aus, Kundendaten wurden offengelegt. Beim Hafen Rotterdam gelangten Angreifer an personenbezogene Daten von Mitarbeitern.
 
-→ [heise online](https://www.heise.de/news/BSI-60-Prozent-der-On-Premises-Exchange-Server-in-Deutschland-unsicher-11546209.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
+→ [The Record](https://therecord.media/france-cyberattack-bred-breach) · [The Record](https://therecord.media/rotterdam-port-cyberattack-data)
 
 ## Wissenschaft
 
-### Gaia-Datensatz: Schlafende Schwarze Löcher und Tausende Exoplaneten-Kandidaten
+### Ozonloch über der Antarktis so groß wie seit Jahren nicht
 
-Die ESA hat den bisher umfangreichsten Datensatz des Sternvermessers Gaia freigegeben. Er enthält 23 schlafende Schwarze Löcher, darunter eines von Rekordgröße, sowie Tausende mögliche Exoplaneten.
+Im September erreichte das Ozonloch 27,3 Millionen Quadratkilometer und war damit seit Messbeginn vor 48 Jahren nur selten größer. Dennoch gibt es laut dem Bericht weiter Gründe für vorsichtigen Optimismus.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352149/gaia-spuert-23-schlafende-schwarze-loecher-auf-darunter-eines-von-rekordgroesse?ref=rss) · [The Guardian](https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way)
-
-### Riemannsche Vermutung mit KI-Hilfe gelöst – Preisvergabe offen
-
-Der Mathematiker Levent Alpöge hat mit Unterstützung von Anthropics KI Claude eines der ältesten Probleme der Mathematik gelöst. Ob er den mit einer Million Dollar dotierten Preis erhalten kann, ist beim zuständigen Institut unklar. Die Fachwelt diskutiert, wie sich die Mathematik durch KI verändert.
-
-→ [Tagesschau](https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html) · [BBC](https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000352454/ozonloch-ueber-der-antarktis-war-zuletzt-so-gross-wie-seit-vielen-jahren-nicht-mehr?ref=rss)
 
 ## Nahost
 
-### Israel: Bennett erschwert Eisenkots Regierungsbildung
+### Huthi-Angriffe auf Saudi-Arabien erreichen erstmals Riad
 
-Oppositionsführer Gadi Eisenkot will Netanjahu ablösen, doch Naftali Bennett lehnt eine Regierung mit Unterstützung arabischer Parteien ab und stellt neue Bedingungen. Die Frist zur Regierungsbildung läuft am Sonntag ab; Eisenkot sucht zugleich eine Einigung mit den Ultraorthodoxen.
+Die Huthi haben erstmals Riads Zentrum mit einer Rakete angegriffen, Trümmer trafen einen Büroturm und verletzten vier Menschen. Syrischen Insidern zufolge wurde dabei der syrische Marinechef getötet, offiziell ist von einem Unfall bei einem Manöver die Rede.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352301/koalition-in-israel-wackelt-bennett-zieht-rote-linien?ref=rss) · [Die Presse](https://www.diepresse.com/41517193/regierungsbildung-in-israel-eisenkot-strebt-einigung-mit-ultraorthodoxen-an) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss)
+→ [ORF](https://orf.at/stories/3450024/) · [Der Standard](https://www.derstandard.at/story/3000000352469/syrische-offiziere-bei-man246verunfall-in-saudi-arabien-get246tet?ref=rss) · [France 24](https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war)
 
-### Unwetter verschärft Not im Gazastreifen
+### Gaza-Stabilisierungstruppe vor erstem Einsatz
 
-Starkregen hat zahlreiche Zelte von Vertriebenen überflutet, beschädigte Gebäude drohen einzustürzen. Im Westjordanland riss das israelische Militär laut Bericht sechs jüdische Siedlungen ab.
+Die internationale Truppe will binnen 60 Tagen rund 500 Soldaten im Gazastreifen stationieren und die Entmilitarisierung vorantreiben. Gleichzeitig verschärft Regen die Lage: Tausende Zelte wurden überflutet, UN-Chef Guterres fordert Israel zu raschen Hilfsgenehmigungen auf.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352201/nahost-unwetter-versch228rft-not-im-zerst246rten-gazastreifen?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/gaza-unwetter-ueberflutungen-fluechtlingslager-100.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000352482/nahost-gaza-stabilisierungstruppe-will-500-soldaten-stationieren?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html) · [Der Standard](https://www.derstandard.at/story/3000000352554/nahost-lage-in-gaza-verschlimmert-guterres-erh246ht-druck-auf-israel?ref=rss)
 
 ## USA
 
-### Kongress beschließt Freigabe weiterer Epstein-Akten
+### Nvidia-Chef Huang räumt Chip-Schmuggel nach China ein
 
-Nach dem Repräsentantenhaus hat auch der US-Senat einstimmig ein Gesetz zur Freigabe weiterer Epstein-Akten beschlossen; es fehlt nur noch die Unterschrift von Präsident Trump. Zudem billigte ein Richter einen 35-Millionen-Dollar-Vergleich mit Epstein-Opfern.
+Bei einer dreistündigen Senatsanhörung räumte Jensen Huang ein, dass Nvidia-Chips wahrscheinlich illegal nach China gelangten. Auch Republikaner äußerten scharfe Kritik, Trump rückte von seiner Unterstützung ab, und der Chefjurist widersprach Huangs Darstellung.
 
-→ [ORF](https://orf.at/stories/3449934/) · [Der Standard](https://www.derstandard.at/story/3000000352288/us-senat-billigt-einstimmig-gesetz-zur-ver246ffentlichung-weiterer-epstein-akten?ref=rss) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii)
+→ [ORF](https://orf.at/stories/3450017/) · [Der Standard](https://www.derstandard.at/story/3000000352449/spannung-vor-oeffentlicher-befragung-von-in-senatsausschuss?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss)
 
-### Supreme Court uneins über Verbot von AR-15-Gewehren
+### Trump dementiert Berichte über Ablöse von Hegseth
 
-Der Oberste Gerichtshof verhandelte über Verbote von halbautomatischen Gewehren wie der AR-15, die bei Amokläufen eingesetzt wurden. Die Richter zeigten sich gespalten; die Entscheidung dürfte weitreichende Folgen für Waffengesetze der Bundesstaaten haben.
+Trump wies Berichte zurück, wonach er Verteidigungsminister Hegseth ablösen will. Laut Medienberichten sucht er jedoch einen Nachfolger, ohne dass ein Wunschkandidat zusagt.
 
-→ [SRF](https://www.srf.ch/news/international/waffengewalt-in-den-usa-oberster-gerichtshof-ist-gespalten-beim-verbot-der-ar-15) · [BBC](https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss)
+→ [ORF](https://orf.at/stories/3450031/) · [Der Standard](https://www.derstandard.at/story/3000000352327/trump-schaut-sich-nach-einem-nachfolger-fuer-vertidigungsminister-hegseth-um?ref=rss)
