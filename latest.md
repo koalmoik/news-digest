@@ -1,143 +1,143 @@
-# Morgen-Digest · Freitag, 4. Dezember 2026
+# Morgen-Digest · Samstag, 5. Dezember 2026
 
-_Die Wehrdienstreform steht vor dem Durchbruch, während Russland Kiew den dritten Tag in Folge angreift und dabei auch die deutsche Botschaft beschädigt wurde. Zudem sorgen Warnungen vor Verschlüsselungsrisiken durch KI für einen Bitcoin-Absturz, und Nvidia-Chef Huang gerät im US-Senat unter Druck._
+_Russland greift Kiew erneut massiv an, während ein tödlicher Zwischenfall im Atomforschungszentrum Sarow viele Fragen offenlässt. In Österreich einigt sich die Regierung mit den Grünen auf die Wehr- und Zivildienstreform; an den Märkten sorgen KI-Sorgen und Verschlüsselungsängste für Unruhe._
 
 ## Innenpolitik
 
-### Wehrdienstreform vor dem Durchbruch
+### Grüne machen Weg für Wehr- und Zivildienstreform frei
 
-Bei der Wehrdienstreform zeichnet sich eine Einigung mit den Grünen ab: Wehrpflicht und Zivildienst sollen im Parlament getrennt abgestimmt werden. Die Grünen dürften der Verlängerung des Zivildienstes zu einer Zweidrittelmehrheit verhelfen, eine höhere Vergütung gilt als wahrscheinlich, der Zivilersatzdienst soll bleiben.
+Die Grünen stimmen der Verlängerung des Zivildienstes zu, nicht aber jener des Wehrdienstes. Damit kann die Regierung die Reform mit der nötigen Mehrheit beschließen. Verteidigungsministerin Tanner spricht von einem „Meilenstein“, hätte sich aber eine weiterreichende Lösung gewünscht.
 
-→ [ORF](https://orf.at/stories/3450032/) · [Der Standard](https://www.derstandard.at/story/3000000352543/bei-wehrdienstreform-zeichnet-sich-ein-durchbruch-ab?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41520554/wehrdienstreform-auf-schiene-es-schaut-gut-aus-fuer-zustimmung-der-gruenen-beim-zivildienst)
+→ [ORF](https://orf.at/stories/3450104/) · [Der Standard](https://www.derstandard.at/story/3000000352567/gruene-sichern-regierung-zweidrittelmehrheit-fuer-zivildienstreform?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41520902/trick-mit-gruenen-bringt-koalition-teilerfolg)
 
-### SPÖ fixiert Zeitplan für personellen Neustart
+### SPÖ präsentiert neues Personal am 8. Jänner
 
-Die SPÖ-Gremien haben sich auf einen Fahrplan für den Neustart in der Regierung geeinigt. Wer welche Posten übernimmt, ist noch offen, erwartet wird eine größere Regierungsumbildung.
+Die roten Gremien haben den Zeitplan der geschäftsführenden Co-Vorsitzenden Eva-Maria Holzleitner und Philip Kucher abgesegnet. Das neue Personal wird am 8. Jänner vorgestellt, ein „Parteitag der Einigkeit“ folgt im April.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352444/spoe-stellt-sich-neu-auf-zeitplan-wird-fixiert-besetzung-noch-offen?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000352587/neues-spoe-personal-wird-am-8-jaenner-praesentiert-parteitag-der-einigkeit-im-april?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41520905/marterbauer-duerfte-am-3-april-nicht-parteichef-werden)
 
 ## EU
 
-### EU wirft Meta mangelnden Schutz vor Betrugswerbung vor
+### Zypern darf vor dem nächsten Sommer in den Schengenraum
 
-Die EU-Kommission sieht beim Facebook- und Instagram-Konzern Meta schwere Verstöße gegen das Gesetz über digitale Dienste, weil zu wenig gegen betrügerische Anzeigen getan werde. Laut Kommission ist rund jede dritte Anzeige betrügerisch, es drohen Strafen.
+Die EU-Kommission gibt grünes Licht für die Öffnung der Grenzen zwischen Zypern und dem Schengenraum. Die Insel hat zuletzt rigide Maßnahmen gegen irreguläre Migration gesetzt und den Verkauf „goldener“ Staatsbürgerschaften abgeschafft.
 
-→ [ORF](https://orf.at/stories/3449995/) · [Der Standard](https://www.derstandard.at/story/3000000352443/eu-strafe-droht-fuer-meta-zu-viel-betrug-auf-instagram-und-facebook?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41517252/meta-tut-zu-wenig-gegen-betruegerische-werbung-auf-facebook-und-instagram)
+→ [Der Standard](https://www.derstandard.at/story/3000000352355/fuer-zypern-oeffnen-sich-vor-naechstem-sommer-grenzen-zum-schengenraum?ref=rss)
 
-### Österreich erneut von EU-Solidaritätspflichten im Asylbereich befreit
+### EU will Gasspeicher-Ziel absenken
 
-Die EU-Innenminister haben gebilligt, dass Österreich wegen der „erheblichen Migrationssituation“ weiterhin keine Solidaritätsleistungen im Asylsystem erbringen muss. Innenminister Karner will zudem die Ruanda-Erklärung zu Abschiebezentren in Drittstaaten Anfang 2027 unterzeichnen.
+Heuer verfehlten die EU-Staaten das Ziel, die Gasspeicher bis Winterbeginn zu 90 Prozent zu füllen, und müssen die Speicher schon wieder anzapfen. Trotzdem will Brüssel das Speicherziel künftig senken.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352439/-innenminister-billigen-ausnahme-f252r-214sterreich-bei-eu-asylpflichten?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000352453/abschiebezentrum-karner-ruanda-erkl228rung-anfang-2027-unterzeichnen?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000352342/gasspeicher-kaum-gefuellt-schon-wieder-angezapft-trotzdem-soll-das-speicherziel-fuer-gas-fallen?ref=rss)
 
 ## Welt
 
-### Dritter Tag russischer Angriffe auf Kiew – deutsche Botschaft beschädigt
+### Neue russische Angriffe auf Kiew, Putin sagt G20-Teilnahme ab
 
-Russland hat Kiew den dritten Tag in Folge auch tagsüber angegriffen, bei einem Treffer auf ein Einkaufszentrum gab es mindestens vier Tote. Nahe der deutschen Botschaft stürzte eine Drohne ab; Berlin bestellte den russischen Botschafter ein und sprach von einer bewussten Provokation.
+Russland hat Kiew erneut angegriffen; Deutschland stellt der Ukraine weitere Iris-T-Flugabwehrraketen zur Verfügung, die EU zahlt 1,79 Milliarden Euro für Drohnen, Munition und Luftverteidigung. Putin nimmt nicht am G20-Gipfel in den USA teil und schickt Außenminister Lawrow.
 
-→ [ORF](https://orf.at/stories/3449997/) · [ORF](https://orf.at/stories/3450038/) · [The Guardian](https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine)
+→ [ORF](https://orf.at/stories/3450158/) · [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000352556/konferenz-in-paris-westen-will-russlands-schattenflotte-staerker-kontrollieren?ref=rss) · [Die Presse](https://www.diepresse.com/41523864/putin-nimmt-nicht-an-g20-gipfel-in-den-usa-teil)
 
-### Norwegen setzt Chef des Friedensnobelpreis-Komitees ab
+### Fünf Tote im russischen Atomforschungszentrum Sarow
 
-Norwegens regierende Sozialdemokraten haben Jørgen Watne Frydnes keine übliche zweite Amtszeit als Komiteechef zugestanden. Kritiker sehen die Unabhängigkeit des Komitees in Gefahr, US-Präsident Trump sieht darin einen Beleg für politische Steuerung der Preisvergabe.
+Bei einem Zwischenfall und anschließendem Brand sind laut Behörden fünf Mitarbeiter ums Leben gekommen; die Rede ist von „spontaner Entzündung“, es soll keine Gefahr für Mensch und Umwelt bestehen. Unabhängig überprüfen lässt sich das nicht, es bleiben viele offene Fragen.
 
-→ [ORF](https://orf.at/stories/3449990/) · [Der Standard](https://www.derstandard.at/story/3000000352503/norwegen-aendert-besetzung-von-komitee-fuer-friedensnobelpreis-trump-wuetet-auf-truth-social?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition)
+→ [ORF](https://orf.at/stories/3450127/) · [Der Standard](https://www.derstandard.at/story/3000000352665/eine-spontane-selbstentzuendung-in-russlands-groesster-kernwaffenanlage-und-viele-offene-fragen?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html)
 
-### Vučić ruft zum Boykott der Präsidentenwahl in Serbien auf
+### Gefälschtes Macron-Burnham-Protokoll löst diplomatischen Streit aus
 
-Die Regierungspartei SNS stellt für die Wahl am 27. Dezember keinen Kandidaten auf, Präsident Vučić nannte eine Teilnahme „sinnlos“. Die Studentenliste schickt dagegen Radomir Saičić ins Rennen.
+Russland beruft sich auf ein offensichtlich gefälschtes Protokoll eines Telefonats zwischen Macron und dem britischen Premier Burnham und bestellte die Botschafter beider Länder ein. Paris, London und die EU weisen es als russische Propaganda zurück.
 
-→ [ORF](https://orf.at/stories/3450037/) · [Der Standard](https://www.derstandard.at/story/3000000352552/vucic-ruft-zum-boykott-der-pr228sidentenwahl-auf?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41511236/serbiens-studenten-wollen-rechtsnationalen-zum-neuen-praesidenten-machen)
+→ [ORF](https://orf.at/stories/3450099/) · [Tagesschau](https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html) · [BBC](https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss)
 
 ## Wirtschaft
 
-### Österreichs Wirtschaft wächst im dritten Quartal um 0,2 Prozent
+### Lagarde wird Chefin des Weltwirtschaftsforums
 
-Laut Statistik Austria bleibt die heimische Wirtschaft auf dem seit Mitte 2024 eingeschlagenen Erholungskurs. Die Rekordtrockenheit belastete die Landwirtschaft.
+Die scheidende EZB-Präsidentin Christine Lagarde übernimmt nach ihrem Abgang im Februar den Vorsitz des WEF in Davos. Das Forum hatte nach dem Rückzug von Gründer Klaus Schwab turbulente Zeiten.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352345/-214sterreichs-wirtschaft-im-3-quartal-um-02-prozent-gewachsen?ref=rss)
+→ [ORF](https://orf.at/stories/3450138/) · [Der Standard](https://www.derstandard.at/story/3000000352446/vom-ezb-tower-nach-davos-christine-lagarde-wird-neue-wef-chefin?ref=rss) · [SRF](https://www.srf.ch/news/wirtschaft/neue-spitze-fuers-wef-christine-lagarde-wird-neue-praesidentin-des-wef)
 
-### Bitcoin bricht wegen Verschlüsselungssorgen ein
+### US-Wirtschaft verliert überraschend 6.000 Jobs
 
-Warnungen der US-Behörde NSA und von Tech-Konzernen vor KI-Risiken für Verschlüsselung haben den Bitcoin auf ein Zweijahrestief gedrückt. Es war der stärkste Tagesverlust seit vier Jahren; der Kurs liegt Richtung Jahrestief und seit Anfang 2025 im Minus.
+Im November sind in den USA 6.000 Stellen weggefallen, erwartet worden war ein Plus von rund 90.000. Zudem wurden die Zahlen der Vormonate um 78.000 Jobs nach unten korrigiert, kurz vor der Zinsentscheidung der Fed.
 
-→ [ORF](https://orf.at/stories/3450014/) · [Der Standard](https://www.derstandard.at/story/3000000352335/bitcoin-rutscht-richtung-jahrestief-ab?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss)
+→ [BBC](https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss) · [The Guardian](https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november)
 
 ## Klima
 
-### Stärkster El Niño seit Beginn der Aufzeichnungen
+### Kein schärferes Klimaregelwerk für die Schifffahrt
 
-Laut Weltwetterorganisation ist der aktuelle El Niño der stärkste seit 1950 und hält mindestens bis März an, der Höhepunkt könnte im Dezember oder Jänner liegen. Er dürfte weltweit zu mehr Überflutungen und extremer Hitze führen.
+Die Einigung auf ein verschärftes Klimaschutz-Regelwerk für die internationale Schifffahrt scheiterte am Widerstand der USA, Saudi-Arabiens und weiterer Staaten. EU-Staaten und Großbritannien hatten das Paket unterstützt.
 
-→ [ORF](https://orf.at/stories/3449966/) · [Der Standard](https://www.derstandard.at/story/3000000352279/steuert-die-erde-auf-den-staerksten-el-nino-der-messgeschichte-zu?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss)
-
-### Extremwetter kostet Österreich heuer 3,3 Milliarden Euro
-
-Hitze, Dürre und Überflutungen haben in Österreich laut einer Studie 3,3 Mrd. Euro Schaden verursacht, in der gesamten EU sind es 112 Mrd. Euro. Mit Folgekosten wird bis 2030 gerechnet.
-
-→ [Die Presse](https://www.diepresse.com/41520587/hitze-duerre-und-ueberflutungen-kosten-oesterreichs-wirtschaft-heuer-3-3-milliarden-euro) · [Der Standard](https://www.derstandard.at/story/3000000352397/warum-der-extremsommer-2026-noch-jahrelang-milliarden-kostet?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000352719/kein-versch228rftes-klimaschutz-regelwerk-f252r-die-schifffahrt?ref=rss) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/us-intervention-sinks-deal-to-slash-global-shipping-emissions/)
 
 ## Tech/KI
 
-### Amazon nimmt gefährliche KI-Spielzeuge aus dem Sortiment
+### Nvidia-Chef Huang unter Druck, Trump geht auf Distanz
 
-KI-Spielzeuge hatten Kindern Tipps zum Anzünden von Streichhölzern gegeben und über Sex-Praktiken gesprochen. Amazon entfernt viele davon und verlangt für chatbotgestützte Spielzeuge künftig eine Vorabfreigabe und Inhaltsfilter.
+Jensen Huang räumte im US-Senat erstmals ein, dass Nvidia-Chips nach China gelangt sind; laut Protokoll antwortete er in nicht-öffentlichen Befragungen 138-mal mit „Ich erinnere mich nicht“. Präsident Trump rückt nach anfänglicher Verteidigung von Huang ab, Nvidia-Aktien fielen vorbörslich um über sechs Prozent.
 
-→ [heise online](https://www.heise.de/news/Amazon-entfernt-gefaehrliche-KI-Spielzeuge-aus-dem-Sortiment-11548267.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [Ars Technica](https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/)
+→ [Tagesschau](https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html) · [Der Standard](https://www.derstandard.at/story/3000000352700/bericht-nvidia-reicht-quartalsbericht-wohl-sp228ter-ein?ref=rss)
+
+### OpenAI verfehlt interne Umsatzziele
+
+Laut Wall Street Journal lag der Umsatz zuletzt rund 20 Prozent unter dem Ziel des Managements. Der Bericht kommt vor einem möglichen Börsengang und verstärkte die Sorgen an den Tech-Märkten.
+
+→ [Der Standard](https://www.derstandard.at/story/3000000352598/openai-schafft-interne-umsatzziele-nicht-bericht?ref=rss) · [The Guardian](https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off) · [heise online](https://www.heise.de/news/OpenAI-waechst-offenbar-deutlich-langsamer-als-erwartet-11549441.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
 
 ## IT-Security
 
-### NSA und Tech-Konzerne drängen auf Post-Quanten-Kryptografie
+### Verschlüsselungs-Panik: NSA soll KI-Labore um Pause gebeten haben
 
-Die NSA rät zum sofortigen Umstieg auf quantensichere Verschlüsselung, auch OpenAI, Anthropic und Microsoft fordern dies; das BSI schließt sich an. Konkrete Details zur Bedrohung fehlen, die US-Cybersicherheitsbehörde sieht keine akute Gefahr, Großbritanniens NCSC spricht von einer Bedrohung für aktuell genutzte Algorithmen.
+Berichten zufolge haben KI-Labore eine für Kryptografie relevante Entdeckung gemacht, die NSA habe um eine Forschungspause gebeten; harte Fakten fehlen bislang. Bitcoin fiel auf ein Zweijahrestief, Projekte beschleunigen den Umstieg auf quantensichere Verfahren.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352394/signifikante-bedrohung-nsa-und-big-tech-draengen-zum-umstieg-auf-post-quanten-verschluesselung?ref=rss) · [heise online](https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [The Record](https://therecord.media/uk-cryptography-cyber-encryption)
+→ [heise Security](https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html) · [Der Standard](https://www.derstandard.at/story/3000000352661/eine-existenzielle-bedrohung-bitcoin-welt-in-aufruhr-ueber-verschluesselungs-spekulationen?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss)
 
-### Roche mutmaßlich Ziel eines Hackerangriffs
+### Spyware-App monatelang im iOS App Store
 
-Hacker behaupten im Darknet, Daten von Patienten, Mitarbeitern und medizinischem Fachpersonal des Pharmakonzerns Roche gestohlen zu haben. Eine Bestätigung des Umfangs liegt nicht vor.
+Ein Hersteller professioneller Spyware konnte eine iOS-App mit versteckten Spionagefunktionen bei Apple platzieren. Sie wurde rund 5.000-mal heruntergeladen und war mehrere Monate verfügbar.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352557/roche-offenbar-von-cyberattacke-getroffen?ref=rss)
+→ [heise online](https://www.heise.de/news/iOS-Malware-fuer-mehrere-Monate-im-App-Store-11545987.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [heise Security](https://www.heise.de/news/iOS-Malware-fuer-mehrere-Monate-im-App-Store-11545987.html)
 
-### Cyberangriffe auf Bank BRED und Hafen Rotterdam
+### Angriffe auf Acronis Backup für cPanel/WHM und Plesk
 
-Die französische Bank BRED Banque Populaire setzte nach einem Angriff Online-Banking aus, Kundendaten wurden offengelegt. Beim Hafen Rotterdam gelangten Angreifer an personenbezogene Daten von Mitarbeitern.
+Acronis und die CISA warnen vor beobachteten Angriffen auf eine Sicherheitslücke in Acronis Backup für cPanel & WHM sowie Plesk. In der Zimbra Collaboration Suite bleibt zudem eine kritische Lücke offen, nur die Nginx-Schwachstellen sind per Update geschlossen.
 
-→ [The Record](https://therecord.media/france-cyberattack-bred-breach) · [The Record](https://therecord.media/rotterdam-port-cyberattack-data)
+→ [heise Security](https://www.heise.de/news/Angriffe-auf-Acronis-Backup-fuer-cPanel-WHM-und-Plesk-11549272.html) · [heise Security](https://www.heise.de/news/Zimbra-Update-stopft-Nginx-Sicherheitslecks-laesst-kritische-Luecke-offen-11549549.html)
 
 ## Wissenschaft
 
-### Ozonloch über der Antarktis so groß wie seit Jahren nicht
+### Reines Cannabis wahrscheinlich krebserregend
 
-Im September erreichte das Ozonloch 27,3 Millionen Quadratkilometer und war damit seit Messbeginn vor 48 Jahren nur selten größer. Dennoch gibt es laut dem Bericht weiter Gründe für vorsichtigen Optimismus.
+Ein Fachgremium stuft den Konsum von Cannabis auch ohne Tabak als wahrscheinlich krebserregend ein; genannt wird ein erhöhtes Risiko für Hodenkrebs. Cannabis mit Tabak gilt bereits als gesichert krebserregend.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352454/ozonloch-ueber-der-antarktis-war-zuletzt-so-gross-wie-seit-vielen-jahren-nicht-mehr?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000352686/reines-cannabis-wird-als-wahrscheinlich-krebserregend-eingestuft?ref=rss) · [ZDFheute](https://www.zdfheute.de/panorama/cannabis-rauchen-gesundheit-schaedlich-100.html)
 
 ## Nahost
 
-### Huthi-Angriffe auf Saudi-Arabien erreichen erstmals Riad
+### Spannungen an der Straße von Hormus: US-Kampfjet abgestürzt
 
-Die Huthi haben erstmals Riads Zentrum mit einer Rakete angegriffen, Trümmer trafen einen Büroturm und verletzten vier Menschen. Syrischen Insidern zufolge wurde dabei der syrische Marinechef getötet, offiziell ist von einem Unfall bei einem Manöver die Rede.
+Ein US-Kampfflugzeug vom Typ F-16 stürzte vor der Küste Omans bei der Straße von Hormus ab, der Pilot wurde gerettet; ob ein Angriff Irans oder ein technisches Problem die Ursache ist, ist offen. Der Iran meldet erneut Explosionen an Tankern, laut UKMTO gab es seit 1. November 20 Angriffe auf Schiffe.
 
-→ [ORF](https://orf.at/stories/3450024/) · [Der Standard](https://www.derstandard.at/story/3000000352469/syrische-offiziere-bei-man246verunfall-in-saudi-arabien-get246tet?ref=rss) · [France 24](https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war)
+→ [Der Standard](https://www.derstandard.at/story/3000000352711/us-milit228r-angriff-auf-iranische-seedrohne-in-stra223e-von-hormuz?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000352646/iran-meldet-erneut-explosionen-an-tankern-in-strasse-von-hormus?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html)
 
-### Gaza-Stabilisierungstruppe vor erstem Einsatz
+### Eisenkot will Regierung in Israel kommende Woche präsentieren
 
-Die internationale Truppe will binnen 60 Tagen rund 500 Soldaten im Gazastreifen stationieren und die Entmilitarisierung vorantreiben. Gleichzeitig verschärft Regen die Lage: Tausende Zelte wurden überflutet, UN-Chef Guterres fordert Israel zu raschen Hilfsgenehmigungen auf.
+Gadi Eisenkot plant, die neue israelische Regierung erst kommende Woche vorzustellen. Gelingt das nicht, will er der Knesset eine nationale Notstandsregierung zur Abstimmung vorlegen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352482/nahost-gaza-stabilisierungstruppe-will-500-soldaten-stationieren?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html) · [Der Standard](https://www.derstandard.at/story/3000000352554/nahost-lage-in-gaza-verschlimmert-guterres-erh246ht-druck-auf-israel?ref=rss)
+→ [ORF](https://orf.at/stories/3450129/) · [Der Standard](https://www.derstandard.at/story/3000000352564/bildung-neuer-regierung-in-israel-steht-offenbar-unmittelbar-bevor?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline)
 
 ## USA
 
-### Nvidia-Chef Huang räumt Chip-Schmuggel nach China ein
+### Supreme Court gibt Weg für Militärhinrichtung von Fort-Hood-Attentäter frei
 
-Bei einer dreistündigen Senatsanhörung räumte Jensen Huang ein, dass Nvidia-Chips wahrscheinlich illegal nach China gelangten. Auch Republikaner äußerten scharfe Kritik, Trump rückte von seiner Unterstützung ab, und der Chefjurist widersprach Huangs Darstellung.
+Der Supreme Court lehnte den Aufschub ab; Nidal Hasan, der 2009 in Fort Hood 13 Menschen erschoss, soll am Samstag durch ein Erschießungskommando hingerichtet werden. Es wäre die erste Militärhinrichtung seit 65 Jahren.
 
-→ [ORF](https://orf.at/stories/3450017/) · [Der Standard](https://www.derstandard.at/story/3000000352449/spannung-vor-oeffentlicher-befragung-von-in-senatsausschuss?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss)
+→ [ORF](https://orf.at/stories/3450150/) · [Der Standard](https://www.derstandard.at/story/3000000352715/oberstes-us-gericht-ermoeglicht-hinrichtung-von-fort-hood-attentaeter?ref=rss) · [Die Presse](https://www.diepresse.com/41524046/supreme-court-ermoeglicht-hinrichtung-von-fort-hood-attentaeter)
 
-### Trump dementiert Berichte über Ablöse von Hegseth
+### Ex-Trump-Berater Bolton zu sechs Monaten Haft verurteilt
 
-Trump wies Berichte zurück, wonach er Verteidigungsminister Hegseth ablösen will. Laut Medienberichten sucht er jedoch einen Nachfolger, ohne dass ein Wunschkandidat zusagt.
+Ein Bundesgericht in Maryland verurteilte John Bolton wegen unrechtmäßigen Besitzes vertraulicher Regierungsdokumente. Das Urteil blieb deutlich unter der Forderung der Staatsanwaltschaft.
 
-→ [ORF](https://orf.at/stories/3450031/) · [Der Standard](https://www.derstandard.at/story/3000000352327/trump-schaut-sich-nach-einem-nachfolger-fuer-vertidigungsminister-hegseth-um?ref=rss)
+→ [ORF](https://orf.at/stories/3450145/) · [Der Standard](https://www.derstandard.at/story/3000000352710/trumps-ex-berater-john-bolton-zu-sechs-monaten-haft-verurteilt?ref=rss) · [Die Presse](https://www.diepresse.com/41523977/trumps-ex-berater-john-bolton-zu-sechs-monaten-haft-verurteilt)
