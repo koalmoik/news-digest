@@ -1,143 +1,137 @@
-# Morgen-Digest · Sonntag, 6. Dezember 2026
+# Morgen-Digest · Montag, 7. Dezember 2026
 
-_Russland greift die Ukraine verstärkt an zivilen Zielen an, die EU spricht von möglichen Kriegsverbrechen; in den USA fand die erste Militärhinrichtung seit 65 Jahren statt. In Österreich sorgen die China-Reise des Kanzlers und der ÖVP-Hochschulplan für Debatten, am Finanzmarkt bricht der Bitcoin wegen Krypto-Sorgen ein._
+_Die Reformpartnerschaft von Bund, Ländern und Gemeinden geht diese Woche ins Finale, während in Israel Gadi Eisenkot den Sturz von Netanjahu vorbereitet. International stehen die Wahl in Sachsen-Anhalt, der Schulterschluss von Le Pen und Meloni sowie ein Cyberangriff auf LG im Fokus._
 
 ## Innenpolitik
 
-### Staatsschutz prüft Kanzleramts-Mitarbeiter nach China-Reise
+### Reformpartnerschaft geht ins Finale
 
-Zwei Mitarbeiter von Bundeskanzler Stocker hatten auf der China-Reise entgegen den Sicherheitsvorgaben ihre regulären Diensthandys dabei. Laut einem Sprecher wurden die Geräte nicht verwendet; der Verfassungsschutz ermittelt dennoch.
+Nach rund eineinhalb Jahren Verhandlungen zwischen Bund, Ländern und Gemeinden sollen am Montag bei einem Gipfel im Kanzleramt die Ergebnisse feststehen. Im Gesundheitsbereich ist geplant, Wahlärzten aktiv einen Sonder-Kassenvertrag anzubieten; Zwangsverpflichtung und Honorarobergrenze sollen vom Tisch sein. Die Ärztekammer kritisiert fehlende Einbindung und kündigt einen Aktionstag an.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352749/staatsschutz-prueft-mitarbeiter-von-kanzler-stocker-nach-china-besuch?ref=rss) · [Die Presse](https://www.diepresse.com/41524300/verfassungsschutz-ermittelt-nach-stockers-reise-nach-china)
+→ [Der Standard](https://www.derstandard.at/story/3000000352227/die-letzten-meter-zu-den-reformen?ref=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/innenpolitik/finale-bei-verhandlungen-der-reformpartnerschaft-art-688041) · [Der Standard](https://www.derstandard.at/story/3000000352829/wahlaerzten-wird-sonder-kassenvertrag-angeboten-kritik-an-gesundheitsplaenen?ref=rss)
 
-### ÖVP will höhere Studiengebühren und höhere Mindeststudienleistung
+### Fiskalratschef Badelt drängt auf weitere Budgetreformen
 
-Die ÖVP legt einen Sieben-Punkte-Plan zur Hochschulstrategie vor: Die Studiengebühr soll nominell auf rund 700 Euro pro Semester verdoppelt werden, die ECTS-Pflicht sei mit 16 Punkten „lächerlich“ niedrig. Zudem sollen die Uni-Senate an Einfluss verlieren; es gibt Widerstand, ein Entwurf der Strategie soll bis Ende des ersten Quartals 2027 vorliegen.
+Fiskalratspräsident Christoph Badelt warnte in der ORF-„Pressestunde“, dass es ohne weitere Reformen in fünf Jahren neue Sparpakete gebe. Auch die Sozialhilfe-Reform kritisierte er scharf.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352583/oevp-will-hoehere-studiengebuehren-uni-senate-entmachten-und-kettenvertragsregel-beibehalten?ref=rss) · [Die Presse](https://www.diepresse.com/41524580/16-ects-punkte-laecherlich-oevp-fordert-hoehere-mindeststudienleistung-und-hoehere-studiengebuehren) · [ORF](https://orf.at/stories/3450199/)
+→ [ORF](https://orf.at/stories/3450257/) · [Der Standard](https://www.derstandard.at/story/3000000352835/badelt-draengt-auf-reformen-sonst-drohen-viel-groessere-sparpakete?ref=rss)
 
 ## EU
 
-### EU: Russische Angriffe auf Zivilisten womöglich Kriegsverbrechen
+### Le Pen und Meloni suchen Schulterschluss in Rom
 
-Die EU verurteilte die verstärkten russischen Angriffe auf zivile Ziele in der Ukraine, bei denen zuletzt mehr als 20 Menschen getötet wurden. Außenbeauftragte Kaja Kallas wirft Moskau vor, gezielt Zivilisten zu treffen und mit Beginn des Winters eine humanitäre Krise auslösen zu wollen.
+Die französische Rechtspopulistin Marine Le Pen war Ehrengast beim Politikfestival von Italiens Premierin Giorgia Meloni. Beide kündigten eine vertiefte Zusammenarbeit an; Le Pen will gemeinsam mit Italien und Spanien die EU reformieren. Das könnte die Kräfteverhältnisse im rechten Lager in Brüssel verschieben.
 
-→ [ORF](https://orf.at/stories/3450185/) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/recent-russia-attacks-on-ukraine-could-be-war-crimes-eu/)
+→ [ORF](https://orf.at/stories/3450272/) · [ORF](https://orf.at/stories/3450281/) · [Der Standard](https://www.derstandard.at/story/3000000352879/le-pen-bei-meloni-rechte-schwesterlichkeit-am-circus-maximus?ref=rss)
 
-### EU-Staaten erwägen weitere Lockerung des Verbrenner-Verbots
+### Slowenen lehnen Steuersenkung und Gesundheitsreform ab
 
-Hauptstädte prüfen laut Bericht eine neue Fahrzeugkategorie, die den Markt für Autos mit Verbrennungsmotor auch nach 2035 vergrößern könnte. Das wäre eine weitere Aufweichung des geplanten Aus für Benzin- und Dieselautos.
+In einem Referendum stimmten die Slowenen gegen eine Steuersenkung für Spitzenverdiener und eine teilweise Liberalisierung des Gesundheitssystems. Für die Regierung ist das eine Niederlage, der Premier will laut Bericht dennoch bei seinem Kurs eines „billigen Staates“ bleiben.
 
-→ [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/capitals-consider-further-rollback-of-eus-petrol-diesel-car-ban/)
+→ [Der Standard](https://www.derstandard.at/story/3000000352896/slowenen-lehnen-steuersenkung-f252r-spitzenverdiener-ab?ref=rss) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/slovenians-reject-contested-tax-healthcare-reform/)
 
 ## Welt
 
-### Russland greift verstärkt zivile Ziele in der Ukraine an
+### Ukraine: Armeechef sieht keinen Grund für Verhandlungen
 
-In der Nacht auf Samstag gab es bei russischen Angriffen auf Kyjiw mehrere Tote und Verletzte, nachdem ein Tag der Trauer für die Opfer der Vorwoche begangen worden war. Der Kreml bezeichnet Gespräche mit den Europäern als sinnlos; die CIA sieht Putin laut Chef Ratcliffe erst im Frühjahr offen für Diplomatie.
+Der ukrainische Armeechef Mychajlo Drapatyj erklärt, die Front habe sich stabilisiert und der russische Vormarsch sei verlangsamt; es gebe „absolut keinen Grund“ zu verhandeln. CIA-Chef Ratcliffe rechnet damit, dass Putin frühestens im Frühjahr offen für Diplomatie ist.
 
-→ [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000352705/tote-und-verletzte-bei-russischen-angriffen-auf-kyjiw?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html) · [ORF](https://orf.at/stories/3450190/)
+→ [Die Presse](https://www.diepresse.com/41527380/kiews-armeechef-ukraine-hat-absolut-keinen-grund-sich-an-den-verhandlungstisch-zu-setzen) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/ukrainischer-armeechef-warnt-vor-zugestaendnissen-an-russland-art-688051) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html)
 
-### Pakistan: Geiselnahme an Reko-Diq-Mine endet mit acht Toten
+### Sachsen-Anhalt: CDU will AfD-Ministerpräsidenten verhindern
 
-Angreifer überfielen in Belutschistan ein Arbeiterlager des Kupfer- und Goldprojekts Reko Diq von Barrick Mining. Bei der Befreiung durch die Armee starben acht Menschen, darunter ein Australier und zwei Südafrikaner; Pakistans Regierung erhebt Vorwürfe gegen Indien.
+Vor der Wahl des Ministerpräsidenten am Dienstag hat sich die CDU auf Tamara Zieschang als eigene Kandidatin geeinigt. AfD-Spitzenkandidat Siegmund fehlen nur drei Stimmen zur Mehrheit; es wäre der erste AfD-Regierungschef in Deutschland.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352779/separatisten-252berfallen-bergbauprojekt-in-pakistan-geiseln-genommen?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html) · [BBC](https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss)
+→ [Tagesschau](https://www.tagesschau.de/inland/cdu-kandidatin-100.html) · [Die Presse](https://www.diepresse.com/41527382/sachsen-anhalt-cdu-will-afd-kandidaten-siegmund-als-ministerpraesident-verhindern) · [Der Standard](https://www.derstandard.at/story/3000000352901/cdu-schl228gt-zieschang-f252r-wahl-in-sachsen-anhalt-vor?ref=rss)
 
-### Venezuela: Regierungsanhänger greifen Konvoi von Machado an
+### Nigeria: Fast 100 Tote bei Angriffen auf Dörfer
 
-Anhänger des Regimes griffen einen Autokonvoi der Oppositionsführerin und Friedensnobelpreisträgerin María Corina Machado an. Sie war im Oktober aus dem Exil zurückgekehrt und fordert Präsidentschaftswahlen im kommenden Jahr.
+Bei Angriffen auf mindestens elf Dörfer im Bundesstaat Plateau im Zentrum Nigerias wurden laut einem Gemeindevertreter 98 Menschen getötet. Die Hintergründe sind noch unklar, die Opfer waren überwiegend Christen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352792/venezuela-regierungsanh228nger-greifen-konvoi-von-machado-an?ref=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/konvoi-von-oppositioneller-machado-in-venezuela-angegriffen-art-687912)
+→ [ORF](https://orf.at/stories/3450273/) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss) · [Tagesschau](https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html)
 
 ## Wirtschaft
 
-### Bitcoin fällt auf rund 42.000 Dollar – Angst vor KI-Angriffen auf Verschlüsselung
+### Bitcoin erholt sich nach Absturz wegen KI-Sorgen
 
-Der Bitcoin-Kurs sank zeitweise unter 42.000 Dollar, den tiefsten Stand seit Jänner 2024. Auslöser sind Berichte und Gerüchte, KI könnte gängige Verschlüsselungsverfahren knacken, sowie eine NSA-Warnung.
+Der Bitcoin hatte zuletzt seinen tiefsten Stand seit fast drei Jahren erreicht, weil die Furcht wächst, dass KI die Verschlüsselung von Kryptowährungen knacken könnte. Auslöser war auch ein von Martin Shkreli verbreitetes Quantengerücht, das OpenAI dementierte. Nun gibt es eine vorläufige Erholung.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352768/bitcoin-crash-geht-weiter-kurs-naehert-sich-40000-dollar?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41523382/bitcoin-faellt-auf-42000-dollar-knackt-die-ki-den-bitcoin-code) · [ZDFheute](https://www.zdfheute.de/wirtschaft/bitcoin-finanzmarkt-kryptowaehrung-verfall-auswirkung-100.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000352862/auf-den-absturz-folgt-bei-bitcoin-eine-erholung?ref=rss) · [ORF](https://orf.at/stories/3450282/) · [Der Standard](https://www.derstandard.at/story/3000000352845/von-martin-shkreli-verbreitetes-quantengeruecht-liess-bitcoin-kurs-crashen?ref=rss)
 
-### Mercedes-Benz erhält alle deutschen Werke, Belegschaft arbeitet länger
+### Rüstungsumsätze auf Rekordhoch
 
-Konzern, Betriebsrat und IG Metall einigten sich: Die Beschäftigten arbeiten 2,5 Stunden pro Woche mehr zum gleichen Lohn, dafür bleiben alle Standorte in Deutschland erhalten. Zudem sind Milliardeninvestitionen geplant.
+Laut dem Friedensforschungsinstitut SIPRI stiegen die Umsätze der 100 größten Rüstungskonzerne 2025 um 7,7 Prozent auf einen neuen Höchstwert. Kriege und weltweite Aufrüstung treiben die Entwicklung.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352782/mercedes-benz-angestellte-muessen-25-stunden-pro-woche-mehr-arbeiten-zum-gleichen-lohn?ref=rss) · [ORF](https://orf.at/stories/3450221/) · [Tagesschau](https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html)
-
-### Arbeitslosigkeit in Österreich steigt weiter über 400.000
-
-Die schwache Konjunktur belastet den Arbeitsmarkt: Mehr als 400.000 Menschen sind ohne Job. Der Standard fragt, wie Österreich aus der Lage herauskommt, und verweist auf den Widerspruch zu Forderungen nach längerem Arbeiten.
-
-→ [Der Standard](https://www.derstandard.at/story/3000000351274/die-arbeitslosigkeit-steigt-und-steigt-wie-kommt-oesterreich-da-raus?ref=rss)
+→ [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/weltweite-ruestungsindustrie-umsaetze-auf-rekordhoch-art-688050) · [Tagesschau](https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html)
 
 ## Klima
 
-### Stärkster El Niño seit Messbeginn treibt Extremwetter
+### Super-El-Niño bedroht Tierwelt im Pazifik
 
-Laut BBC ist der aktuelle El Niño der stärkste jemals verzeichnete und trägt zu Extremwetter von Überschwemmungen bis zu Waldbränden in vielen Weltregionen bei.
+Das diesmal extrem stark ausfallende Klimaphänomen El Niño gefährdet die einzigartige Tierwelt des östlichen Pazifikraums. Heftige Regenfälle führten zuletzt etwa in Ecuador zu Erdrutschen und Überschwemmungen mit mehreren Toten.
 
-→ [BBC](https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss)
+→ [Salzburger Nachrichten 🔒](https://www.sn.at/panorama/international/super-el-nino-bedroht-tierwelt-im-und-um-den-pazifik-art-688056) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss)
 
 ## Tech/KI
 
-### Nvidia-Chef Huang sagte 138 Mal „Ich kann mich nicht erinnern“
+### US-Regierung will KI-Kryptografieforschung beaufsichtigen
 
-Ein vom US-Kongress teilweise veröffentlichtes Protokoll einer nichtöffentlichen, fast zwölfstündigen Befragung zeigt über 250 Erinnerungslücken oder Wissenslücken von Jensen Huang. Es folgt auf seine harte öffentliche Anhörung im Senat.
+Laut Berichten erwägt die NSA strenge Regeln: Forscher in der KI-Branche sollen für sensible Verschlüsselungsarbeiten eine staatliche Sicherheitsfreigabe benötigen. OpenAI-Chef Sam Altman sagte, die US-Regierung wolle die Kryptografie-Arbeit führender KI-Firmen überwachen. Die Unternehmen kritisieren die Pläne.
 
-→ [ORF](https://orf.at/stories/3450161/) · [Der Standard](https://www.derstandard.at/story/3000000352734/nvidia-chef-huang-versagte-vor-us-kongress-138-mal-die-erinnerung?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss)
-
-### MI6-Chefin warnt vor „katastrophalen Risiken“ durch KI
-
-In einer seltenen öffentlichen Rede in Doha sagte Blaise Metreweli, KI könne etwa chemische oder biologische Waffen leichter verfügbar machen. Sie erwartet 2027 eine „komplexe, umkämpfte“ Welt und warnte vor Desinformation und Cyberstörungen.
-
-→ [Der Standard](https://www.derstandard.at/story/3000000352766/britische-geheimdienstchefin-warnt-vor-potenziell-katastrophalen-risiken-von-ki?ref=rss) · [Die Presse](https://www.diepresse.com/41525301/fuer-2027-sehe-ich-eine-welt-des-unfriedens-die-komplex-umkaempft-und-auf-eskalationskurs-ist) · [The Guardian](https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning)
+→ [Der Standard](https://www.derstandard.at/story/3000000352899/insider-us-geheimdienst-nsa-erw228gt-strenge-ki-kryptografie-regeln?ref=rss) · [France 24](https://www.france24.com/en/technology/20261207-us-government-oversight-ai-cryptography-altman)
 
 ## IT-Security
 
-### OpenAI und Anthropic: Schwächen in Verschlüsselung der NSA gemeldet
+### LG stoppt nach Cyberangriff weltweit die Batterieproduktion
 
-Beide KI-Firmen sagen, sie hätten bei Tests Schwachstellen in Sicherheitsverfahren zur Datenverschlüsselung entdeckt und der NSA gemeldet, was zu einer US-Warnung führte. Sie beschleunigen nun Schutzmaßnahmen; post-quantum-sichere Kryptografie gilt als Lösung.
+LG Energy Solution hat nach einem Cyberangriff die Produktion an allen Standorten weltweit eingestellt; Netzwerksysteme wurden abgeschaltet, um weiteren Schaden zu verhindern. Wann der Betrieb wieder anläuft, ist offen.
 
-→ [BBC](https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards) · [Der Standard](https://www.derstandard.at/story/3000000352649/was-ist-post-quantum-kryptografie-und-warum-schickt-sie-bitcoin-auf-talfahrt?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000352905/lg-stoppt-wegen-cyberangriff-weltweite-batterieproduktion?ref=rss) · [SRF](https://www.srf.ch/news/international/nach-cyberangriff-lg-stoppt-weltweite-batterieproduktion) · [Salzburger Nachrichten 🔒](https://www.sn.at/wirtschaft/welt/lg-stoppt-wegen-cyberangriff-batterieproduktion-weltweit-art-688053)
 
-### Cyberangriff legt griechische Steuerseite zeitweise lahm
+### Mutmaßlich iranische Hacker greifen US-Gefängnisse an
 
-Die Steuerplattform der griechischen Behörden wurde nach einem Hackerangriff auf Regierungssysteme vorübergehend vom Netz genommen. Die Behörden untersuchen Ausmaß und Ursprung.
+Bei Cyberangriffen auf US-Gefängnisse wurden persönliche Daten von Häftlingen gestohlen. Auf Tablets der Inhaftierten erschienen zudem plötzlich Bombendrohungen. Die Angreifer werden dem Iran zugeordnet.
 
-→ [BBC](https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss)
+→ [heise Security](https://www.heise.de/news/Bei-wohl-iranischen-Cyberangriffen-auf-US-Gefaengnisse-Gefangenendaten-gestohlen-11551072.html)
 
 ## Wissenschaft
 
-### Österreichs Schüler holen erstmals Medaillen bei Astrophysik-Olympiade
+### Gaia liefert 40-mal detailreichere Milchstraßendaten
 
-Bei der Internationalen Astrophysik-Olympiade in Hanoi gewann Lukas Doktor aus Mattersburg Bronze. Es sind die ersten Medaillen für Österreich bei diesem Wettbewerb.
+Das europäische Weltraumteleskop Gaia hat neue Daten zur Milchstraße veröffentlicht, die rund 40-mal detailreicher sind als die bisherigen. Sie zeigen die Galaxie so, wie sie noch nie zu sehen war.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000351960/irrsinniges-erfolgsgefuehl-schueler-holen-erstmals-medaillen-bei-der-astrophysik-olympiade?ref=rss)
+→ [SRF](https://www.srf.ch/news/dialog/daten-des-weltraumteleskops-gaia-zeigt-die-milchstrasse-wie-sie-noch-nie-zu-sehen-war)
 
 ## Nahost
 
-### US-Kampfjet nahe Straße von Hormus abgestürzt, Pilot gerettet
+### Eisenkot will Netanjahu mit Minderheitsregierung ablösen
 
-Eine amerikanische F-16 stürzte vor der Küste Omans ab; der Pilot wurde laut Trump unverletzt gerettet. Iran spricht von „friendly fire“ statt eines Abschusses durch eigene Kräfte, die Ursache ist offiziell ungeklärt.
+Israels Ex-Militärchef Gadi Eisenkot hat Präsident Herzog kurz vor Fristablauf mitgeteilt, dass er eine Minderheitsregierung bilden kann. Die Knesset soll diese Woche über das Vertrauensvotum abstimmen, was Netanjahus Amtszeit beenden könnte. Eisenkot kündigt einen Neustart mit dem Westen an.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352745/us-kampfjet-nahe-strasse-von-hormus-abgestuerzt-pilot-laut-trump-wohlauf?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html) · [BBC](https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000352886/eisenkot-will-israel-mit-minderheitsregierung-fuehren?ref=rss) · [Die Presse](https://www.diepresse.com/41527187/israel-gadi-eisenkot-gibt-bildung-einer-minderheitsregierung-bekannt) · [Tagesschau](https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html)
 
-### Hisbollah-Proteste in Beirut eskalieren
+### Israel tötet Hamas-Militärchef in Gaza-Stadt
 
-Anhänger der Hisbollah blockierten Zufahrtsstraßen zum Flughafen Beirut, die Polizei setzte Tränengas ein. Mehr als 80 libanesische Soldaten und Sicherheitskräfte wurden verletzt; die Hisbollah kündigt eine politische Kampagne zur Verteidigung ihrer Existenz an.
+Die israelische Armee hat bei einem Luftangriff auf ein Hochhaus in Gaza-Stadt den Militärchef der Hamas, Nafez Sabih, getötet. Insgesamt starben bei dem Angriff sechs Menschen. Sabih war der fünfte Militärchef seit dem Überfall vom Oktober 2023.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352798/erneut-zusammenst246223e-bei-hisbollah-protesten-in-beirut?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss) · [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000352810/israel-t246tet-milit228rchef-der-hamas-im-gazastreifen?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html) · [BBC](https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss)
+
+### US-Kampfjet bei Hormus durch eigenes Militär abgeschossen
+
+Der Absturz einer F-16 nahe der Straße von Hormus wurde laut US-Militär durch fehlerhafte Zielerfassung eines anderen US-Flugzeugs verursacht. Der Pilot rettete sich per Schleudersitz und blieb unverletzt.
+
+→ [Der Standard](https://www.derstandard.at/story/3000000352900/usa-kampfjet-absturz-durch-eigene-streitkr228ften-verursacht?ref=rss) · [Die Presse](https://www.diepresse.com/41527384/usa-schiessen-versehentlich-eigenen-kampfjet-nahe-strasse-von-hormuz-ab) · [ORF](https://orf.at/stories/3450297/)
 
 ## USA
 
-### US-Militär richtet Fort-Hood-Attentäter per Erschießungskommando hin
+### Schumer tritt 2028 nicht mehr an
 
-Nidal Hasan, verantwortlich für das Massaker 2009 mit 13 Toten und 32 Verletzten, wurde hingerichtet, nachdem der Supreme Court Minuten zuvor einen Einspruch abgelehnt hatte. Es ist die erste Militärhinrichtung seit 65 Jahren.
+Der Demokrat Chuck Schumer, künftiger Mehrheitsführer im Senat, will bei der Wahl 2028 nicht erneut kandidieren. Bis dahin will er die kommenden zwei Jahre nutzen, um eine „Rooseveltian“-Ära einzuleiten.
 
-→ [ORF](https://orf.at/stories/3450207/) · [Die Presse](https://www.diepresse.com/41517309/todesurteil-durch-erschiessungskommando-vollstreckt-us-supreme-court-lehnte-einspruch-minuten-zuvor-ab) · [BBC](https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000352846/mehrheitsf252hrer-der-demokraten-im-senat-will-2028-nicht-mehr-antreten?ref=rss) · [ORF](https://orf.at/stories/3450259/) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-senate-retirement)
 
-### Mike Waltz wird neuer Sprecher des Weißen Hauses
+### US-Armee richtet Fort-Hood-Attentäter per Erschießungskommando hin
 
-Der bisherige UN-Botschafter und frühere Sicherheitsberater übernimmt das Amt ab 1. Jänner 2027. Der Posten war nach dem kurzen Intermezzo von Katie Zacharia im Oktober vakant.
+Der Attentäter von Fort Hood, Nidal Hasan, wurde für seinen Amoklauf von 2009 hingerichtet; es ist das erste Mal, dass das US-Militär eine solche Strafe vollstreckte. Juristen kritisieren die Hinrichtung als barbarisch und politisiert.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352727/trump-un-botschafter-waltz-wird-pressesprecher-des-wei223en-hauses?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html) · [BBC](https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss)
+→ [France 24](https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad) · [Deutsche Welle](https://www.dw.com/de/erschießungskommando-des-us-militärs-richtet-attentäter-hin/a-80151701?maca=de-rss-de-all-1119-rdf) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/06/fort-hood-execution-nidal-hasan-reactions)
