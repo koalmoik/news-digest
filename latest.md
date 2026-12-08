@@ -1,137 +1,143 @@
-# Morgen-Digest · Montag, 7. Dezember 2026
+# Morgen-Digest · Dienstag, 8. Dezember 2026
 
-_Die Reformpartnerschaft von Bund, Ländern und Gemeinden geht diese Woche ins Finale, während in Israel Gadi Eisenkot den Sturz von Netanjahu vorbereitet. International stehen die Wahl in Sachsen-Anhalt, der Schulterschluss von Le Pen und Meloni sowie ein Cyberangriff auf LG im Fokus._
+_Bund, Länder und Gemeinden einigen sich nachts auf Eckpunkte der Reformpartnerschaft, in Magdeburg wird heute über einen möglichen AfD-Ministerpräsidenten abgestimmt. International drohen Trump im Budgetstreit mit Truppenabzug aus Europa und eine Cyberangriffswelle sowie eine aktiv ausgenutzte Exchange-Lücke beschäftigen die IT-Welt._
 
 ## Innenpolitik
 
-### Reformpartnerschaft geht ins Finale
+### Reformpartnerschaft: Einigung auf Eckpunkte in der Nacht
 
-Nach rund eineinhalb Jahren Verhandlungen zwischen Bund, Ländern und Gemeinden sollen am Montag bei einem Gipfel im Kanzleramt die Ergebnisse feststehen. Im Gesundheitsbereich ist geplant, Wahlärzten aktiv einen Sonder-Kassenvertrag anzubieten; Zwangsverpflichtung und Honorarobergrenze sollen vom Tisch sein. Die Ärztekammer kritisiert fehlende Einbindung und kündigt einen Aktionstag an.
+Bund, Länder und Gemeinden haben sich nach langem Ringen auf die Eckpunkte der vor eineinhalb Jahren gestarteten Reformpartnerschaft verständigt. Bis zuletzt wurde um Details bei Gesundheit, Bildung und Finanzierung gestritten; laut Presse-Bericht gibt es etwa bei einem zweiten Pflicht-Kindergartenjahr und der Ganztagsschule eine Einigung. Die Ergebnisse sollen diese Woche präsentiert werden.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352227/die-letzten-meter-zu-den-reformen?ref=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/innenpolitik/finale-bei-verhandlungen-der-reformpartnerschaft-art-688041) · [Der Standard](https://www.derstandard.at/story/3000000352829/wahlaerzten-wird-sonder-kassenvertrag-angeboten-kritik-an-gesundheitsplaenen?ref=rss)
+→ [ORF](https://orf.at/stories/3450399/) · [Der Standard](https://www.derstandard.at/story/3000000353083/reformpartnerschaft-bund-laender-einigung-zu-eckpunkten-steht?ref=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/innenpolitik/naechtliche-bund-laender-einigung-auf-reformpartnerschaft-art-688041)
 
-### Fiskalratschef Badelt drängt auf weitere Budgetreformen
+### Kurz für U-Ausschuss-Ladung nicht erreichbar
 
-Fiskalratspräsident Christoph Badelt warnte in der ORF-„Pressestunde“, dass es ohne weitere Reformen in fünf Jahren neue Sparpakete gebe. Auch die Sozialhilfe-Reform kritisierte er scharf.
+Der Ex-Kanzler soll am 17. Dezember im Pilnacek-U-Ausschuss aussagen. Die Ladung wurde zugestellt, aber nicht bestätigt, ein Telefonat scheiterte laut Bericht.
 
-→ [ORF](https://orf.at/stories/3450257/) · [Der Standard](https://www.derstandard.at/story/3000000352835/badelt-draengt-auf-reformen-sonst-drohen-viel-groessere-sparpakete?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000352571/u-ausschuss-ladung-kurz-fuer-parlament-nicht-erreichbar?ref=rss)
 
 ## EU
 
-### Le Pen und Meloni suchen Schulterschluss in Rom
+### EU-Kommission erleichtert größere Unternehmensfusionen
 
-Die französische Rechtspopulistin Marine Le Pen war Ehrengast beim Politikfestival von Italiens Premierin Giorgia Meloni. Beide kündigten eine vertiefte Zusammenarbeit an; Le Pen will gemeinsam mit Italien und Spanien die EU reformieren. Das könnte die Kräfteverhältnisse im rechten Lager in Brüssel verschieben.
+Brüssel überarbeitet die Leitlinien für Fusionen und will europäischen Konzernen größere Zusammenschlüsse erleichtern. Laut Kommissarin Ribera sollen Unternehmen sich für Europa entscheiden; zugleich soll auch die Nachhaltigkeit geprüft werden.
 
-→ [ORF](https://orf.at/stories/3450272/) · [ORF](https://orf.at/stories/3450281/) · [Der Standard](https://www.derstandard.at/story/3000000352879/le-pen-bei-meloni-rechte-schwesterlichkeit-am-circus-maximus?ref=rss)
-
-### Slowenen lehnen Steuersenkung und Gesundheitsreform ab
-
-In einem Referendum stimmten die Slowenen gegen eine Steuersenkung für Spitzenverdiener und eine teilweise Liberalisierung des Gesundheitssystems. Für die Regierung ist das eine Niederlage, der Premier will laut Bericht dennoch bei seinem Kurs eines „billigen Staates“ bleiben.
-
-→ [Der Standard](https://www.derstandard.at/story/3000000352896/slowenen-lehnen-steuersenkung-f252r-spitzenverdiener-ab?ref=rss) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/slovenians-reject-contested-tax-healthcare-reform/)
+→ [Der Standard](https://www.derstandard.at/story/3000000353062/eu-kommission-will-gr246223ere-unternehmensfusionen-erleichtern?ref=rss) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/eu-overhauls-merger-rules-to-favour-european-champions/)
 
 ## Welt
 
-### Ukraine: Armeechef sieht keinen Grund für Verhandlungen
+### Sachsen-Anhalt wählt Ministerpräsidenten – AfD-Kandidat Siegmund vorn
 
-Der ukrainische Armeechef Mychajlo Drapatyj erklärt, die Front habe sich stabilisiert und der russische Vormarsch sei verlangsamt; es gebe „absolut keinen Grund“ zu verhandeln. CIA-Chef Ratcliffe rechnet damit, dass Putin frühestens im Frühjahr offen für Diplomatie ist.
+Im Magdeburger Landtag steht heute die Wahl an; AfD-Kandidat Ulrich Siegmund fehlen laut Berichten drei Stimmen zur Mehrheit. SPD und Grüne unterstützen die CDU-Kandidatin Tamara Zieschang, nachdem SPD-Politikerin Grimm-Benne zurückgezogen hat. Das Landesverfassungsgericht verlangt zudem eine „Nein“-Option auf dem Stimmzettel eines dritten Wahlgangs.
 
-→ [Die Presse](https://www.diepresse.com/41527380/kiews-armeechef-ukraine-hat-absolut-keinen-grund-sich-an-den-verhandlungstisch-zu-setzen) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/ukrainischer-armeechef-warnt-vor-zugestaendnissen-an-russland-art-688051) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000352871/showdown-in-sachsen-anhalt?ref=rss) · [Tagesschau](https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html) · [Der Standard](https://www.derstandard.at/story/3000000352945/afd-in-sachsen-anhalt-verfassungsgericht-verlangt-option-nein-auf-stimmzettel-bei-drittem-wahlgang?ref=rss)
 
-### Sachsen-Anhalt: CDU will AfD-Ministerpräsidenten verhindern
+### NATO beziffert russische Verluste auf 700.000 Soldaten
 
-Vor der Wahl des Ministerpräsidenten am Dienstag hat sich die CDU auf Tamara Zieschang als eigene Kandidatin geeinigt. AfD-Spitzenkandidat Siegmund fehlen nur drei Stimmen zur Mehrheit; es wäre der erste AfD-Regierungschef in Deutschland.
+Laut NATO-Generalsekretär Rutte hat Russland seit Kriegsbeginn rund 700.000 Soldaten verloren; die Gesamtzahl der Toten und Schwerverwundeten liege bei etwa 1,5 Millionen. Die Lebenserwartung neuer Rekruten an der Front gibt er mit 20 bis 30 Minuten an. Selenskyj sagte in London, Russland sei so schwach wie seit Jahren nicht.
 
-→ [Tagesschau](https://www.tagesschau.de/inland/cdu-kandidatin-100.html) · [Die Presse](https://www.diepresse.com/41527382/sachsen-anhalt-cdu-will-afd-kandidaten-siegmund-als-ministerpraesident-verhindern) · [Der Standard](https://www.derstandard.at/story/3000000352901/cdu-schl228gt-zieschang-f252r-wahl-in-sachsen-anhalt-vor?ref=rss)
-
-### Nigeria: Fast 100 Tote bei Angriffen auf Dörfer
-
-Bei Angriffen auf mindestens elf Dörfer im Bundesstaat Plateau im Zentrum Nigerias wurden laut einem Gemeindevertreter 98 Menschen getötet. Die Hintergründe sind noch unklar, die Opfer waren überwiegend Christen.
-
-→ [ORF](https://orf.at/stories/3450273/) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss) · [Tagesschau](https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html)
+→ [Die Presse](https://www.diepresse.com/41532331/700000-tote-nato-nennt-neue-zahlen-zu-russlands-verlusten) · [Der Standard](https://www.derstandard.at/story/3000000353067/ukraine-700000-tote-nato-nennt-neue-zahlen-zu-russlands-verlusten?ref=rss) · [ZDFheute](https://www.zdfheute.de/politik/ausland/selenskyj-schwaeche-russland-ukraine-krieg-100.html)
 
 ## Wirtschaft
 
-### Bitcoin erholt sich nach Absturz wegen KI-Sorgen
+### Tesla und SpaceX beenden Fusionsgespräche
 
-Der Bitcoin hatte zuletzt seinen tiefsten Stand seit fast drei Jahren erreicht, weil die Furcht wächst, dass KI die Verschlüsselung von Kryptowährungen knacken könnte. Auslöser war auch ein von Martin Shkreli verbreitetes Quantengerücht, das OpenAI dementierte. Nun gibt es eine vorläufige Erholung.
+Die geplante Mega-Fusion der beiden Musk-Firmen ist vorerst geplatzt, die Sonderausschüsse konnten sich nicht auf die Bedingungen einigen. Streitpunkt war laut Tesla vor allem die Bewertung der Unternehmen; die Tesla-Aktie rutschte ab.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352862/auf-den-absturz-folgt-bei-bitcoin-eine-erholung?ref=rss) · [ORF](https://orf.at/stories/3450282/) · [Der Standard](https://www.derstandard.at/story/3000000352845/von-martin-shkreli-verbreitetes-quantengeruecht-liess-bitcoin-kurs-crashen?ref=rss)
+→ [ORF](https://orf.at/stories/3450373/) · [Der Standard](https://www.derstandard.at/story/3000000353008/mega-deal-scheitert-tesla-und-spacex-beenden-fusionsgespr228che?ref=rss) · [SRF](https://www.srf.ch/news/wirtschaft/musks-mega-firmen-fusion-von-space-x-und-tesla-vorerst-ausgebremst)
 
-### Rüstungsumsätze auf Rekordhoch
+### Audi baut US-Werk und streicht 12.500 Stellen
 
-Laut dem Friedensforschungsinstitut SIPRI stiegen die Umsätze der 100 größten Rüstungskonzerne 2025 um 7,7 Prozent auf einen neuen Höchstwert. Kriege und weltweite Aufrüstung treiben die Entwicklung.
+Der Aufsichtsrat hat die Pläne für ein neues Werk in den USA abgesegnet, in Deutschland sollen 12.500 Jobs wegfallen und Gehälter sinken. Das Werk Neckarsulm bleibt bestehen, sofern dort die Kosten sinken.
 
-→ [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/weltweite-ruestungsindustrie-umsaetze-auf-rekordhoch-art-688050) · [Tagesschau](https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000353056/audi-aufsichtsrat-f252r-werk-in-usa?ref=rss) · [Tagesschau](https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html) · [ZDFheute](https://www.zdfheute.de/wirtschaft/unternehmen/audi-stellenabbau-gehalt-reduzierung-100.html)
 
 ## Klima
 
-### Super-El-Niño bedroht Tierwelt im Pazifik
+### Möglicher Super-El-Niño bedroht Tierwelt im Pazifik
 
-Das diesmal extrem stark ausfallende Klimaphänomen El Niño gefährdet die einzigartige Tierwelt des östlichen Pazifikraums. Heftige Regenfälle führten zuletzt etwa in Ecuador zu Erdrutschen und Überschwemmungen mit mehreren Toten.
+Der aktuelle El Niño könnte eines der stärksten jemals gemessenen Ereignisse werden und erstaunt Forscher. Es gab bereits Tote, auch die Tierwelt im Pazifikraum ist bedroht; in den USA fördert er zudem eine der aktivsten pazifischen Hurrikansaisonen.
 
-→ [Salzburger Nachrichten 🔒](https://www.sn.at/panorama/international/super-el-nino-bedroht-tierwelt-im-und-um-den-pazifik-art-688056) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss)
+→ [ZDFheute](https://www.zdfheute.de/panorama/klimaphaenomen-el-nino-erwaermung-regenfaelle-100.html) · [The Guardian](https://www.theguardian.com/environment/2026/dec/07/weather-tracker-spring-warmth-us-el-nino)
+
+### Norwegen erweitert Bohrverbotszone in der Arktis
+
+Die Grenze des Verbots für Öl- und Gasaktivitäten in der Barentssee wird weiter nach Süden verschoben.
+
+→ [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/norway-expands-zone-of-arctic-drilling-ban/)
 
 ## Tech/KI
 
-### US-Regierung will KI-Kryptografieforschung beaufsichtigen
+### Meta startet KI-Assistenten „Muse“ in Österreich und Deutschland
 
-Laut Berichten erwägt die NSA strenge Regeln: Forscher in der KI-Branche sollen für sensible Verschlüsselungsarbeiten eine staatliche Sicherheitsfreigabe benötigen. OpenAI-Chef Sam Altman sagte, die US-Regierung wolle die Kryptografie-Arbeit führender KI-Firmen überwachen. Die Unternehmen kritisieren die Pläne.
+Der persönliche KI-Agent soll nicht nur Fragen beantworten, sondern eigenständig Aufgaben im Alltag übernehmen. In der Grundversion ist er kostenlos.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352899/insider-us-geheimdienst-nsa-erw228gt-strenge-ki-kryptografie-regeln?ref=rss) · [France 24](https://www.france24.com/en/technology/20261207-us-government-oversight-ai-cryptography-altman)
+→ [Die Presse](https://www.diepresse.com/41532458/meta-bringt-ki-assistenten-muse-nach-oesterreich) · [heise online](https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
+
+### Nvidia-Affäre um Konzernchef Huang weitet sich aus
+
+Der Chefjurist Tim Teter widerspricht laut veröffentlichtem Kongress-Protokoll der Darstellung von Jensen Huang zur Beziehung zur mutmaßlichen Spionin Alice Huang; das FBI soll ermitteln. Nvidia nennt zudem „wesentliche Schwächen“ in der Finanzberichterstattung, die Aktie fällt weiter. Ein Investor klagt gegen den Verwaltungsrat.
+
+→ [Salzburger Nachrichten 🔒](https://www.sn.at/wirtschaft/welt/nvidia-chefjurist-widerspricht-ceo-huang-in-spionageaffaere-art-688167) · [BBC](https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss) · [Der Standard](https://www.derstandard.at/story/3000000352906/bericht-fbi-ermittelt-gegen-chinesische-gesch228ftsfrau-alice-huang?ref=rss)
 
 ## IT-Security
 
-### LG stoppt nach Cyberangriff weltweit die Batterieproduktion
+### Exchange Server: Aktiv ausgenutzte Zero-Day-Lücke (CVSS 9.3)
 
-LG Energy Solution hat nach einem Cyberangriff die Produktion an allen Standorten weltweit eingestellt; Netzwerksysteme wurden abgeschaltet, um weiteren Schaden zu verhindern. Wann der Betrieb wieder anläuft, ist offen.
+Microsoft warnt vor einer kritischen Spoofing-Schwachstelle in Exchange Server (CVE-2026-145693), die bereits angegriffen wird. Ein Update fehlt noch, Administratoren sollten die Hinweise des Herstellers zu Gegenmaßnahmen umsetzen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352905/lg-stoppt-wegen-cyberangriff-weltweite-batterieproduktion?ref=rss) · [SRF](https://www.srf.ch/news/international/nach-cyberangriff-lg-stoppt-weltweite-batterieproduktion) · [Salzburger Nachrichten 🔒](https://www.sn.at/wirtschaft/welt/lg-stoppt-wegen-cyberangriff-batterieproduktion-weltweit-art-688053)
+→ [CERT.at](https://www.cert.at/de/aktuelles/2026/12/microsoft-exchange-server-aktiv-ausgenutzte-sicherheitslucke-cve-2026-145693) · [heise online](https://www.heise.de/news/Microsoft-Exchange-Jetzt-handeln-Angreifer-nutzen-Zero-Day-Luecke-11551449.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
 
-### Mutmaßlich iranische Hacker greifen US-Gefängnisse an
+### Cyberangriffe auf Nestlé, Munich Re und LG Energy Solution
 
-Bei Cyberangriffen auf US-Gefängnisse wurden persönliche Daten von Häftlingen gestohlen. Auf Tablets der Inhaftierten erschienen zudem plötzlich Bombendrohungen. Die Angreifer werden dem Iran zugeordnet.
+Bei Nestlé wird ein möglicher Hackerangriff geprüft; eine Gruppe soll 80 Mio. Dollar fordern. Munich Re nahm nach einem Angriff Systeme vom Netz, LG Energy Solution fährt die Batterieproduktion nach einem Stopp schrittweise wieder hoch.
 
-→ [heise Security](https://www.heise.de/news/Bei-wohl-iranischen-Cyberangriffen-auf-US-Gefaengnisse-Gefangenendaten-gestohlen-11551072.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000353072/nestle-untersucht-m246glichen-hackerangriff?ref=rss) · [Die Presse](https://www.diepresse.com/41532459/munich-re-nimmt-nach-cyberangriff-systeme-vom-netz) · [The Record](https://therecord.media/lg-energy-cyberattack-factories)
+
+### TeamViewer: Kritische Schwachstellenkette ohne Anmeldung ausnutzbar
+
+Eine Kette von Schwachstellen mit Höchstwertung erlaubt Codeausführung ohne Login; die Entwickler raten zu einem zügigen Update. Außerdem wurden bei G.Skill eine Woche lang Download-Links mit einem Backdoor-Trojaner ausgetauscht.
+
+→ [heise Security](https://www.heise.de/news/TeamViewer-Kritische-Schwachstellenkette-erlaubt-Codeausfuehrung-ohne-Anmeldung-11551723.html) · [heise Security](https://www.heise.de/news/G-Skill-Downloads-schleusten-eine-Woche-lang-Backdoor-Trojaner-ein-11552157.html)
 
 ## Wissenschaft
 
-### Gaia liefert 40-mal detailreichere Milchstraßendaten
+### NASA zeigt erste Bilder des Roman-Weltraumteleskops
 
-Das europäische Weltraumteleskop Gaia hat neue Daten zur Milchstraße veröffentlicht, die rund 40-mal detailreicher sind als die bisherigen. Sie zeigen die Galaxie so, wie sie noch nie zu sehen war.
+Die ersten Aufnahmen zeigen das Zentrum der Milchstraße und ferne Galaxien. Das Teleskop hatte eine 1,5 Millionen Kilometer lange Reise hinter sich; erwartet wurden Panoramabilder in Hubble-Qualität.
 
-→ [SRF](https://www.srf.ch/news/dialog/daten-des-weltraumteleskops-gaia-zeigt-die-milchstrasse-wie-sie-noch-nie-zu-sehen-war)
+→ [Der Standard](https://www.derstandard.at/story/3000000353070/einfach-magisch-nasa-zeigt-erste-bilder-des-nancy-grace-roman-weltraumteleskops?ref=rss) · [ORF](https://orf.at/stories/3450404/) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss)
+
+### Retatrutide: Stärkster Abnehm-Wirkstoff im direkten Vergleich
+
+Im Vergleich mit Tirzepatid verloren Teilnehmende mit Retatrutide bis zu 29 Prozent ihres Gewichts, mit Tirzepatid bis zu 23,5 Prozent.
+
+→ [Ars Technica](https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/)
 
 ## Nahost
 
-### Eisenkot will Netanjahu mit Minderheitsregierung ablösen
+### Israel: Eisenkot will Netanjahu mit Minderheitsregierung ablösen
 
-Israels Ex-Militärchef Gadi Eisenkot hat Präsident Herzog kurz vor Fristablauf mitgeteilt, dass er eine Minderheitsregierung bilden kann. Die Knesset soll diese Woche über das Vertrauensvotum abstimmen, was Netanjahus Amtszeit beenden könnte. Eisenkot kündigt einen Neustart mit dem Westen an.
+Gadi Eisenkot hat dem Parlament mitgeteilt, eine Regierung bilden zu können, hat aber keine eigene Mehrheit. Streit mit den Ultraorthodoxen über Wehrdienst-Ausnahmen verzögert die Vertrauensabstimmung, die frühestens am Donnerstag stattfindet.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352886/eisenkot-will-israel-mit-minderheitsregierung-fuehren?ref=rss) · [Die Presse](https://www.diepresse.com/41527187/israel-gadi-eisenkot-gibt-bildung-einer-minderheitsregierung-bekannt) · [Tagesschau](https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000352957/medien-vertrauensabstimmung-in-israel-fr252hestens-am-donnerstag?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss) · [SRF](https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-israel-abstimmung-ueber-neue-eisenkot-regierung-verzoegert-sich)
 
-### Israel tötet Hamas-Militärchef in Gaza-Stadt
+### Huthi-Angriff auf Riad, saudische Vergeltung im Jemen
 
-Die israelische Armee hat bei einem Luftangriff auf ein Hochhaus in Gaza-Stadt den Militärchef der Hamas, Nafez Sabih, getötet. Insgesamt starben bei dem Angriff sechs Menschen. Sabih war der fünfte Militärchef seit dem Überfall vom Oktober 2023.
+Die Huthi griffen den Al-Faisaliah-Turm in Riad und ein Kraftwerk an. Bei saudischen Luftschlägen im Jemen wurden laut Huthi neun Menschen getötet, darunter auch auf einem Markt in Sanaa.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352810/israel-t246tet-milit228rchef-der-hamas-im-gazastreifen?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html) · [BBC](https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss)
-
-### US-Kampfjet bei Hormus durch eigenes Militär abgeschossen
-
-Der Absturz einer F-16 nahe der Straße von Hormus wurde laut US-Militär durch fehlerhafte Zielerfassung eines anderen US-Flugzeugs verursacht. Der Pilot rettete sich per Schleudersitz und blieb unverletzt.
-
-→ [Der Standard](https://www.derstandard.at/story/3000000352900/usa-kampfjet-absturz-durch-eigene-streitkr228ften-verursacht?ref=rss) · [Die Presse](https://www.diepresse.com/41527384/usa-schiessen-versehentlich-eigenen-kampfjet-nahe-strasse-von-hormuz-ab) · [ORF](https://orf.at/stories/3450297/)
+→ [Der Standard](https://www.derstandard.at/story/3000000353052/heftige-vergeltungsschlaege-im-jemen-nach-huthi-angriff-auf-wolkenkratzer-in-riad?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia)
 
 ## USA
 
-### Schumer tritt 2028 nicht mehr an
+### Trump droht im Budgetstreit mit Truppenabzug und Ukraine-Stopp
 
-Der Demokrat Chuck Schumer, künftiger Mehrheitsführer im Senat, will bei der Wahl 2028 nicht erneut kandidieren. Bis dahin will er die kommenden zwei Jahre nutzen, um eine „Rooseveltian“-Ära einzuleiten.
+Sollte der Kongress bis Freitagnacht keinen Shutdown abwenden, droht Trump mit dem Abzug von Truppen aus Europa und Asien und dem Ende von Ukraine-Hilfen. Die Demokraten wollen laut Berichten Mittel für den Iran-Krieg zurückhalten.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352846/mehrheitsf252hrer-der-demokraten-im-senat-will-2028-nicht-mehr-antreten?ref=rss) · [ORF](https://orf.at/stories/3450259/) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-senate-retirement)
+→ [ORF](https://orf.at/stories/3450398/) · [Tagesschau](https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss)
 
-### US-Armee richtet Fort-Hood-Attentäter per Erschießungskommando hin
+### Regierung zweigt 300 Mio. Dollar aus TikTok-Strafe für Triumphbogen ab
 
-Der Attentäter von Fort Hood, Nidal Hasan, wurde für seinen Amoklauf von 2009 hingerichtet; es ist das erste Mal, dass das US-Militär eine solche Strafe vollstreckte. Juristen kritisieren die Hinrichtung als barbarisch und politisiert.
+Laut Medienberichten sollen Mittel aus einer 300-Millionen-Dollar-Zahlung für Projekte in Washington, darunter ein Triumphbogen, genutzt werden. Demokraten halten das für rechtswidrig.
 
-→ [France 24](https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad) · [Deutsche Welle](https://www.dw.com/de/erschießungskommando-des-us-militärs-richtet-attentäter-hin/a-80151701?maca=de-rss-de-all-1119-rdf) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/06/fort-hood-execution-nidal-hasan-reactions)
+→ [Der Standard](https://www.derstandard.at/story/3000000352929/trump-will-sich-triumphbogen-in-washington-von-tiktok-spendieren-lassen?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch)

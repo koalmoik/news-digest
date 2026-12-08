@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-08",
+ "title": "Morgen-Digest · Dienstag, 8. Dezember 2026",
+ "generated": "2026-12-08T06:06+01:00",
+ "intro": "Bund, Länder und Gemeinden einigen sich nachts auf Eckpunkte der Reformpartnerschaft, in Magdeburg wird heute über einen möglichen AfD-Ministerpräsidenten abgestimmt. International drohen Trump im Budgetstreit mit Truppenabzug aus Europa und eine Cyberangriffswelle sowie eine aktiv ausgenutzte Exchange-Lücke beschäftigen die IT-Welt.",
+ "topics": [
+  {
+   "name": "Innenpolitik",
+   "items": [
+    {
+     "id": "2026-12-08-01",
+     "title": "Reformpartnerschaft: Einigung auf Eckpunkte in der Nacht",
+     "summary": "Bund, Länder und Gemeinden haben sich nach langem Ringen auf die Eckpunkte der vor eineinhalb Jahren gestarteten Reformpartnerschaft verständigt. Bis zuletzt wurde um Details bei Gesundheit, Bildung und Finanzierung gestritten; laut Presse-Bericht gibt es etwa bei einem zweiten Pflicht-Kindergartenjahr und der Ganztagsschule eine Einigung. Die Ergebnisse sollen diese Woche präsentiert werden.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450399/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353083/reformpartnerschaft-bund-laender-einigung-zu-eckpunkten-steht?ref=rss"
+      },
+      {
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/politik/innenpolitik/naechtliche-bund-laender-einigung-auf-reformpartnerschaft-art-688041",
+       "paywall": true
+      }
+     ]
+    },
+    {
+     "id": "2026-12-08-02",
+     "title": "Kurz für U-Ausschuss-Ladung nicht erreichbar",
+     "summary": "Der Ex-Kanzler soll am 17. Dezember im Pilnacek-U-Ausschuss aussagen. Die Ladung wurde zugestellt, aber nicht bestätigt, ein Telefonat scheiterte laut Bericht.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000352571/u-ausschuss-ladung-kurz-fuer-parlament-nicht-erreichbar?ref=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "EU",
+   "items": [
+    {
+     "id": "2026-12-08-03",
+     "title": "EU-Kommission erleichtert größere Unternehmensfusionen",
+     "summary": "Brüssel überarbeitet die Leitlinien für Fusionen und will europäischen Konzernen größere Zusammenschlüsse erleichtern. Laut Kommissarin Ribera sollen Unternehmen sich für Europa entscheiden; zugleich soll auch die Nachhaltigkeit geprüft werden.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353062/eu-kommission-will-gr246223ere-unternehmensfusionen-erleichtern?ref=rss"
+      },
+      {
+       "name": "Rapporteur (ex-Euractiv)",
+       "url": "https://www.rapporteur.com/news/eu-overhauls-merger-rules-to-favour-european-champions/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Welt",
+   "items": [
+    {
+     "id": "2026-12-08-04",
+     "title": "Sachsen-Anhalt wählt Ministerpräsidenten – AfD-Kandidat Siegmund vorn",
+     "summary": "Im Magdeburger Landtag steht heute die Wahl an; AfD-Kandidat Ulrich Siegmund fehlen laut Berichten drei Stimmen zur Mehrheit. SPD und Grüne unterstützen die CDU-Kandidatin Tamara Zieschang, nachdem SPD-Politikerin Grimm-Benne zurückgezogen hat. Das Landesverfassungsgericht verlangt zudem eine „Nein“-Option auf dem Stimmzettel eines dritten Wahlgangs.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000352871/showdown-in-sachsen-anhalt?ref=rss"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000352945/afd-in-sachsen-anhalt-verfassungsgericht-verlangt-option-nein-auf-stimmzettel-bei-drittem-wahlgang?ref=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-08-05",
+     "title": "NATO beziffert russische Verluste auf 700.000 Soldaten",
+     "summary": "Laut NATO-Generalsekretär Rutte hat Russland seit Kriegsbeginn rund 700.000 Soldaten verloren; die Gesamtzahl der Toten und Schwerverwundeten liege bei etwa 1,5 Millionen. Die Lebenserwartung neuer Rekruten an der Front gibt er mit 20 bis 30 Minuten an. Selenskyj sagte in London, Russland sei so schwach wie seit Jahren nicht.",
+     "sources": [
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41532331/700000-tote-nato-nennt-neue-zahlen-zu-russlands-verlusten"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353067/ukraine-700000-tote-nato-nennt-neue-zahlen-zu-russlands-verlusten?ref=rss"
+      },
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/ausland/selenskyj-schwaeche-russland-ukraine-krieg-100.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wirtschaft",
+   "items": [
+    {
+     "id": "2026-12-08-06",
+     "title": "Tesla und SpaceX beenden Fusionsgespräche",
+     "summary": "Die geplante Mega-Fusion der beiden Musk-Firmen ist vorerst geplatzt, die Sonderausschüsse konnten sich nicht auf die Bedingungen einigen. Streitpunkt war laut Tesla vor allem die Bewertung der Unternehmen; die Tesla-Aktie rutschte ab.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450373/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353008/mega-deal-scheitert-tesla-und-spacex-beenden-fusionsgespr228che?ref=rss"
+      },
+      {
+       "name": "SRF",
+       "url": "https://www.srf.ch/news/wirtschaft/musks-mega-firmen-fusion-von-space-x-und-tesla-vorerst-ausgebremst"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-08-07",
+     "title": "Audi baut US-Werk und streicht 12.500 Stellen",
+     "summary": "Der Aufsichtsrat hat die Pläne für ein neues Werk in den USA abgesegnet, in Deutschland sollen 12.500 Jobs wegfallen und Gehälter sinken. Das Werk Neckarsulm bleibt bestehen, sofern dort die Kosten sinken.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353056/audi-aufsichtsrat-f252r-werk-in-usa?ref=rss"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html"
+      },
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/wirtschaft/unternehmen/audi-stellenabbau-gehalt-reduzierung-100.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Klima",
+   "items": [
+    {
+     "id": "2026-12-08-08",
+     "title": "Möglicher Super-El-Niño bedroht Tierwelt im Pazifik",
+     "summary": "Der aktuelle El Niño könnte eines der stärksten jemals gemessenen Ereignisse werden und erstaunt Forscher. Es gab bereits Tote, auch die Tierwelt im Pazifikraum ist bedroht; in den USA fördert er zudem eine der aktivsten pazifischen Hurrikansaisonen.",
+     "sources": [
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/panorama/klimaphaenomen-el-nino-erwaermung-regenfaelle-100.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/environment/2026/dec/07/weather-tracker-spring-warmth-us-el-nino"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-08-09",
+     "title": "Norwegen erweitert Bohrverbotszone in der Arktis",
+     "summary": "Die Grenze des Verbots für Öl- und Gasaktivitäten in der Barentssee wird weiter nach Süden verschoben.",
+     "sources": [
+      {
+       "name": "Rapporteur (ex-Euractiv)",
+       "url": "https://www.rapporteur.com/news/norway-expands-zone-of-arctic-drilling-ban/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tech/KI",
+   "items": [
+    {
+     "id": "2026-12-08-10",
+     "title": "Meta startet KI-Assistenten „Muse“ in Österreich und Deutschland",
+     "summary": "Der persönliche KI-Agent soll nicht nur Fragen beantworten, sondern eigenständig Aufgaben im Alltag übernehmen. In der Grundversion ist er kostenlos.",
+     "sources": [
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41532458/meta-bringt-ki-assistenten-muse-nach-oesterreich"
+      },
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-08-11",
+     "title": "Nvidia-Affäre um Konzernchef Huang weitet sich aus",
+     "summary": "Der Chefjurist Tim Teter widerspricht laut veröffentlichtem Kongress-Protokoll der Darstellung von Jensen Huang zur Beziehung zur mutmaßlichen Spionin Alice Huang; das FBI soll ermitteln. Nvidia nennt zudem „wesentliche Schwächen“ in der Finanzberichterstattung, die Aktie fällt weiter. Ein Investor klagt gegen den Verwaltungsrat.",
+     "sources": [
+      {
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/wirtschaft/welt/nvidia-chefjurist-widerspricht-ceo-huang-in-spionageaffaere-art-688167",
+       "paywall": true
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000352906/bericht-fbi-ermittelt-gegen-chinesische-gesch228ftsfrau-alice-huang?ref=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "IT-Security",
+   "items": [
+    {
+     "id": "2026-12-08-12",
+     "title": "Exchange Server: Aktiv ausgenutzte Zero-Day-Lücke (CVSS 9.3)",
+     "summary": "Microsoft warnt vor einer kritischen Spoofing-Schwachstelle in Exchange Server (CVE-2026-145693), die bereits angegriffen wird. Ein Update fehlt noch, Administratoren sollten die Hinweise des Herstellers zu Gegenmaßnahmen umsetzen.",
+     "sources": [
+      {
+       "name": "CERT.at",
+       "url": "https://www.cert.at/de/aktuelles/2026/12/microsoft-exchange-server-aktiv-ausgenutzte-sicherheitslucke-cve-2026-145693"
+      },
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Microsoft-Exchange-Jetzt-handeln-Angreifer-nutzen-Zero-Day-Luecke-11551449.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-08-13",
+     "title": "Cyberangriffe auf Nestlé, Munich Re und LG Energy Solution",
+     "summary": "Bei Nestlé wird ein möglicher Hackerangriff geprüft; eine Gruppe soll 80 Mio. Dollar fordern. Munich Re nahm nach einem Angriff Systeme vom Netz, LG Energy Solution fährt die Batterieproduktion nach einem Stopp schrittweise wieder hoch.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353072/nestle-untersucht-m246glichen-hackerangriff?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41532459/munich-re-nimmt-nach-cyberangriff-systeme-vom-netz"
+      },
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/lg-energy-cyberattack-factories"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-08-14",
+     "title": "TeamViewer: Kritische Schwachstellenkette ohne Anmeldung ausnutzbar",
+     "summary": "Eine Kette von Schwachstellen mit Höchstwertung erlaubt Codeausführung ohne Login; die Entwickler raten zu einem zügigen Update. Außerdem wurden bei G.Skill eine Woche lang Download-Links mit einem Backdoor-Trojaner ausgetauscht.",
+     "sources": [
+      {
+       "name": "heise Security",
+       "url": "https://www.heise.de/news/TeamViewer-Kritische-Schwachstellenkette-erlaubt-Codeausfuehrung-ohne-Anmeldung-11551723.html"
+      },
+      {
+       "name": "heise Security",
+       "url": "https://www.heise.de/news/G-Skill-Downloads-schleusten-eine-Woche-lang-Backdoor-Trojaner-ein-11552157.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wissenschaft",
+   "items": [
+    {
+     "id": "2026-12-08-15",
+     "title": "NASA zeigt erste Bilder des Roman-Weltraumteleskops",
+     "summary": "Die ersten Aufnahmen zeigen das Zentrum der Milchstraße und ferne Galaxien. Das Teleskop hatte eine 1,5 Millionen Kilometer lange Reise hinter sich; erwartet wurden Panoramabilder in Hubble-Qualität.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353070/einfach-magisch-nasa-zeigt-erste-bilder-des-nancy-grace-roman-weltraumteleskops?ref=rss"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450404/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-08-16",
+     "title": "Retatrutide: Stärkster Abnehm-Wirkstoff im direkten Vergleich",
+     "summary": "Im Vergleich mit Tirzepatid verloren Teilnehmende mit Retatrutide bis zu 29 Prozent ihres Gewichts, mit Tirzepatid bis zu 23,5 Prozent.",
+     "sources": [
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nahost",
+   "items": [
+    {
+     "id": "2026-12-08-17",
+     "title": "Israel: Eisenkot will Netanjahu mit Minderheitsregierung ablösen",
+     "summary": "Gadi Eisenkot hat dem Parlament mitgeteilt, eine Regierung bilden zu können, hat aber keine eigene Mehrheit. Streit mit den Ultraorthodoxen über Wehrdienst-Ausnahmen verzögert die Vertrauensabstimmung, die frühestens am Donnerstag stattfindet.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000352957/medien-vertrauensabstimmung-in-israel-fr252hestens-am-donnerstag?ref=rss"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "SRF",
+       "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-israel-abstimmung-ueber-neue-eisenkot-regierung-verzoegert-sich"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-08-18",
+     "title": "Huthi-Angriff auf Riad, saudische Vergeltung im Jemen",
+     "summary": "Die Huthi griffen den Al-Faisaliah-Turm in Riad und ein Kraftwerk an. Bei saudischen Luftschlägen im Jemen wurden laut Huthi neun Menschen getötet, darunter auch auf einem Markt in Sanaa.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353052/heftige-vergeltungsschlaege-im-jemen-nach-huthi-angriff-auf-wolkenkratzer-in-riad?ref=rss"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "USA",
+   "items": [
+    {
+     "id": "2026-12-08-19",
+     "title": "Trump droht im Budgetstreit mit Truppenabzug und Ukraine-Stopp",
+     "summary": "Sollte der Kongress bis Freitagnacht keinen Shutdown abwenden, droht Trump mit dem Abzug von Truppen aus Europa und Asien und dem Ende von Ukraine-Hilfen. Die Demokraten wollen laut Berichten Mittel für den Iran-Krieg zurückhalten.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450398/"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-08-20",
+     "title": "Regierung zweigt 300 Mio. Dollar aus TikTok-Strafe für Triumphbogen ab",
+     "summary": "Laut Medienberichten sollen Mittel aus einer 300-Millionen-Dollar-Zahlung für Projekte in Washington, darunter ein Triumphbogen, genutzt werden. Demokraten halten das für rechtswidrig.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000352929/trump-will-sich-triumphbogen-in-washington-von-tiktok-spendieren-lassen?ref=rss"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
