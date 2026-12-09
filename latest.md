@@ -1,143 +1,143 @@
-# Morgen-Digest · Dienstag, 8. Dezember 2026
+# Morgen-Digest · Mittwoch, 9. Dezember 2026
 
-_Bund, Länder und Gemeinden einigen sich nachts auf Eckpunkte der Reformpartnerschaft, in Magdeburg wird heute über einen möglichen AfD-Ministerpräsidenten abgestimmt. International drohen Trump im Budgetstreit mit Truppenabzug aus Europa und eine Cyberangriffswelle sowie eine aktiv ausgenutzte Exchange-Lücke beschäftigen die IT-Welt._
+_In Sachsen-Anhalt regiert erstmals ein AfD-Ministerpräsident, in Wien haben Bund und Länder ihre Reformpartnerschaft vereinbart und der Nationalrat die Wehrdienstreform beschlossen. Dazu eskaliert der Huthi-Beschuss auf Riad, und Trump droht bei einem US-Shutdown mit Truppenabzug aus Europa._
 
 ## Innenpolitik
 
-### Reformpartnerschaft: Einigung auf Eckpunkte in der Nacht
+### Reformpartnerschaft: Einigung von Bund, Ländern und Gemeinden
 
-Bund, Länder und Gemeinden haben sich nach langem Ringen auf die Eckpunkte der vor eineinhalb Jahren gestarteten Reformpartnerschaft verständigt. Bis zuletzt wurde um Details bei Gesundheit, Bildung und Finanzierung gestritten; laut Presse-Bericht gibt es etwa bei einem zweiten Pflicht-Kindergartenjahr und der Ganztagsschule eine Einigung. Die Ergebnisse sollen diese Woche präsentiert werden.
+Nach stundenlangen Verhandlungen in der Nacht auf Dienstag hat die Regierung die Ergebnisse der Reformpartnerschaft präsentiert. Sie betreffen Gesundheit, Bildung, Energie und Verwaltung; zuletzt wurde vor allem um die Finanzierung von Facharztzentren und mehr Ganztagsschulen gerungen. Die Opposition zeigt sich wenig begeistert.
 
-→ [ORF](https://orf.at/stories/3450399/) · [Der Standard](https://www.derstandard.at/story/3000000353083/reformpartnerschaft-bund-laender-einigung-zu-eckpunkten-steht?ref=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/innenpolitik/naechtliche-bund-laender-einigung-auf-reformpartnerschaft-art-688041)
+→ [Der Standard](https://www.derstandard.at/story/3000000353114/grosser-wurf-oder-fleckerlteppich-worauf-sich-die-reformpartner-verstaendigt-haben?ref=rss) · [ORF](https://orf.at/stories/3450452/)
 
-### Kurz für U-Ausschuss-Ladung nicht erreichbar
+### Nationalrat beschließt Wehrdienstreform
 
-Der Ex-Kanzler soll am 17. Dezember im Pilnacek-U-Ausschuss aussagen. Die Ladung wurde zugestellt, aber nicht bestätigt, ein Telefonat scheiterte laut Bericht.
+Der Nationalrat hat am ersten Tag des Plenarfinales die Reform des Wehrdiensts beschlossen, der Präsenzdienst wird verlängert. Außerdem wird das Online-Glücksspiel liberalisiert.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352571/u-ausschuss-ladung-kurz-fuer-parlament-nicht-erreichbar?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000353173/nationalrat-beschlie223t-wehrpflicht-reform?ref=rss) · [ORF](https://orf.at/stories/3450474/)
 
 ## EU
 
-### EU-Kommission erleichtert größere Unternehmensfusionen
+### EU stuft Cloud-Dienste von Amazon und Microsoft als Gatekeeper ein
 
-Brüssel überarbeitet die Leitlinien für Fusionen und will europäischen Konzernen größere Zusammenschlüsse erleichtern. Laut Kommissarin Ribera sollen Unternehmen sich für Europa entscheiden; zugleich soll auch die Nachhaltigkeit geprüft werden.
+Die EU-Kommission unterwirft AWS und Azure wegen ihrer Marktmacht den strengeren Wettbewerbsregeln für Torwächter. Beide Dienste sind seit fast zwei Jahrzehnten die größten in der EU.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353062/eu-kommission-will-gr246223ere-unternehmensfusionen-erleichtern?ref=rss) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/eu-overhauls-merger-rules-to-favour-european-champions/)
+→ [Der Standard](https://www.derstandard.at/story/3000000353102/eu-verschaerft-regeln-fuer-clouddienste-von-amazon-und-microsoft?ref=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/wirtschaft/welt/eu-reguliert-clouddienste-von-amazon-und-microsoft-strenger-art-688184)
+
+### EU-Staaten wollen Verbrenner-Aus lockern
+
+Bei Beratungen am Mittwoch streben die EU-Staaten eine Verständigung über Lockerungen beim Verbrenner-Aus an. Sie könnte den Weg für einen förmlichen Beschluss ebnen.
+
+→ [Der Standard](https://www.derstandard.at/story/3000000353162/einigung-der-eu-staaten-zu-lockerungen-von-verbrenner-aus-angestrebt?ref=rss)
 
 ## Welt
 
-### Sachsen-Anhalt wählt Ministerpräsidenten – AfD-Kandidat Siegmund vorn
+### Siegmund (AfD) wird Ministerpräsident von Sachsen-Anhalt
 
-Im Magdeburger Landtag steht heute die Wahl an; AfD-Kandidat Ulrich Siegmund fehlen laut Berichten drei Stimmen zur Mehrheit. SPD und Grüne unterstützen die CDU-Kandidatin Tamara Zieschang, nachdem SPD-Politikerin Grimm-Benne zurückgezogen hat. Das Landesverfassungsgericht verlangt zudem eine „Nein“-Option auf dem Stimmzettel eines dritten Wahlgangs.
+Ulrich Siegmund ist im zweiten Wahlgang mit 44 Stimmen gewählt worden, zwei mehr als nötig und fünf mehr als die AfD-Fraktion hat. Erstmals führt damit die AfD eine deutsche Landesregierung. Kanzler Merz spricht von einer tiefen Zäsur, die CDU will den Thüringer Mike Mohring wegen eines Postens in der AfD-Regierung ausschließen, in vielen Städten gab es Proteste.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352871/showdown-in-sachsen-anhalt?ref=rss) · [Tagesschau](https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html) · [Der Standard](https://www.derstandard.at/story/3000000352945/afd-in-sachsen-anhalt-verfassungsgericht-verlangt-option-nein-auf-stimmzettel-bei-drittem-wahlgang?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000353110/ulrich-siegmund-ist-ministerpraesident-von-sachsen-anhalt-rechtsextremer-start-mit-fehlalarm?ref=rss) · [ORF](https://orf.at/stories/3450436/) · [Tagesschau](https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html)
 
-### NATO beziffert russische Verluste auf 700.000 Soldaten
+### Selenskyj holt sich in Finnland Zusagen
 
-Laut NATO-Generalsekretär Rutte hat Russland seit Kriegsbeginn rund 700.000 Soldaten verloren; die Gesamtzahl der Toten und Schwerverwundeten liege bei etwa 1,5 Millionen. Die Lebenserwartung neuer Rekruten an der Front gibt er mit 20 bis 30 Minuten an. Selenskyj sagte in London, Russland sei so schwach wie seit Jahren nicht.
+Der ukrainische Präsident war zu einem internationalen Gipfel zum Zivilschutz nach Finnland gereist. Finnland schickt der Ukraine ein neues Militärpaket über 341 Millionen Euro.
 
-→ [Die Presse](https://www.diepresse.com/41532331/700000-tote-nato-nennt-neue-zahlen-zu-russlands-verlusten) · [Der Standard](https://www.derstandard.at/story/3000000353067/ukraine-700000-tote-nato-nennt-neue-zahlen-zu-russlands-verlusten?ref=rss) · [ZDFheute](https://www.zdfheute.de/politik/ausland/selenskyj-schwaeche-russland-ukraine-krieg-100.html)
+→ [ORF](https://orf.at/stories/3450441/) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/finland-to-send-ukraine-a-new-e341-million-military-aid-package/)
 
 ## Wirtschaft
 
-### Tesla und SpaceX beenden Fusionsgespräche
+### ÖBB-Aufsichtsrat wählt wohl Julian Jäger zum Konzernchef
 
-Die geplante Mega-Fusion der beiden Musk-Firmen ist vorerst geplatzt, die Sonderausschüsse konnten sich nicht auf die Bedingungen einigen. Streitpunkt war laut Tesla vor allem die Bewertung der Unternehmen; die Tesla-Aktie rutschte ab.
+Der Aufsichtsrat entscheidet am Mittwoch über die Konzernspitze. Favorit ist der 55-jährige Flughafen-Wien-Vorstand Julian Jäger, der SPÖ nahesteht und mehr Macht als der bisherige Bahnchef bekommen soll.
 
-→ [ORF](https://orf.at/stories/3450373/) · [Der Standard](https://www.derstandard.at/story/3000000353008/mega-deal-scheitert-tesla-und-spacex-beenden-fusionsgespr228che?ref=rss) · [SRF](https://www.srf.ch/news/wirtschaft/musks-mega-firmen-fusion-von-space-x-und-tesla-vorerst-ausgebremst)
+→ [Die Presse](https://www.diepresse.com/41533827/julian-jaeger-soll-heute-zum-neuen-oebb-chef-gewaehlt-werden) · [Der Standard](https://www.derstandard.at/story/3000000353095/tag-der-entscheidung-bei-den-oebb-wer-fuehrt-kuenftig-den-konzern?ref=rss)
 
-### Audi baut US-Werk und streicht 12.500 Stellen
+### Audi will weitere 12.500 Stellen abbauen
 
-Der Aufsichtsrat hat die Pläne für ein neues Werk in den USA abgesegnet, in Deutschland sollen 12.500 Jobs wegfallen und Gehälter sinken. Das Werk Neckarsulm bleibt bestehen, sofern dort die Kosten sinken.
+Der VW-Konzern Audi nennt den Abbau nötig, weil sonst „wirtschaftliches Überleben und Zukunft“ auf dem Spiel stünden. Die Belegschaft widerspricht, es kommt zum Konflikt mit den Gewerkschaften.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353056/audi-aufsichtsrat-f252r-werk-in-usa?ref=rss) · [Tagesschau](https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html) · [ZDFheute](https://www.zdfheute.de/wirtschaft/unternehmen/audi-stellenabbau-gehalt-reduzierung-100.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000352781/wie-sich-die-autoindustrie-auf-die-neue-realitaet-einstellt?ref=rss) · [The Guardian](https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals)
 
 ## Klima
 
-### Möglicher Super-El-Niño bedroht Tierwelt im Pazifik
+### Frankreich baut acht neue Atomreaktoren
 
-Der aktuelle El Niño könnte eines der stärksten jemals gemessenen Ereignisse werden und erstaunt Forscher. Es gab bereits Tote, auch die Tierwelt im Pazifikraum ist bedroht; in den USA fördert er zudem eine der aktivsten pazifischen Hurrikansaisonen.
+Präsident Macron hat acht weitere Reaktoren vom Typ EPR2 an vier Standorten angekündigt, jeweils an bestehenden Anlagen. Frankreich will damit Klimaziele erreichen und weniger von fossilen Energien abhängig sein; der erste neue Reaktor ist aber noch mehr als zehn Jahre entfernt.
 
-→ [ZDFheute](https://www.zdfheute.de/panorama/klimaphaenomen-el-nino-erwaermung-regenfaelle-100.html) · [The Guardian](https://www.theguardian.com/environment/2026/dec/07/weather-tracker-spring-warmth-us-el-nino)
-
-### Norwegen erweitert Bohrverbotszone in der Arktis
-
-Die Grenze des Verbots für Öl- und Gasaktivitäten in der Barentssee wird weiter nach Süden verschoben.
-
-→ [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/norway-expands-zone-of-arctic-drilling-ban/)
+→ [Der Standard](https://www.derstandard.at/story/3000000353142/macron-kuendigt-acht-neue-atomreaktoren-an-vier-standorten-an?ref=rss) · [ORF](https://orf.at/stories/3450458/)
 
 ## Tech/KI
 
-### Meta startet KI-Assistenten „Muse“ in Österreich und Deutschland
+### Nvidia-Chips nach China geschmuggelt: US-Anklage gegen Megaspeed-Manager
 
-Der persönliche KI-Agent soll nicht nur Fragen beantworten, sondern eigenständig Aufgaben im Alltag übernehmen. In der Grundversion ist er kostenlos.
+Das US-Justizministerium wirft drei Personen vor, Server mit Nvidia-Chips unter Umgehung der Exportverbote nach China umgeleitet zu haben, unter ihnen ein chinesischer Manager der Singapurer Firma Megaspeed. Zugleich widersprach Nvidias Chefjurist vor dem Kongress dem CEO Jensen Huang in wichtigen Punkten.
 
-→ [Die Presse](https://www.diepresse.com/41532458/meta-bringt-ki-assistenten-muse-nach-oesterreich) · [heise online](https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
+→ [Der Standard](https://www.derstandard.at/story/3000000353172/us-ermittler-megaspeed-erm246glichte-chip-schmuggel-nach-china?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000353090/spionageaff228re-nvidia-chefjurist-widerspricht-ceo-huang-entscheidend?ref=rss) · [The Guardian](https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china)
 
-### Nvidia-Affäre um Konzernchef Huang weitet sich aus
+### Microsoft: KI „entgleitet unserer Kontrolle“
 
-Der Chefjurist Tim Teter widerspricht laut veröffentlichtem Kongress-Protokoll der Darstellung von Jensen Huang zur Beziehung zur mutmaßlichen Spionin Alice Huang; das FBI soll ermitteln. Nvidia nennt zudem „wesentliche Schwächen“ in der Finanzberichterstattung, die Aktie fällt weiter. Ein Investor klagt gegen den Verwaltungsrat.
+Microsoft-Präsident Brad Smith fordert vom US-Kongress umfassende KI-Sicherheitsgesetze bis Juli 2027. Man solle nicht auf eine wirklich katastrophale Entwicklung warten, bevor man handelt.
 
-→ [Salzburger Nachrichten 🔒](https://www.sn.at/wirtschaft/welt/nvidia-chefjurist-widerspricht-ceo-huang-in-spionageaffaere-art-688167) · [BBC](https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss) · [Der Standard](https://www.derstandard.at/story/3000000352906/bericht-fbi-ermittelt-gegen-chinesische-gesch228ftsfrau-alice-huang?ref=rss)
+→ [The Guardian](https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith) · [Al Jazeera](https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss)
 
 ## IT-Security
 
-### Exchange Server: Aktiv ausgenutzte Zero-Day-Lücke (CVSS 9.3)
+### Microsoft-Patchday: über 1.300 Lücken, Exchange-Zero-Day
 
-Microsoft warnt vor einer kritischen Spoofing-Schwachstelle in Exchange Server (CVE-2026-145693), die bereits angegriffen wird. Ein Update fehlt noch, Administratoren sollten die Hinweise des Herstellers zu Gegenmaßnahmen umsetzen.
+Microsoft hat mehr als 1.300 Sicherheitslücken in Windows und verwandter Software geschlossen, der zweitgrößte Patchday überhaupt. Zugleich warnt das Unternehmen vor einer Zero-Day-Lücke in Exchange.
 
-→ [CERT.at](https://www.cert.at/de/aktuelles/2026/12/microsoft-exchange-server-aktiv-ausgenutzte-sicherheitslucke-cve-2026-145693) · [heise online](https://www.heise.de/news/Microsoft-Exchange-Jetzt-handeln-Angreifer-nutzen-Zero-Day-Luecke-11551449.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
+→ [Krebs on Security](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 
-### Cyberangriffe auf Nestlé, Munich Re und LG Energy Solution
+### Hoster Ionos und webgo von Cyberangriffen betroffen
 
-Bei Nestlé wird ein möglicher Hackerangriff geprüft; eine Gruppe soll 80 Mio. Dollar fordern. Munich Re nahm nach einem Angriff Systeme vom Netz, LG Energy Solution fährt die Batterieproduktion nach einem Stopp schrittweise wieder hoch.
+Beim Angriff auf Ionos waren laut heise viele Konzernteile betroffen, das Ausmaß wird erst nach und nach klar. Bei webgo sind Kundendaten bei Kriminellen gelandet, Mail- und Hostingserver wurden aber nicht übernommen; Betroffene sollten handeln.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353072/nestle-untersucht-m246glichen-hackerangriff?ref=rss) · [Die Presse](https://www.diepresse.com/41532459/munich-re-nimmt-nach-cyberangriff-systeme-vom-netz) · [The Record](https://therecord.media/lg-energy-cyberattack-factories)
+→ [heise online](https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [heise Security](https://www.heise.de/news/Sicherheitsvorfall-bei-webgo-Cyberkriminelle-gelangen-an-Kundendaten-11552770.html)
 
-### TeamViewer: Kritische Schwachstellenkette ohne Anmeldung ausnutzbar
+### Anthropic verbietet Claude-Einsatz zum Knacken von Verschlüsselung
 
-Eine Kette von Schwachstellen mit Höchstwertung erlaubt Codeausführung ohne Login; die Entwickler raten zu einem zügigen Update. Außerdem wurden bei G.Skill eine Woche lang Download-Links mit einem Backdoor-Trojaner ausgetauscht.
+Anthropic weitet seine Schutzvorkehrungen im Cyberbereich aus, als Reaktion auf die wachsenden mathematischen Fähigkeiten von KI-Modellen. Regierungen und Tech-Branche sorgen sich wegen jüngster Durchbrüche bei KI und Kryptografie.
 
-→ [heise Security](https://www.heise.de/news/TeamViewer-Kritische-Schwachstellenkette-erlaubt-Codeausfuehrung-ohne-Anmeldung-11551723.html) · [heise Security](https://www.heise.de/news/G-Skill-Downloads-schleusten-eine-Woche-lang-Backdoor-Trojaner-ein-11552157.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000353168/anthropic-verbietet-claude-einsatz-zum-knacken-von-verschl252sselung?ref=rss) · [The Guardian](https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption)
 
 ## Wissenschaft
 
-### NASA zeigt erste Bilder des Roman-Weltraumteleskops
+### Roman-Weltraumteleskop liefert erste Bilder
 
-Die ersten Aufnahmen zeigen das Zentrum der Milchstraße und ferne Galaxien. Das Teleskop hatte eine 1,5 Millionen Kilometer lange Reise hinter sich; erwartet wurden Panoramabilder in Hubble-Qualität.
+Rund drei Monate nach dem Start hat die NASA erste Aufnahmen des Nancy Grace Roman Space Telescope gezeigt, darunter die „kosmischen Klippen“ im Carinanebel und die Große Magellansche Wolke. NASA-Chef Isaacman nennt die Bilder „geradezu magisch“.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353070/einfach-magisch-nasa-zeigt-erste-bilder-des-nancy-grace-roman-weltraumteleskops?ref=rss) · [ORF](https://orf.at/stories/3450404/) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss)
-
-### Retatrutide: Stärkster Abnehm-Wirkstoff im direkten Vergleich
-
-Im Vergleich mit Tirzepatid verloren Teilnehmende mit Retatrutide bis zu 29 Prozent ihres Gewichts, mit Tirzepatid bis zu 23,5 Prozent.
-
-→ [Ars Technica](https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/)
+→ [ORF](https://orf.at/stories/3450434/) · [ZDFheute](https://www.zdfheute.de/wissen/nancy-grace-roman-weltraum-teleskop-bilder-kosmische-klippen-100.html)
 
 ## Nahost
 
-### Israel: Eisenkot will Netanjahu mit Minderheitsregierung ablösen
+### Huthi-Rakete trifft Kingdom Tower in Riad
 
-Gadi Eisenkot hat dem Parlament mitgeteilt, eine Regierung bilden zu können, hat aber keine eigene Mehrheit. Streit mit den Ultraorthodoxen über Wehrdienst-Ausnahmen verzögert die Vertrauensabstimmung, die frühestens am Donnerstag stattfindet.
+Bei dem Angriff auf den 99 Stockwerke hohen Wolkenkratzer wurden mindestens 13 Menschen verletzt. Es ist der dritte Anschlag auf ein großes Hochhaus in der saudischen Hauptstadt binnen einer Woche.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352957/medien-vertrauensabstimmung-in-israel-fr252hestens-am-donnerstag?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss) · [SRF](https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-israel-abstimmung-ueber-neue-eisenkot-regierung-verzoegert-sich)
+→ [Der Standard](https://www.derstandard.at/story/3000000353178/mindestens-13-verletzte-bei-huthi-angriff-auf-wolkenkratzer-in-riad?ref=rss) · [ORF](https://orf.at/stories/3450481/) · [The Guardian](https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia)
 
-### Huthi-Angriff auf Riad, saudische Vergeltung im Jemen
+### Libanon: Hisbollah ruft nach Machtkampf zum Generalstreik auf
 
-Die Huthi griffen den Al-Faisaliah-Turm in Riad und ein Kraftwerk an. Bei saudischen Luftschlägen im Jemen wurden laut Huthi neun Menschen getötet, darunter auch auf einem Markt in Sanaa.
+Anhänger der Hisbollah lieferten sich in Beirut Zusammenstöße mit der Polizei, die Regierung verweist den Sprengstoff-Fall ans oberste Gericht. Die Hisbollah ruft für Mittwoch zum Generalstreik auf, Präsident Aoun will den Fall weiter verfolgen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353052/heftige-vergeltungsschlaege-im-jemen-nach-huthi-angriff-auf-wolkenkratzer-in-riad?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia)
+→ [Der Standard](https://www.derstandard.at/story/3000000353164/streit-um-waffen-libanons-pr228sident-schaltet-gericht-ein?ref=rss) · [France 24](https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case)
+
+### Israel: Netanjahu mobilisiert gegen Eisenkots Minderheitsregierung
+
+Gadi Eisenkot hat Präsident Herzog die Bildung einer Minderheitsregierung angekündigt, laut Guardian mit Unterstützung der ultraorthodoxen Partei Vereinigtes Tora-Judentum. Netanjahu ruft zu Protesten auf: „Wir müssen alles tun, um das zu stoppen.“
+
+→ [Die Presse](https://www.diepresse.com/41533828/alles-tun-um-das-zu-stoppen-netanyahu-ruft-zu-protesten-gegen-eisenkot-regierung-in-israel-auf) · [Der Standard](https://www.derstandard.at/story/3000000353177/netanyahu-ruft-zu-protesten-gegen-eisenkot-regierung-in-israel-auf?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel)
 
 ## USA
 
-### Trump droht im Budgetstreit mit Truppenabzug und Ukraine-Stopp
+### Trump droht bei Shutdown mit Truppenabzug aus Europa
 
-Sollte der Kongress bis Freitagnacht keinen Shutdown abwenden, droht Trump mit dem Abzug von Truppen aus Europa und Asien und dem Ende von Ukraine-Hilfen. Die Demokraten wollen laut Berichten Mittel für den Iran-Krieg zurückhalten.
+Sollten sich Republikaner und Demokraten nicht bis zur Frist am 11. Dezember auf ein Budget einigen, will das Pentagon laut BBC Truppen aus Europa abziehen und die Ukraine-Hilfen stoppen. Selenskyj bat die USA, ihre Truppen in Europa zu belassen.
 
-→ [ORF](https://orf.at/stories/3450398/) · [Tagesschau](https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000353089/streit-um-us-shutdown-verteidigungsminister-hegseth-bereitet-ukraine-hilfsstopp-und-truppenabzugvor?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss)
 
-### Regierung zweigt 300 Mio. Dollar aus TikTok-Strafe für Triumphbogen ab
+### US-Senat lässt Atomabkommen mit Saudi-Arabien passieren
 
-Laut Medienberichten sollen Mittel aus einer 300-Millionen-Dollar-Zahlung für Projekte in Washington, darunter ein Triumphbogen, genutzt werden. Demokraten halten das für rechtswidrig.
+Der Versuch, Trump die Weitergabe von Nukleartechnologie an Saudi-Arabien zu untersagen, ist gescheitert. Die Initiatoren wollen das Thema nach dem 3. Jänner erneut aufgreifen, wenn die Demokraten den Kongress übernehmen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352929/trump-will-sich-triumphbogen-in-washington-von-tiktok-spendieren-lassen?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch)
+→ [Der Standard](https://www.derstandard.at/story/3000000353182/us-senat-blockiert-veto-gegen-trumps-atomabkommen-mit-saudi-arabien?ref=rss) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia)

@@ -1,40 +1,39 @@
 {
- "date": "2026-12-08",
- "title": "Morgen-Digest · Dienstag, 8. Dezember 2026",
- "generated": "2026-12-08T06:06+01:00",
- "intro": "Bund, Länder und Gemeinden einigen sich nachts auf Eckpunkte der Reformpartnerschaft, in Magdeburg wird heute über einen möglichen AfD-Ministerpräsidenten abgestimmt. International drohen Trump im Budgetstreit mit Truppenabzug aus Europa und eine Cyberangriffswelle sowie eine aktiv ausgenutzte Exchange-Lücke beschäftigen die IT-Welt.",
+ "date": "2026-12-09",
+ "title": "Morgen-Digest · Mittwoch, 9. Dezember 2026",
+ "generated": "2026-12-09T06:06+01:00",
+ "intro": "In Sachsen-Anhalt regiert erstmals ein AfD-Ministerpräsident, in Wien haben Bund und Länder ihre Reformpartnerschaft vereinbart und der Nationalrat die Wehrdienstreform beschlossen. Dazu eskaliert der Huthi-Beschuss auf Riad, und Trump droht bei einem US-Shutdown mit Truppenabzug aus Europa.",
  "topics": [
   {
    "name": "Innenpolitik",
    "items": [
     {
-     "id": "2026-12-08-01",
-     "title": "Reformpartnerschaft: Einigung auf Eckpunkte in der Nacht",
-     "summary": "Bund, Länder und Gemeinden haben sich nach langem Ringen auf die Eckpunkte der vor eineinhalb Jahren gestarteten Reformpartnerschaft verständigt. Bis zuletzt wurde um Details bei Gesundheit, Bildung und Finanzierung gestritten; laut Presse-Bericht gibt es etwa bei einem zweiten Pflicht-Kindergartenjahr und der Ganztagsschule eine Einigung. Die Ergebnisse sollen diese Woche präsentiert werden.",
+     "id": "2026-12-09-01",
+     "title": "Reformpartnerschaft: Einigung von Bund, Ländern und Gemeinden",
+     "summary": "Nach stundenlangen Verhandlungen in der Nacht auf Dienstag hat die Regierung die Ergebnisse der Reformpartnerschaft präsentiert. Sie betreffen Gesundheit, Bildung, Energie und Verwaltung; zuletzt wurde vor allem um die Finanzierung von Facharztzentren und mehr Ganztagsschulen gerungen. Die Opposition zeigt sich wenig begeistert.",
      "sources": [
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3450399/"
-      },
-      {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353083/reformpartnerschaft-bund-laender-einigung-zu-eckpunkten-steht?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000353114/grosser-wurf-oder-fleckerlteppich-worauf-sich-die-reformpartner-verstaendigt-haben?ref=rss"
       },
       {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/politik/innenpolitik/naechtliche-bund-laender-einigung-auf-reformpartnerschaft-art-688041",
-       "paywall": true
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450452/"
       }
      ]
     },
     {
-     "id": "2026-12-08-02",
-     "title": "Kurz für U-Ausschuss-Ladung nicht erreichbar",
-     "summary": "Der Ex-Kanzler soll am 17. Dezember im Pilnacek-U-Ausschuss aussagen. Die Ladung wurde zugestellt, aber nicht bestätigt, ein Telefonat scheiterte laut Bericht.",
+     "id": "2026-12-09-02",
+     "title": "Nationalrat beschließt Wehrdienstreform",
+     "summary": "Der Nationalrat hat am ersten Tag des Plenarfinales die Reform des Wehrdiensts beschlossen, der Präsenzdienst wird verlängert. Außerdem wird das Online-Glücksspiel liberalisiert.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000352571/u-ausschuss-ladung-kurz-fuer-parlament-nicht-erreichbar?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000353173/nationalrat-beschlie223t-wehrpflicht-reform?ref=rss"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450474/"
       }
      ]
     }
@@ -44,17 +43,29 @@
    "name": "EU",
    "items": [
     {
-     "id": "2026-12-08-03",
-     "title": "EU-Kommission erleichtert größere Unternehmensfusionen",
-     "summary": "Brüssel überarbeitet die Leitlinien für Fusionen und will europäischen Konzernen größere Zusammenschlüsse erleichtern. Laut Kommissarin Ribera sollen Unternehmen sich für Europa entscheiden; zugleich soll auch die Nachhaltigkeit geprüft werden.",
+     "id": "2026-12-09-03",
+     "title": "EU stuft Cloud-Dienste von Amazon und Microsoft als Gatekeeper ein",
+     "summary": "Die EU-Kommission unterwirft AWS und Azure wegen ihrer Marktmacht den strengeren Wettbewerbsregeln für Torwächter. Beide Dienste sind seit fast zwei Jahrzehnten die größten in der EU.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353062/eu-kommission-will-gr246223ere-unternehmensfusionen-erleichtern?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000353102/eu-verschaerft-regeln-fuer-clouddienste-von-amazon-und-microsoft?ref=rss"
       },
       {
-       "name": "Rapporteur (ex-Euractiv)",
-       "url": "https://www.rapporteur.com/news/eu-overhauls-merger-rules-to-favour-european-champions/"
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/wirtschaft/welt/eu-reguliert-clouddienste-von-amazon-und-microsoft-strenger-art-688184",
+       "paywall": true
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-04",
+     "title": "EU-Staaten wollen Verbrenner-Aus lockern",
+     "summary": "Bei Beratungen am Mittwoch streben die EU-Staaten eine Verständigung über Lockerungen beim Verbrenner-Aus an. Sie könnte den Weg für einen förmlichen Beschluss ebnen.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353162/einigung-der-eu-staaten-zu-lockerungen-von-verbrenner-aus-angestrebt?ref=rss"
       }
      ]
     }
@@ -64,40 +75,36 @@
    "name": "Welt",
    "items": [
     {
-     "id": "2026-12-08-04",
-     "title": "Sachsen-Anhalt wählt Ministerpräsidenten – AfD-Kandidat Siegmund vorn",
-     "summary": "Im Magdeburger Landtag steht heute die Wahl an; AfD-Kandidat Ulrich Siegmund fehlen laut Berichten drei Stimmen zur Mehrheit. SPD und Grüne unterstützen die CDU-Kandidatin Tamara Zieschang, nachdem SPD-Politikerin Grimm-Benne zurückgezogen hat. Das Landesverfassungsgericht verlangt zudem eine „Nein“-Option auf dem Stimmzettel eines dritten Wahlgangs.",
+     "id": "2026-12-09-05",
+     "title": "Siegmund (AfD) wird Ministerpräsident von Sachsen-Anhalt",
+     "summary": "Ulrich Siegmund ist im zweiten Wahlgang mit 44 Stimmen gewählt worden, zwei mehr als nötig und fünf mehr als die AfD-Fraktion hat. Erstmals führt damit die AfD eine deutsche Landesregierung. Kanzler Merz spricht von einer tiefen Zäsur, die CDU will den Thüringer Mike Mohring wegen eines Postens in der AfD-Regierung ausschließen, in vielen Städten gab es Proteste.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000352871/showdown-in-sachsen-anhalt?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000353110/ulrich-siegmund-ist-ministerpraesident-von-sachsen-anhalt-rechtsextremer-start-mit-fehlalarm?ref=rss"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450436/"
       },
       {
        "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"
-      },
-      {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000352945/afd-in-sachsen-anhalt-verfassungsgericht-verlangt-option-nein-auf-stimmzettel-bei-drittem-wahlgang?ref=rss"
+       "url": "https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html"
       }
      ]
     },
     {
-     "id": "2026-12-08-05",
-     "title": "NATO beziffert russische Verluste auf 700.000 Soldaten",
-     "summary": "Laut NATO-Generalsekretär Rutte hat Russland seit Kriegsbeginn rund 700.000 Soldaten verloren; die Gesamtzahl der Toten und Schwerverwundeten liege bei etwa 1,5 Millionen. Die Lebenserwartung neuer Rekruten an der Front gibt er mit 20 bis 30 Minuten an. Selenskyj sagte in London, Russland sei so schwach wie seit Jahren nicht.",
+     "id": "2026-12-09-06",
+     "title": "Selenskyj holt sich in Finnland Zusagen",
+     "summary": "Der ukrainische Präsident war zu einem internationalen Gipfel zum Zivilschutz nach Finnland gereist. Finnland schickt der Ukraine ein neues Militärpaket über 341 Millionen Euro.",
      "sources": [
       {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41532331/700000-tote-nato-nennt-neue-zahlen-zu-russlands-verlusten"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450441/"
       },
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353067/ukraine-700000-tote-nato-nennt-neue-zahlen-zu-russlands-verlusten?ref=rss"
-      },
-      {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/politik/ausland/selenskyj-schwaeche-russland-ukraine-krieg-100.html"
+       "name": "Rapporteur (ex-Euractiv)",
+       "url": "https://www.rapporteur.com/news/finland-to-send-ukraine-a-new-e341-million-military-aid-package/"
       }
      ]
     }
@@ -107,40 +114,32 @@
    "name": "Wirtschaft",
    "items": [
     {
-     "id": "2026-12-08-06",
-     "title": "Tesla und SpaceX beenden Fusionsgespräche",
-     "summary": "Die geplante Mega-Fusion der beiden Musk-Firmen ist vorerst geplatzt, die Sonderausschüsse konnten sich nicht auf die Bedingungen einigen. Streitpunkt war laut Tesla vor allem die Bewertung der Unternehmen; die Tesla-Aktie rutschte ab.",
+     "id": "2026-12-09-07",
+     "title": "ÖBB-Aufsichtsrat wählt wohl Julian Jäger zum Konzernchef",
+     "summary": "Der Aufsichtsrat entscheidet am Mittwoch über die Konzernspitze. Favorit ist der 55-jährige Flughafen-Wien-Vorstand Julian Jäger, der SPÖ nahesteht und mehr Macht als der bisherige Bahnchef bekommen soll.",
      "sources": [
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3450373/"
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41533827/julian-jaeger-soll-heute-zum-neuen-oebb-chef-gewaehlt-werden"
       },
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353008/mega-deal-scheitert-tesla-und-spacex-beenden-fusionsgespr228che?ref=rss"
-      },
-      {
-       "name": "SRF",
-       "url": "https://www.srf.ch/news/wirtschaft/musks-mega-firmen-fusion-von-space-x-und-tesla-vorerst-ausgebremst"
+       "url": "https://www.derstandard.at/story/3000000353095/tag-der-entscheidung-bei-den-oebb-wer-fuehrt-kuenftig-den-konzern?ref=rss"
       }
      ]
     },
     {
-     "id": "2026-12-08-07",
-     "title": "Audi baut US-Werk und streicht 12.500 Stellen",
-     "summary": "Der Aufsichtsrat hat die Pläne für ein neues Werk in den USA abgesegnet, in Deutschland sollen 12.500 Jobs wegfallen und Gehälter sinken. Das Werk Neckarsulm bleibt bestehen, sofern dort die Kosten sinken.",
+     "id": "2026-12-09-08",
+     "title": "Audi will weitere 12.500 Stellen abbauen",
+     "summary": "Der VW-Konzern Audi nennt den Abbau nötig, weil sonst „wirtschaftliches Überleben und Zukunft“ auf dem Spiel stünden. Die Belegschaft widerspricht, es kommt zum Konflikt mit den Gewerkschaften.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353056/audi-aufsichtsrat-f252r-werk-in-usa?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000352781/wie-sich-die-autoindustrie-auf-die-neue-realitaet-einstellt?ref=rss"
       },
       {
-       "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html"
-      },
-      {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/wirtschaft/unternehmen/audi-stellenabbau-gehalt-reduzierung-100.html"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals"
       }
      ]
     }
@@ -150,28 +149,17 @@
    "name": "Klima",
    "items": [
     {
-     "id": "2026-12-08-08",
-     "title": "Möglicher Super-El-Niño bedroht Tierwelt im Pazifik",
-     "summary": "Der aktuelle El Niño könnte eines der stärksten jemals gemessenen Ereignisse werden und erstaunt Forscher. Es gab bereits Tote, auch die Tierwelt im Pazifikraum ist bedroht; in den USA fördert er zudem eine der aktivsten pazifischen Hurrikansaisonen.",
+     "id": "2026-12-09-09",
+     "title": "Frankreich baut acht neue Atomreaktoren",
+     "summary": "Präsident Macron hat acht weitere Reaktoren vom Typ EPR2 an vier Standorten angekündigt, jeweils an bestehenden Anlagen. Frankreich will damit Klimaziele erreichen und weniger von fossilen Energien abhängig sein; der erste neue Reaktor ist aber noch mehr als zehn Jahre entfernt.",
      "sources": [
       {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/panorama/klimaphaenomen-el-nino-erwaermung-regenfaelle-100.html"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353142/macron-kuendigt-acht-neue-atomreaktoren-an-vier-standorten-an?ref=rss"
       },
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/environment/2026/dec/07/weather-tracker-spring-warmth-us-el-nino"
-      }
-     ]
-    },
-    {
-     "id": "2026-12-08-09",
-     "title": "Norwegen erweitert Bohrverbotszone in der Arktis",
-     "summary": "Die Grenze des Verbots für Öl- und Gasaktivitäten in der Barentssee wird weiter nach Süden verschoben.",
-     "sources": [
-      {
-       "name": "Rapporteur (ex-Euractiv)",
-       "url": "https://www.rapporteur.com/news/norway-expands-zone-of-arctic-drilling-ban/"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450458/"
       }
      ]
     }
@@ -181,37 +169,36 @@
    "name": "Tech/KI",
    "items": [
     {
-     "id": "2026-12-08-10",
-     "title": "Meta startet KI-Assistenten „Muse“ in Österreich und Deutschland",
-     "summary": "Der persönliche KI-Agent soll nicht nur Fragen beantworten, sondern eigenständig Aufgaben im Alltag übernehmen. In der Grundversion ist er kostenlos.",
+     "id": "2026-12-09-10",
+     "title": "Nvidia-Chips nach China geschmuggelt: US-Anklage gegen Megaspeed-Manager",
+     "summary": "Das US-Justizministerium wirft drei Personen vor, Server mit Nvidia-Chips unter Umgehung der Exportverbote nach China umgeleitet zu haben, unter ihnen ein chinesischer Manager der Singapurer Firma Megaspeed. Zugleich widersprach Nvidias Chefjurist vor dem Kongress dem CEO Jensen Huang in wichtigen Punkten.",
      "sources": [
       {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41532458/meta-bringt-ki-assistenten-muse-nach-oesterreich"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353172/us-ermittler-megaspeed-erm246glichte-chip-schmuggel-nach-china?ref=rss"
       },
       {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353090/spionageaff228re-nvidia-chefjurist-widerspricht-ceo-huang-entscheidend?ref=rss"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
       }
      ]
     },
     {
-     "id": "2026-12-08-11",
-     "title": "Nvidia-Affäre um Konzernchef Huang weitet sich aus",
-     "summary": "Der Chefjurist Tim Teter widerspricht laut veröffentlichtem Kongress-Protokoll der Darstellung von Jensen Huang zur Beziehung zur mutmaßlichen Spionin Alice Huang; das FBI soll ermitteln. Nvidia nennt zudem „wesentliche Schwächen“ in der Finanzberichterstattung, die Aktie fällt weiter. Ein Investor klagt gegen den Verwaltungsrat.",
+     "id": "2026-12-09-11",
+     "title": "Microsoft: KI „entgleitet unserer Kontrolle“",
+     "summary": "Microsoft-Präsident Brad Smith fordert vom US-Kongress umfassende KI-Sicherheitsgesetze bis Juli 2027. Man solle nicht auf eine wirklich katastrophale Entwicklung warten, bevor man handelt.",
      "sources": [
       {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/wirtschaft/welt/nvidia-chefjurist-widerspricht-ceo-huang-in-spionageaffaere-art-688167",
-       "paywall": true
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000352906/bericht-fbi-ermittelt-gegen-chinesische-gesch228ftsfrau-alice-huang?ref=rss"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss"
       }
      ]
     }
@@ -221,51 +208,43 @@
    "name": "IT-Security",
    "items": [
     {
-     "id": "2026-12-08-12",
-     "title": "Exchange Server: Aktiv ausgenutzte Zero-Day-Lücke (CVSS 9.3)",
-     "summary": "Microsoft warnt vor einer kritischen Spoofing-Schwachstelle in Exchange Server (CVE-2026-145693), die bereits angegriffen wird. Ein Update fehlt noch, Administratoren sollten die Hinweise des Herstellers zu Gegenmaßnahmen umsetzen.",
+     "id": "2026-12-09-12",
+     "title": "Microsoft-Patchday: über 1.300 Lücken, Exchange-Zero-Day",
+     "summary": "Microsoft hat mehr als 1.300 Sicherheitslücken in Windows und verwandter Software geschlossen, der zweitgrößte Patchday überhaupt. Zugleich warnt das Unternehmen vor einer Zero-Day-Lücke in Exchange.",
      "sources": [
       {
-       "name": "CERT.at",
-       "url": "https://www.cert.at/de/aktuelles/2026/12/microsoft-exchange-server-aktiv-ausgenutzte-sicherheitslucke-cve-2026-145693"
-      },
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Microsoft-Exchange-Jetzt-handeln-Angreifer-nutzen-Zero-Day-Luecke-11551449.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+       "name": "Krebs on Security",
+       "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
       }
      ]
     },
     {
-     "id": "2026-12-08-13",
-     "title": "Cyberangriffe auf Nestlé, Munich Re und LG Energy Solution",
-     "summary": "Bei Nestlé wird ein möglicher Hackerangriff geprüft; eine Gruppe soll 80 Mio. Dollar fordern. Munich Re nahm nach einem Angriff Systeme vom Netz, LG Energy Solution fährt die Batterieproduktion nach einem Stopp schrittweise wieder hoch.",
+     "id": "2026-12-09-13",
+     "title": "Hoster Ionos und webgo von Cyberangriffen betroffen",
+     "summary": "Beim Angriff auf Ionos waren laut heise viele Konzernteile betroffen, das Ausmaß wird erst nach und nach klar. Bei webgo sind Kundendaten bei Kriminellen gelandet, Mail- und Hostingserver wurden aber nicht übernommen; Betroffene sollten handeln.",
+     "sources": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      },
+      {
+       "name": "heise Security",
+       "url": "https://www.heise.de/news/Sicherheitsvorfall-bei-webgo-Cyberkriminelle-gelangen-an-Kundendaten-11552770.html"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-14",
+     "title": "Anthropic verbietet Claude-Einsatz zum Knacken von Verschlüsselung",
+     "summary": "Anthropic weitet seine Schutzvorkehrungen im Cyberbereich aus, als Reaktion auf die wachsenden mathematischen Fähigkeiten von KI-Modellen. Regierungen und Tech-Branche sorgen sich wegen jüngster Durchbrüche bei KI und Kryptografie.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353072/nestle-untersucht-m246glichen-hackerangriff?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000353168/anthropic-verbietet-claude-einsatz-zum-knacken-von-verschl252sselung?ref=rss"
       },
       {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41532459/munich-re-nimmt-nach-cyberangriff-systeme-vom-netz"
-      },
-      {
-       "name": "The Record",
-       "url": "https://therecord.media/lg-energy-cyberattack-factories"
-      }
-     ]
-    },
-    {
-     "id": "2026-12-08-14",
-     "title": "TeamViewer: Kritische Schwachstellenkette ohne Anmeldung ausnutzbar",
-     "summary": "Eine Kette von Schwachstellen mit Höchstwertung erlaubt Codeausführung ohne Login; die Entwickler raten zu einem zügigen Update. Außerdem wurden bei G.Skill eine Woche lang Download-Links mit einem Backdoor-Trojaner ausgetauscht.",
-     "sources": [
-      {
-       "name": "heise Security",
-       "url": "https://www.heise.de/news/TeamViewer-Kritische-Schwachstellenkette-erlaubt-Codeausfuehrung-ohne-Anmeldung-11551723.html"
-      },
-      {
-       "name": "heise Security",
-       "url": "https://www.heise.de/news/G-Skill-Downloads-schleusten-eine-Woche-lang-Backdoor-Trojaner-ein-11552157.html"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
       }
      ]
     }
@@ -275,32 +254,17 @@
    "name": "Wissenschaft",
    "items": [
     {
-     "id": "2026-12-08-15",
-     "title": "NASA zeigt erste Bilder des Roman-Weltraumteleskops",
-     "summary": "Die ersten Aufnahmen zeigen das Zentrum der Milchstraße und ferne Galaxien. Das Teleskop hatte eine 1,5 Millionen Kilometer lange Reise hinter sich; erwartet wurden Panoramabilder in Hubble-Qualität.",
+     "id": "2026-12-09-15",
+     "title": "Roman-Weltraumteleskop liefert erste Bilder",
+     "summary": "Rund drei Monate nach dem Start hat die NASA erste Aufnahmen des Nancy Grace Roman Space Telescope gezeigt, darunter die „kosmischen Klippen“ im Carinanebel und die Große Magellansche Wolke. NASA-Chef Isaacman nennt die Bilder „geradezu magisch“.",
      "sources": [
-      {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353070/einfach-magisch-nasa-zeigt-erste-bilder-des-nancy-grace-roman-weltraumteleskops?ref=rss"
-      },
       {
        "name": "ORF",
-       "url": "https://orf.at/stories/3450404/"
+       "url": "https://orf.at/stories/3450434/"
       },
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss"
-      }
-     ]
-    },
-    {
-     "id": "2026-12-08-16",
-     "title": "Retatrutide: Stärkster Abnehm-Wirkstoff im direkten Vergleich",
-     "summary": "Im Vergleich mit Tirzepatid verloren Teilnehmende mit Retatrutide bis zu 29 Prozent ihres Gewichts, mit Tirzepatid bis zu 23,5 Prozent.",
-     "sources": [
-      {
-       "name": "Ars Technica",
-       "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/"
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/wissen/nancy-grace-roman-weltraum-teleskop-bilder-kosmische-klippen-100.html"
       }
      ]
     }
@@ -310,36 +274,55 @@
    "name": "Nahost",
    "items": [
     {
-     "id": "2026-12-08-17",
-     "title": "Israel: Eisenkot will Netanjahu mit Minderheitsregierung ablösen",
-     "summary": "Gadi Eisenkot hat dem Parlament mitgeteilt, eine Regierung bilden zu können, hat aber keine eigene Mehrheit. Streit mit den Ultraorthodoxen über Wehrdienst-Ausnahmen verzögert die Vertrauensabstimmung, die frühestens am Donnerstag stattfindet.",
+     "id": "2026-12-09-16",
+     "title": "Huthi-Rakete trifft Kingdom Tower in Riad",
+     "summary": "Bei dem Angriff auf den 99 Stockwerke hohen Wolkenkratzer wurden mindestens 13 Menschen verletzt. Es ist der dritte Anschlag auf ein großes Hochhaus in der saudischen Hauptstadt binnen einer Woche.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000352957/medien-vertrauensabstimmung-in-israel-fr252hestens-am-donnerstag?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000353178/mindestens-13-verletzte-bei-huthi-angriff-auf-wolkenkratzer-in-riad?ref=rss"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450481/"
       },
       {
-       "name": "SRF",
-       "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-israel-abstimmung-ueber-neue-eisenkot-regierung-verzoegert-sich"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
       }
      ]
     },
     {
-     "id": "2026-12-08-18",
-     "title": "Huthi-Angriff auf Riad, saudische Vergeltung im Jemen",
-     "summary": "Die Huthi griffen den Al-Faisaliah-Turm in Riad und ein Kraftwerk an. Bei saudischen Luftschlägen im Jemen wurden laut Huthi neun Menschen getötet, darunter auch auf einem Markt in Sanaa.",
+     "id": "2026-12-09-17",
+     "title": "Libanon: Hisbollah ruft nach Machtkampf zum Generalstreik auf",
+     "summary": "Anhänger der Hisbollah lieferten sich in Beirut Zusammenstöße mit der Polizei, die Regierung verweist den Sprengstoff-Fall ans oberste Gericht. Die Hisbollah ruft für Mittwoch zum Generalstreik auf, Präsident Aoun will den Fall weiter verfolgen.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353052/heftige-vergeltungsschlaege-im-jemen-nach-huthi-angriff-auf-wolkenkratzer-in-riad?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000353164/streit-um-waffen-libanons-pr228sident-schaltet-gericht-ein?ref=rss"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-09-18",
+     "title": "Israel: Netanjahu mobilisiert gegen Eisenkots Minderheitsregierung",
+     "summary": "Gadi Eisenkot hat Präsident Herzog die Bildung einer Minderheitsregierung angekündigt, laut Guardian mit Unterstützung der ultraorthodoxen Partei Vereinigtes Tora-Judentum. Netanjahu ruft zu Protesten auf: „Wir müssen alles tun, um das zu stoppen.“",
+     "sources": [
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41533828/alles-tun-um-das-zu-stoppen-netanyahu-ruft-zu-protesten-gegen-eisenkot-regierung-in-israel-auf"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353177/netanyahu-ruft-zu-protesten-gegen-eisenkot-regierung-in-israel-auf?ref=rss"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+       "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
       }
      ]
     }
@@ -349,40 +332,32 @@
    "name": "USA",
    "items": [
     {
-     "id": "2026-12-08-19",
-     "title": "Trump droht im Budgetstreit mit Truppenabzug und Ukraine-Stopp",
-     "summary": "Sollte der Kongress bis Freitagnacht keinen Shutdown abwenden, droht Trump mit dem Abzug von Truppen aus Europa und Asien und dem Ende von Ukraine-Hilfen. Die Demokraten wollen laut Berichten Mittel für den Iran-Krieg zurückhalten.",
+     "id": "2026-12-09-19",
+     "title": "Trump droht bei Shutdown mit Truppenabzug aus Europa",
+     "summary": "Sollten sich Republikaner und Demokraten nicht bis zur Frist am 11. Dezember auf ein Budget einigen, will das Pentagon laut BBC Truppen aus Europa abziehen und die Ukraine-Hilfen stoppen. Selenskyj bat die USA, ihre Truppen in Europa zu belassen.",
      "sources": [
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3450398/"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353089/streit-um-us-shutdown-verteidigungsminister-hegseth-bereitet-ukraine-hilfsstopp-und-truppenabzugvor?ref=rss"
       },
       {
-       "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "id": "2026-12-08-20",
-     "title": "Regierung zweigt 300 Mio. Dollar aus TikTok-Strafe für Triumphbogen ab",
-     "summary": "Laut Medienberichten sollen Mittel aus einer 300-Millionen-Dollar-Zahlung für Projekte in Washington, darunter ein Triumphbogen, genutzt werden. Demokraten halten das für rechtswidrig.",
+     "id": "2026-12-09-20",
+     "title": "US-Senat lässt Atomabkommen mit Saudi-Arabien passieren",
+     "summary": "Der Versuch, Trump die Weitergabe von Nukleartechnologie an Saudi-Arabien zu untersagen, ist gescheitert. Die Initiatoren wollen das Thema nach dem 3. Jänner erneut aufgreifen, wenn die Demokraten den Kongress übernehmen.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000352929/trump-will-sich-triumphbogen-in-washington-von-tiktok-spendieren-lassen?ref=rss"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.derstandard.at/story/3000000353182/us-senat-blockiert-veto-gegen-trumps-atomabkommen-mit-saudi-arabien?ref=rss"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch"
+       "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia"
       }
      ]
     }
