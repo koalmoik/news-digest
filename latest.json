@@ -1,39 +1,47 @@
 {
- "date": "2026-12-09",
- "title": "Morgen-Digest · Mittwoch, 9. Dezember 2026",
- "generated": "2026-12-09T06:06+01:00",
- "intro": "In Sachsen-Anhalt regiert erstmals ein AfD-Ministerpräsident, in Wien haben Bund und Länder ihre Reformpartnerschaft vereinbart und der Nationalrat die Wehrdienstreform beschlossen. Dazu eskaliert der Huthi-Beschuss auf Riad, und Trump droht bei einem US-Shutdown mit Truppenabzug aus Europa.",
+ "date": "2026-12-10",
+ "title": "Morgen-Digest · Donnerstag, 10. Dezember 2026",
+ "generated": "2026-12-10T06:07+01:00",
+ "intro": "In Israel steht am Donnerstag der Machtwechsel von Netanjahu zu Eisenkot zur Abstimmung, in Sachsen-Anhalt hat die AfD erstmals eine Landesregierung gebildet. In Österreich beschließt der Nationalrat den längeren Wehrdienst, die EU einigt sich auf den Rechtsrahmen für den digitalen Euro.",
  "topics": [
   {
    "name": "Innenpolitik",
    "items": [
     {
-     "id": "2026-12-09-01",
-     "title": "Reformpartnerschaft: Einigung von Bund, Ländern und Gemeinden",
-     "summary": "Nach stundenlangen Verhandlungen in der Nacht auf Dienstag hat die Regierung die Ergebnisse der Reformpartnerschaft präsentiert. Sie betreffen Gesundheit, Bildung, Energie und Verwaltung; zuletzt wurde vor allem um die Finanzierung von Facharztzentren und mehr Ganztagsschulen gerungen. Die Opposition zeigt sich wenig begeistert.",
+     "id": "2026-12-10-01",
+     "title": "Nationalrat beschließt längeren Wehrdienst",
+     "summary": "Der Nationalrat hat die Wehrdienstreform verabschiedet: Wer zum Bundesheer einrückt, leistet künftig insgesamt neun Monate Dienst. Beim Zivildienst gibt es laut Standard einen Kompromiss auf Zeit, eine rasche Verlängerung gilt als wahrscheinlich. Es ist die größte Reform der drei Plenartage zum Jahresabschluss.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353114/grosser-wurf-oder-fleckerlteppich-worauf-sich-die-reformpartner-verstaendigt-haben?ref=rss"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450513/"
       },
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3450452/"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353194/marketingschmaeh-oder-aktenbasierte-massnahmen-kalter-winter-bringt-heisse-debatte-im-parlament?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41537473/nationalrat-beschliesst-laengeren-wehrdienst"
       }
      ]
     },
     {
-     "id": "2026-12-09-02",
-     "title": "Nationalrat beschließt Wehrdienstreform",
-     "summary": "Der Nationalrat hat am ersten Tag des Plenarfinales die Reform des Wehrdiensts beschlossen, der Präsenzdienst wird verlängert. Außerdem wird das Online-Glücksspiel liberalisiert.",
+     "id": "2026-12-10-02",
+     "title": "Grüne ermöglichen Strompreis-Mechanismus und Ökostrom-Novelle",
+     "summary": "Mit den Stimmen der Grünen kommt die nötige Zwei-Drittel-Mehrheit für den Strompreiskrisen-Mechanismus und die Novelle des Erneuerbaren-Ausbau-Gesetzes zustande. Laut Standard soll eine neue Strompreisbremse ab 2027 greifen, falls die Preise weiter steigen; dazu kommt eine Förderung von 750 Millionen Euro.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353173/nationalrat-beschlie223t-wehrpflicht-reform?ref=rss"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450575/"
       },
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3450474/"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353368/hohe-strompreise-oesterreich-bekommt-wieder-eine-preisbremse?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41537550/gruene-ermoeglichen-beschluss-von-energiegesetzen"
       }
      ]
     }
@@ -43,29 +51,40 @@
    "name": "EU",
    "items": [
     {
-     "id": "2026-12-09-03",
-     "title": "EU stuft Cloud-Dienste von Amazon und Microsoft als Gatekeeper ein",
-     "summary": "Die EU-Kommission unterwirft AWS und Azure wegen ihrer Marktmacht den strengeren Wettbewerbsregeln für Torwächter. Beide Dienste sind seit fast zwei Jahrzehnten die größten in der EU.",
+     "id": "2026-12-10-03",
+     "title": "EU einigt sich auf Rechtsrahmen für den digitalen Euro",
+     "summary": "EU-Staaten und Europaparlament haben sich auf das Regelwerk für den digitalen Euro geeinigt, die Einführung ist für 2029 vorgesehen. Händler müssen das Zahlungsmittel akzeptieren, Zahlungen sollen auch offline möglich sein. EZB-Chefin Lagarde nannte eine Obergrenze von 3000 Euro pro Konto.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353102/eu-verschaerft-regeln-fuer-clouddienste-von-amazon-und-microsoft?ref=rss"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450591/"
       },
       {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/wirtschaft/welt/eu-reguliert-clouddienste-von-amazon-und-microsoft-strenger-art-688184",
-       "paywall": true
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353397/eu-macht-weg-frei-grundsaetzliches-regelwerk-fuer-digitalen-euro-steht?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41537675/eu-einigt-sich-auf-regelwerk-fuer-digitalen-euro"
       }
      ]
     },
     {
-     "id": "2026-12-09-04",
-     "title": "EU-Staaten wollen Verbrenner-Aus lockern",
-     "summary": "Bei Beratungen am Mittwoch streben die EU-Staaten eine Verständigung über Lockerungen beim Verbrenner-Aus an. Sie könnte den Weg für einen förmlichen Beschluss ebnen.",
+     "id": "2026-12-10-04",
+     "title": "EU-Kommission will Käfighaltung und Kükentöten verbieten",
+     "summary": "Die Kommission schlägt ein Verbot der Käfighaltung von Legehennen vor, außerdem sollen männliche Küken nicht mehr massenhaft getötet werden. Für die Verbote sind lange Übergangsfristen vorgesehen. Für Masthühner bringt der Vorschlag laut Rapporteur kaum Änderungen.",
      "sources": [
       {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450560/"
+      },
+      {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353162/einigung-der-eu-staaten-zu-lockerungen-von-verbrenner-aus-angestrebt?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000353375/eu-kommission-will-k228fighaltung-verbieten?ref=rss"
+      },
+      {
+       "name": "Rapporteur (ex-Euractiv)",
+       "url": "https://www.rapporteur.com/news/commissions-poultry-welfare-plan-falls-short-for-meat-chickens/"
       }
      ]
     }
@@ -75,36 +94,40 @@
    "name": "Welt",
    "items": [
     {
-     "id": "2026-12-09-05",
-     "title": "Siegmund (AfD) wird Ministerpräsident von Sachsen-Anhalt",
-     "summary": "Ulrich Siegmund ist im zweiten Wahlgang mit 44 Stimmen gewählt worden, zwei mehr als nötig und fünf mehr als die AfD-Fraktion hat. Erstmals führt damit die AfD eine deutsche Landesregierung. Kanzler Merz spricht von einer tiefen Zäsur, die CDU will den Thüringer Mike Mohring wegen eines Postens in der AfD-Regierung ausschließen, in vielen Städten gab es Proteste.",
+     "id": "2026-12-10-05",
+     "title": "AfD stellt in Sachsen-Anhalt erstmals eine Landesregierung",
+     "summary": "Ulrich Siegmund führt in Sachsen-Anhalt eine AfD-Minderheitsregierung und kündigt unter anderem den Ausstieg aus dem Medienstaatsvertrag an. Andere Bundesländer schränken die Weitergabe sensibler Sicherheitsinformationen ein, Kanzler Merz weist im Bundestag den Vorwurf zurück, CDU-Stimmen hätten die Wahl ermöglicht.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353110/ulrich-siegmund-ist-ministerpraesident-von-sachsen-anhalt-rechtsextremer-start-mit-fehlalarm?ref=rss"
-      },
-      {
        "name": "ORF",
-       "url": "https://orf.at/stories/3450436/"
+       "url": "https://orf.at/stories/3450561/"
       },
       {
-       "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353144/wegen-afd-regierung-deutsche-innenminister-schneiden-sachsen-anhalt-von-sensiblen-infos-ab?ref=rss"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "id": "2026-12-09-06",
-     "title": "Selenskyj holt sich in Finnland Zusagen",
-     "summary": "Der ukrainische Präsident war zu einem internationalen Gipfel zum Zivilschutz nach Finnland gereist. Finnland schickt der Ukraine ein neues Militärpaket über 341 Millionen Euro.",
+     "id": "2026-12-10-06",
+     "title": "Ukraine: Selenskyj-Besuch in Paris verschoben, Gespräche offen",
+     "summary": "Der Besuch von Präsident Selenskyj bei Macron wurde verschoben. Die Nato geht von 700.000 gefallenen russischen Soldaten seit Kriegsbeginn aus. Ukraine, USA und Europa erwägen Gespräche mit Russland, US-Gesandter Kushner warnt vor erheblichen Hindernissen.",
      "sources": [
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3450441/"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/jetzt/livebericht/3000000353152/us-verteidigungsminister-bereitet-ukraine-hilfsstopp-vor?ref=rss"
       },
       {
-       "name": "Rapporteur (ex-Euractiv)",
-       "url": "https://www.rapporteur.com/news/finland-to-send-ukraine-a-new-e341-million-military-aid-package/"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
       }
      ]
     }
@@ -114,32 +137,41 @@
    "name": "Wirtschaft",
    "items": [
     {
-     "id": "2026-12-09-07",
-     "title": "ÖBB-Aufsichtsrat wählt wohl Julian Jäger zum Konzernchef",
-     "summary": "Der Aufsichtsrat entscheidet am Mittwoch über die Konzernspitze. Favorit ist der 55-jährige Flughafen-Wien-Vorstand Julian Jäger, der SPÖ nahesteht und mehr Macht als der bisherige Bahnchef bekommen soll.",
+     "id": "2026-12-10-07",
+     "title": "US-Notenbank erhöht Leitzins trotz Druck von Trump",
+     "summary": "Die Fed hat den Leitzins um 0,25 Prozentpunkte auf 4,00 bis 4,25 Prozent angehoben, die zweite Erhöhung in diesem Jahr. Präsident Trump hatte eine Senkung gefordert. Laut BBC signalisiert die Notenbank weitere Anhebungen im Jahr 2027.",
      "sources": [
       {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41533827/julian-jaeger-soll-heute-zum-neuen-oebb-chef-gewaehlt-werden"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450577/"
       },
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353095/tag-der-entscheidung-bei-den-oebb-wer-fuehrt-kuenftig-den-konzern?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000353222/trump-soll-fed-zu-zinssenkung-gedraengt-haben-an-der-boerse-rechnet-niemand-damit?ref=rss"
+      },
+      {
+       "name": "SRF",
+       "url": "https://www.srf.ch/news/international/leitzins-in-den-usa-us-notenbank-hebt-leitzins-um-0-25-prozentpunkte-an"
       }
      ]
     },
     {
-     "id": "2026-12-09-08",
-     "title": "Audi will weitere 12.500 Stellen abbauen",
-     "summary": "Der VW-Konzern Audi nennt den Abbau nötig, weil sonst „wirtschaftliches Überleben und Zukunft“ auf dem Spiel stünden. Die Belegschaft widerspricht, es kommt zum Konflikt mit den Gewerkschaften.",
+     "id": "2026-12-10-08",
+     "title": "Julian Jäger wird neuer ÖBB-Chef",
+     "summary": "Der ÖBB-Aufsichtsrat hat den bisherigen Flughafen-Wien-Vorstand Julian Jäger an die Konzernspitze bestellt, den Wechsel vollzieht er im kommenden Jahr. Er ist seit 2011 im Flughafen-Vorstand. Kritisiert wird, dass keine Frau zum Zug kam.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000352781/wie-sich-die-autoindustrie-auf-die-neue-realitaet-einstellt?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000353311/julian-jaeger-ein-flughafen-liebhaber-faehrt-nun-bahn?ref=rss"
       },
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353095/tag-der-entscheidung-bei-den-oebb-wer-fuehrt-kuenftig-den-konzern?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41536534/die-eigentliche-frage-zur-besetzung-der-oebb-spitze-wird-gar-nicht-gestellt",
+       "paywall": true
       }
      ]
     }
@@ -149,17 +181,21 @@
    "name": "Klima",
    "items": [
     {
-     "id": "2026-12-09-09",
-     "title": "Frankreich baut acht neue Atomreaktoren",
-     "summary": "Präsident Macron hat acht weitere Reaktoren vom Typ EPR2 an vier Standorten angekündigt, jeweils an bestehenden Anlagen. Frankreich will damit Klimaziele erreichen und weniger von fossilen Energien abhängig sein; der erste neue Reaktor ist aber noch mehr als zehn Jahre entfernt.",
+     "id": "2026-12-10-09",
+     "title": "November erstmals mehr als zwei Grad über vorindustriellem Niveau",
+     "summary": "Laut dem EU-Klimawandeldienst Copernicus war der November weltweit 2,05 Grad wärmer als ein vorindustrieller Durchschnitts-November, so hoch lag noch kein Monat. 2026 steuert auf das wärmste Jahr seit Messbeginn zu. Das britische Met Office hält 2027 für praktisch sicher noch wärmer.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353142/macron-kuendigt-acht-neue-atomreaktoren-an-vier-standorten-an?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000353396/weltweit-mehr-als-zwei-grad-waermer-november-brach-alle-rekorde?ref=rss"
       },
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3450458/"
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41537674/november-uebersteigt-erstmals-zwei-grad-globaler-erwaermung"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record"
       }
      ]
     }
@@ -169,36 +205,36 @@
    "name": "Tech/KI",
    "items": [
     {
-     "id": "2026-12-09-10",
-     "title": "Nvidia-Chips nach China geschmuggelt: US-Anklage gegen Megaspeed-Manager",
-     "summary": "Das US-Justizministerium wirft drei Personen vor, Server mit Nvidia-Chips unter Umgehung der Exportverbote nach China umgeleitet zu haben, unter ihnen ein chinesischer Manager der Singapurer Firma Megaspeed. Zugleich widersprach Nvidias Chefjurist vor dem Kongress dem CEO Jensen Huang in wichtigen Punkten.",
+     "id": "2026-12-10-10",
+     "title": "Nvidia: Huang bekommt nur noch einen Dollar Gehalt",
+     "summary": "Nvidia-Chef Jensen Huang erhält bis zum Geschäftsjahr 2028 ein Grundgehalt von einem Dollar, keine Barprämien und keine neuen Aktienzuteilungen. Der Konzern legte nach Fristverzug seinen Quartalsbericht vor und warnt vor erheblichen Strafen wegen Lieferungen nach Taiwan.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353172/us-ermittler-megaspeed-erm246glichte-chip-schmuggel-nach-china?ref=rss"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450590/"
       },
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353090/spionageaff228re-nvidia-chefjurist-widerspricht-ceo-huang-entscheidend?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000353398/nvidia-chef-huang-zu-j228hrlichem-grundgehalt-von-einem-dollar-bereit?ref=rss"
       },
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450589/"
       }
      ]
     },
     {
-     "id": "2026-12-09-11",
-     "title": "Microsoft: KI „entgleitet unserer Kontrolle“",
-     "summary": "Microsoft-Präsident Brad Smith fordert vom US-Kongress umfassende KI-Sicherheitsgesetze bis Juli 2027. Man solle nicht auf eine wirklich katastrophale Entwicklung warten, bevor man handelt.",
+     "id": "2026-12-10-11",
+     "title": "Meta unterliegt vor EU-Gericht bei Daten für personalisierte Werbung",
+     "summary": "Das EU-Gericht bestätigt die Eilentscheidung des Europäischen Datenschutzausschusses: Meta darf Nutzerdaten nicht ohne Zustimmung für personalisierte Werbung verwenden. Die Entscheidung von 2023 zwang Meta, EU-Nutzern die Ablehnung zu ermöglichen.",
      "sources": [
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353324/meta-verliert-vor-eu-gericht-im-streit-um-daten-fuer-werbung?ref=rss"
       },
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss"
+       "name": "Rapporteur (ex-Euractiv)",
+       "url": "https://www.rapporteur.com/news/eu-court-upholds-decision-against-metas-targeted-ad-policies/"
       }
      ]
     }
@@ -208,43 +244,51 @@
    "name": "IT-Security",
    "items": [
     {
-     "id": "2026-12-09-12",
-     "title": "Microsoft-Patchday: über 1.300 Lücken, Exchange-Zero-Day",
-     "summary": "Microsoft hat mehr als 1.300 Sicherheitslücken in Windows und verwandter Software geschlossen, der zweitgrößte Patchday überhaupt. Zugleich warnt das Unternehmen vor einer Zero-Day-Lücke in Exchange.",
+     "id": "2026-12-10-12",
+     "title": "Microsoft-Patchday: über 1300 Lücken, IIS-Lücke NemesIIS aktiv ausgenutzt",
+     "summary": "Microsoft schließt am Patchday mehr als 1300 Lücken; Angriffe auf Azure, Exchange und IIS laufen bereits. Für die Exchange-Lücke gibt es nur eine Notlösung. Die IIS/ASP.NET-Lücken NemesIIS und iis2bleed erlauben Codeschmuggel, CERT.at stuft NemesIIS als kritisch ein, Updates sind verfügbar.",
      "sources": [
       {
-       "name": "Krebs on Security",
-       "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+       "name": "CERT.at",
+       "url": "https://www.cert.at/de/warnungen/2026/12/kritische-schwachstellen-in-iis"
+      },
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Microsoft-Patchday-Attacken-auf-Azure-Patch-fuer-Exchange-Luecke-fehlt-noch-11554223.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      },
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/NemesIIS-und-iis2bleed-Admins-muessen-Microsoft-IIS-patchen-11554135.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
       }
      ]
     },
     {
-     "id": "2026-12-09-13",
-     "title": "Hoster Ionos und webgo von Cyberangriffen betroffen",
-     "summary": "Beim Angriff auf Ionos waren laut heise viele Konzernteile betroffen, das Ausmaß wird erst nach und nach klar. Bei webgo sind Kundendaten bei Kriminellen gelandet, Mail- und Hostingserver wurden aber nicht übernommen; Betroffene sollten handeln.",
+     "id": "2026-12-10-13",
+     "title": "Linux-Kernel: Lokale Apps können fremde TCP-Ports kapern",
+     "summary": "Ein Leck in Linux-Kerneln seit 2017 erlaubt lokalen Anwendungen, den Traffic anderer Prozesse zu übernehmen. Ein Patch ist verfügbar und sollte eingespielt werden.",
      "sources": [
       {
        "name": "heise online",
-       "url": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
-      },
-      {
-       "name": "heise Security",
-       "url": "https://www.heise.de/news/Sicherheitsvorfall-bei-webgo-Cyberkriminelle-gelangen-an-Kundendaten-11552770.html"
+       "url": "https://www.heise.de/news/Linux-Luecke-laesst-lokale-Apps-fremde-TCP-Ports-kapern-11554777.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
       }
      ]
     },
     {
-     "id": "2026-12-09-14",
-     "title": "Anthropic verbietet Claude-Einsatz zum Knacken von Verschlüsselung",
-     "summary": "Anthropic weitet seine Schutzvorkehrungen im Cyberbereich aus, als Reaktion auf die wachsenden mathematischen Fähigkeiten von KI-Modellen. Regierungen und Tech-Branche sorgen sich wegen jüngster Durchbrüche bei KI und Kryptografie.",
+     "id": "2026-12-10-14",
+     "title": "KI und Hacking: Anthropic verschärft Regeln, chinesisches Modell holt auf",
+     "summary": "KI-Labore haben offenbar Schwachstellen in Verschlüsselung gefunden, Anthropic passt deshalb seine Nutzungsregeln an. Laut dem britischen AI Security Institute erreicht das frei verfügbare chinesische Modell Kimi K3.1 Pro bei simulierten Angriffen auf Firmennetze das Niveau von Anthropics Mythos.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353168/anthropic-verbietet-claude-einsatz-zum-knacken-von-verschl252sselung?ref=rss"
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      },
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/china-anthropic-mythos-kimi"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
+       "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute"
       }
      ]
     }
@@ -254,17 +298,32 @@
    "name": "Wissenschaft",
    "items": [
     {
-     "id": "2026-12-09-15",
-     "title": "Roman-Weltraumteleskop liefert erste Bilder",
-     "summary": "Rund drei Monate nach dem Start hat die NASA erste Aufnahmen des Nancy Grace Roman Space Telescope gezeigt, darunter die „kosmischen Klippen“ im Carinanebel und die Große Magellansche Wolke. NASA-Chef Isaacman nennt die Bilder „geradezu magisch“.",
+     "id": "2026-12-10-15",
+     "title": "Älteste bekannte Elefantenschlachtung: 2,6 Millionen Jahre alt",
+     "summary": "In Äthiopien wurde ein rund 10 Tonnen schwerer Elefant gefunden, der vor 2,6 Millionen Jahren zerlegt wurde. Schnittspuren und Zahnspuren wilder Raubtiere zeigen, dass frühe Menschen mit anderen Fleischfressern um den Kadaver konkurrierten. Die Funde deuten auf gemeinsame, geplante Zerlegung hin.",
      "sources": [
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3450434/"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353226/die-aelteste-bekannte-elefantenschlachtung-fand-vor-26-millionen-jahren-statt?ref=rss"
       },
       {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/wissen/nancy-grace-roman-weltraum-teleskop-bilder-kosmische-klippen-100.html"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-10-16",
+     "title": "Nasa und Italien wollen gemeinsam Mondhabitat entwickeln",
+     "summary": "Die Nasa und die italienische Raumfahrtbehörde haben die Zusammenarbeit an einem druckbeaufschlagten Habitat für Astronauten auf dem Mond besiegelt. Ministerpräsidentin Meloni spricht von einem bedeutenden Erfolg.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353283/nasa-und-italienische-raumfahrtbehoerde-kooperieren-fuer-mondbasis?ref=rss"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal"
       }
      ]
     }
@@ -274,55 +333,41 @@
    "name": "Nahost",
    "items": [
     {
-     "id": "2026-12-09-16",
-     "title": "Huthi-Rakete trifft Kingdom Tower in Riad",
-     "summary": "Bei dem Angriff auf den 99 Stockwerke hohen Wolkenkratzer wurden mindestens 13 Menschen verletzt. Es ist der dritte Anschlag auf ein großes Hochhaus in der saudischen Hauptstadt binnen einer Woche.",
+     "id": "2026-12-10-17",
+     "title": "Israel: Knesset stimmt über Eisenkots Regierung ab",
+     "summary": "Oppositionschef Gadi Eisenkot hat sich mit der ultraorthodoxen Partei Vereinigtes Tora-Judentum auf eine Koalition geeinigt. Am Donnerstag stimmt die Knesset über seine Minderheitsregierung ab, er würde Netanjahu ablösen. Das Parlament hat zuvor Teile der Justizreform Netanjahus aufgehoben.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353178/mindestens-13-verletzte-bei-huthi-angriff-auf-wolkenkratzer-in-riad?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000353201/knesset-stimmt-am-donnerstag-ueber-eisenkots-regierung-ab?ref=rss"
       },
-      {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3450481/"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
-      }
-     ]
-    },
-    {
-     "id": "2026-12-09-17",
-     "title": "Libanon: Hisbollah ruft nach Machtkampf zum Generalstreik auf",
-     "summary": "Anhänger der Hisbollah lieferten sich in Beirut Zusammenstöße mit der Polizei, die Regierung verweist den Sprengstoff-Fall ans oberste Gericht. Die Hisbollah ruft für Mittwoch zum Generalstreik auf, Präsident Aoun will den Fall weiter verfolgen.",
-     "sources": [
-      {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353164/streit-um-waffen-libanons-pr228sident-schaltet-gericht-ein?ref=rss"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case"
-      }
-     ]
-    },
-    {
-     "id": "2026-12-09-18",
-     "title": "Israel: Netanjahu mobilisiert gegen Eisenkots Minderheitsregierung",
-     "summary": "Gadi Eisenkot hat Präsident Herzog die Bildung einer Minderheitsregierung angekündigt, laut Guardian mit Unterstützung der ultraorthodoxen Partei Vereinigtes Tora-Judentum. Netanjahu ruft zu Protesten auf: „Wir müssen alles tun, um das zu stoppen.“",
-     "sources": [
       {
        "name": "Die Presse",
-       "url": "https://www.diepresse.com/41533828/alles-tun-um-das-zu-stoppen-netanyahu-ruft-zu-protesten-gegen-eisenkot-regierung-in-israel-auf"
+       "url": "https://www.diepresse.com/41537542/israel-abkommen-zwischen-eisenkot-und-ultraorthodoxen"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-10-18",
+     "title": "Libanon: Hisbollah-Proteste verschärfen Machtkampf mit der Regierung",
+     "summary": "Hisbollah-Anhänger legten Beirut mit Barrikaden lahm, im Streit um beschlagnahmten Sprengstoff und die geforderte Entwaffnung. Laut Standard wurden die Straßenblockaden inzwischen beendet, die Hisbollah widersetzt sich aber weiter einer Entwaffnung.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450509/"
       },
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353177/netanyahu-ruft-zu-protesten-gegen-eisenkot-regierung-in-israel-auf?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000353206/stra223ensperren-in-beirut-machtprobe-im-libanon-eskaliert?ref=rss"
       },
       {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41534083/warum-eine-halbe-tonne-sprengstoff-die-hisbollah-im-libanon-hochgradig-nervoes-macht",
+       "paywall": true
       }
      ]
     }
@@ -332,32 +377,41 @@
    "name": "USA",
    "items": [
     {
-     "id": "2026-12-09-19",
-     "title": "Trump droht bei Shutdown mit Truppenabzug aus Europa",
-     "summary": "Sollten sich Republikaner und Demokraten nicht bis zur Frist am 11. Dezember auf ein Budget einigen, will das Pentagon laut BBC Truppen aus Europa abziehen und die Ukraine-Hilfen stoppen. Selenskyj bat die USA, ihre Truppen in Europa zu belassen.",
+     "id": "2026-12-10-19",
+     "title": "US-Shutdown droht: Repräsentantenhaus beschließt Übergangsbudget",
+     "summary": "Das Repräsentantenhaus hat mit großer Mehrheit eine Übergangsfinanzierung beschlossen. Im Senat scheiterte ein konkurrierendes Paket, nachdem vier Republikaner mit den Demokraten stimmten. Die Finanzierung läuft in der Nacht auf Samstag aus, ob der Stillstand abgewendet wird, ist offen.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353089/streit-um-us-shutdown-verteidigungsminister-hegseth-bereitet-ukraine-hilfsstopp-und-truppenabzugvor?ref=rss"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450581/"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353392/shutdown-droht-us-repr228sentantenhaus-stimmt-f252r-budget?ref=rss"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill"
       }
      ]
     },
     {
-     "id": "2026-12-09-20",
-     "title": "US-Senat lässt Atomabkommen mit Saudi-Arabien passieren",
-     "summary": "Der Versuch, Trump die Weitergabe von Nukleartechnologie an Saudi-Arabien zu untersagen, ist gescheitert. Die Initiatoren wollen das Thema nach dem 3. Jänner erneut aufgreifen, wenn die Demokraten den Kongress übernehmen.",
+     "id": "2026-12-10-20",
+     "title": "FBI-Chef Patel reist unangekündigt nach Moskau",
+     "summary": "FBI-Direktor Kash Patel ist unangekündigt nach Russland gereist, Justizminister Blanche bestätigte den Besuch. Laut Axios traf er den Chef des Inlandsgeheimdienstes FSB, Bortnikow. Es ist die erste Reise eines FBI-Direktors dorthin seit 2013.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000353182/us-senat-blockiert-veto-gegen-trumps-atomabkommen-mit-saudi-arabien?ref=rss"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450588/"
+      },
+      {
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/politik/weltpolitik/fbi-chef-reiste-nach-moskau-art-688490",
+       "paywall": true
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia"
+       "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow"
       }
      ]
     }

@@ -1,143 +1,143 @@
-# Morgen-Digest · Mittwoch, 9. Dezember 2026
+# Morgen-Digest · Donnerstag, 10. Dezember 2026
 
-_In Sachsen-Anhalt regiert erstmals ein AfD-Ministerpräsident, in Wien haben Bund und Länder ihre Reformpartnerschaft vereinbart und der Nationalrat die Wehrdienstreform beschlossen. Dazu eskaliert der Huthi-Beschuss auf Riad, und Trump droht bei einem US-Shutdown mit Truppenabzug aus Europa._
+_In Israel steht am Donnerstag der Machtwechsel von Netanjahu zu Eisenkot zur Abstimmung, in Sachsen-Anhalt hat die AfD erstmals eine Landesregierung gebildet. In Österreich beschließt der Nationalrat den längeren Wehrdienst, die EU einigt sich auf den Rechtsrahmen für den digitalen Euro._
 
 ## Innenpolitik
 
-### Reformpartnerschaft: Einigung von Bund, Ländern und Gemeinden
+### Nationalrat beschließt längeren Wehrdienst
 
-Nach stundenlangen Verhandlungen in der Nacht auf Dienstag hat die Regierung die Ergebnisse der Reformpartnerschaft präsentiert. Sie betreffen Gesundheit, Bildung, Energie und Verwaltung; zuletzt wurde vor allem um die Finanzierung von Facharztzentren und mehr Ganztagsschulen gerungen. Die Opposition zeigt sich wenig begeistert.
+Der Nationalrat hat die Wehrdienstreform verabschiedet: Wer zum Bundesheer einrückt, leistet künftig insgesamt neun Monate Dienst. Beim Zivildienst gibt es laut Standard einen Kompromiss auf Zeit, eine rasche Verlängerung gilt als wahrscheinlich. Es ist die größte Reform der drei Plenartage zum Jahresabschluss.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353114/grosser-wurf-oder-fleckerlteppich-worauf-sich-die-reformpartner-verstaendigt-haben?ref=rss) · [ORF](https://orf.at/stories/3450452/)
+→ [ORF](https://orf.at/stories/3450513/) · [Der Standard](https://www.derstandard.at/story/3000000353194/marketingschmaeh-oder-aktenbasierte-massnahmen-kalter-winter-bringt-heisse-debatte-im-parlament?ref=rss) · [Die Presse](https://www.diepresse.com/41537473/nationalrat-beschliesst-laengeren-wehrdienst)
 
-### Nationalrat beschließt Wehrdienstreform
+### Grüne ermöglichen Strompreis-Mechanismus und Ökostrom-Novelle
 
-Der Nationalrat hat am ersten Tag des Plenarfinales die Reform des Wehrdiensts beschlossen, der Präsenzdienst wird verlängert. Außerdem wird das Online-Glücksspiel liberalisiert.
+Mit den Stimmen der Grünen kommt die nötige Zwei-Drittel-Mehrheit für den Strompreiskrisen-Mechanismus und die Novelle des Erneuerbaren-Ausbau-Gesetzes zustande. Laut Standard soll eine neue Strompreisbremse ab 2027 greifen, falls die Preise weiter steigen; dazu kommt eine Förderung von 750 Millionen Euro.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353173/nationalrat-beschlie223t-wehrpflicht-reform?ref=rss) · [ORF](https://orf.at/stories/3450474/)
+→ [ORF](https://orf.at/stories/3450575/) · [Der Standard](https://www.derstandard.at/story/3000000353368/hohe-strompreise-oesterreich-bekommt-wieder-eine-preisbremse?ref=rss) · [Die Presse](https://www.diepresse.com/41537550/gruene-ermoeglichen-beschluss-von-energiegesetzen)
 
 ## EU
 
-### EU stuft Cloud-Dienste von Amazon und Microsoft als Gatekeeper ein
+### EU einigt sich auf Rechtsrahmen für den digitalen Euro
 
-Die EU-Kommission unterwirft AWS und Azure wegen ihrer Marktmacht den strengeren Wettbewerbsregeln für Torwächter. Beide Dienste sind seit fast zwei Jahrzehnten die größten in der EU.
+EU-Staaten und Europaparlament haben sich auf das Regelwerk für den digitalen Euro geeinigt, die Einführung ist für 2029 vorgesehen. Händler müssen das Zahlungsmittel akzeptieren, Zahlungen sollen auch offline möglich sein. EZB-Chefin Lagarde nannte eine Obergrenze von 3000 Euro pro Konto.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353102/eu-verschaerft-regeln-fuer-clouddienste-von-amazon-und-microsoft?ref=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/wirtschaft/welt/eu-reguliert-clouddienste-von-amazon-und-microsoft-strenger-art-688184)
+→ [ORF](https://orf.at/stories/3450591/) · [Der Standard](https://www.derstandard.at/story/3000000353397/eu-macht-weg-frei-grundsaetzliches-regelwerk-fuer-digitalen-euro-steht?ref=rss) · [Die Presse](https://www.diepresse.com/41537675/eu-einigt-sich-auf-regelwerk-fuer-digitalen-euro)
 
-### EU-Staaten wollen Verbrenner-Aus lockern
+### EU-Kommission will Käfighaltung und Kükentöten verbieten
 
-Bei Beratungen am Mittwoch streben die EU-Staaten eine Verständigung über Lockerungen beim Verbrenner-Aus an. Sie könnte den Weg für einen förmlichen Beschluss ebnen.
+Die Kommission schlägt ein Verbot der Käfighaltung von Legehennen vor, außerdem sollen männliche Küken nicht mehr massenhaft getötet werden. Für die Verbote sind lange Übergangsfristen vorgesehen. Für Masthühner bringt der Vorschlag laut Rapporteur kaum Änderungen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353162/einigung-der-eu-staaten-zu-lockerungen-von-verbrenner-aus-angestrebt?ref=rss)
+→ [ORF](https://orf.at/stories/3450560/) · [Der Standard](https://www.derstandard.at/story/3000000353375/eu-kommission-will-k228fighaltung-verbieten?ref=rss) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/commissions-poultry-welfare-plan-falls-short-for-meat-chickens/)
 
 ## Welt
 
-### Siegmund (AfD) wird Ministerpräsident von Sachsen-Anhalt
+### AfD stellt in Sachsen-Anhalt erstmals eine Landesregierung
 
-Ulrich Siegmund ist im zweiten Wahlgang mit 44 Stimmen gewählt worden, zwei mehr als nötig und fünf mehr als die AfD-Fraktion hat. Erstmals führt damit die AfD eine deutsche Landesregierung. Kanzler Merz spricht von einer tiefen Zäsur, die CDU will den Thüringer Mike Mohring wegen eines Postens in der AfD-Regierung ausschließen, in vielen Städten gab es Proteste.
+Ulrich Siegmund führt in Sachsen-Anhalt eine AfD-Minderheitsregierung und kündigt unter anderem den Ausstieg aus dem Medienstaatsvertrag an. Andere Bundesländer schränken die Weitergabe sensibler Sicherheitsinformationen ein, Kanzler Merz weist im Bundestag den Vorwurf zurück, CDU-Stimmen hätten die Wahl ermöglicht.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353110/ulrich-siegmund-ist-ministerpraesident-von-sachsen-anhalt-rechtsextremer-start-mit-fehlalarm?ref=rss) · [ORF](https://orf.at/stories/3450436/) · [Tagesschau](https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html)
+→ [ORF](https://orf.at/stories/3450561/) · [Der Standard](https://www.derstandard.at/story/3000000353144/wegen-afd-regierung-deutsche-innenminister-schneiden-sachsen-anhalt-von-sensiblen-infos-ab?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss)
 
-### Selenskyj holt sich in Finnland Zusagen
+### Ukraine: Selenskyj-Besuch in Paris verschoben, Gespräche offen
 
-Der ukrainische Präsident war zu einem internationalen Gipfel zum Zivilschutz nach Finnland gereist. Finnland schickt der Ukraine ein neues Militärpaket über 341 Millionen Euro.
+Der Besuch von Präsident Selenskyj bei Macron wurde verschoben. Die Nato geht von 700.000 gefallenen russischen Soldaten seit Kriegsbeginn aus. Ukraine, USA und Europa erwägen Gespräche mit Russland, US-Gesandter Kushner warnt vor erheblichen Hindernissen.
 
-→ [ORF](https://orf.at/stories/3450441/) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/finland-to-send-ukraine-a-new-e341-million-military-aid-package/)
+→ [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000353152/us-verteidigungsminister-bereitet-ukraine-hilfsstopp-vor?ref=rss) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss) · [BBC](https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss)
 
 ## Wirtschaft
 
-### ÖBB-Aufsichtsrat wählt wohl Julian Jäger zum Konzernchef
+### US-Notenbank erhöht Leitzins trotz Druck von Trump
 
-Der Aufsichtsrat entscheidet am Mittwoch über die Konzernspitze. Favorit ist der 55-jährige Flughafen-Wien-Vorstand Julian Jäger, der SPÖ nahesteht und mehr Macht als der bisherige Bahnchef bekommen soll.
+Die Fed hat den Leitzins um 0,25 Prozentpunkte auf 4,00 bis 4,25 Prozent angehoben, die zweite Erhöhung in diesem Jahr. Präsident Trump hatte eine Senkung gefordert. Laut BBC signalisiert die Notenbank weitere Anhebungen im Jahr 2027.
 
-→ [Die Presse](https://www.diepresse.com/41533827/julian-jaeger-soll-heute-zum-neuen-oebb-chef-gewaehlt-werden) · [Der Standard](https://www.derstandard.at/story/3000000353095/tag-der-entscheidung-bei-den-oebb-wer-fuehrt-kuenftig-den-konzern?ref=rss)
+→ [ORF](https://orf.at/stories/3450577/) · [Der Standard](https://www.derstandard.at/story/3000000353222/trump-soll-fed-zu-zinssenkung-gedraengt-haben-an-der-boerse-rechnet-niemand-damit?ref=rss) · [SRF](https://www.srf.ch/news/international/leitzins-in-den-usa-us-notenbank-hebt-leitzins-um-0-25-prozentpunkte-an)
 
-### Audi will weitere 12.500 Stellen abbauen
+### Julian Jäger wird neuer ÖBB-Chef
 
-Der VW-Konzern Audi nennt den Abbau nötig, weil sonst „wirtschaftliches Überleben und Zukunft“ auf dem Spiel stünden. Die Belegschaft widerspricht, es kommt zum Konflikt mit den Gewerkschaften.
+Der ÖBB-Aufsichtsrat hat den bisherigen Flughafen-Wien-Vorstand Julian Jäger an die Konzernspitze bestellt, den Wechsel vollzieht er im kommenden Jahr. Er ist seit 2011 im Flughafen-Vorstand. Kritisiert wird, dass keine Frau zum Zug kam.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352781/wie-sich-die-autoindustrie-auf-die-neue-realitaet-einstellt?ref=rss) · [The Guardian](https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals)
+→ [Der Standard](https://www.derstandard.at/story/3000000353311/julian-jaeger-ein-flughafen-liebhaber-faehrt-nun-bahn?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000353095/tag-der-entscheidung-bei-den-oebb-wer-fuehrt-kuenftig-den-konzern?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41536534/die-eigentliche-frage-zur-besetzung-der-oebb-spitze-wird-gar-nicht-gestellt)
 
 ## Klima
 
-### Frankreich baut acht neue Atomreaktoren
+### November erstmals mehr als zwei Grad über vorindustriellem Niveau
 
-Präsident Macron hat acht weitere Reaktoren vom Typ EPR2 an vier Standorten angekündigt, jeweils an bestehenden Anlagen. Frankreich will damit Klimaziele erreichen und weniger von fossilen Energien abhängig sein; der erste neue Reaktor ist aber noch mehr als zehn Jahre entfernt.
+Laut dem EU-Klimawandeldienst Copernicus war der November weltweit 2,05 Grad wärmer als ein vorindustrieller Durchschnitts-November, so hoch lag noch kein Monat. 2026 steuert auf das wärmste Jahr seit Messbeginn zu. Das britische Met Office hält 2027 für praktisch sicher noch wärmer.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353142/macron-kuendigt-acht-neue-atomreaktoren-an-vier-standorten-an?ref=rss) · [ORF](https://orf.at/stories/3450458/)
+→ [Der Standard](https://www.derstandard.at/story/3000000353396/weltweit-mehr-als-zwei-grad-waermer-november-brach-alle-rekorde?ref=rss) · [Die Presse](https://www.diepresse.com/41537674/november-uebersteigt-erstmals-zwei-grad-globaler-erwaermung) · [The Guardian](https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record)
 
 ## Tech/KI
 
-### Nvidia-Chips nach China geschmuggelt: US-Anklage gegen Megaspeed-Manager
+### Nvidia: Huang bekommt nur noch einen Dollar Gehalt
 
-Das US-Justizministerium wirft drei Personen vor, Server mit Nvidia-Chips unter Umgehung der Exportverbote nach China umgeleitet zu haben, unter ihnen ein chinesischer Manager der Singapurer Firma Megaspeed. Zugleich widersprach Nvidias Chefjurist vor dem Kongress dem CEO Jensen Huang in wichtigen Punkten.
+Nvidia-Chef Jensen Huang erhält bis zum Geschäftsjahr 2028 ein Grundgehalt von einem Dollar, keine Barprämien und keine neuen Aktienzuteilungen. Der Konzern legte nach Fristverzug seinen Quartalsbericht vor und warnt vor erheblichen Strafen wegen Lieferungen nach Taiwan.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353172/us-ermittler-megaspeed-erm246glichte-chip-schmuggel-nach-china?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000353090/spionageaff228re-nvidia-chefjurist-widerspricht-ceo-huang-entscheidend?ref=rss) · [The Guardian](https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china)
+→ [ORF](https://orf.at/stories/3450590/) · [Der Standard](https://www.derstandard.at/story/3000000353398/nvidia-chef-huang-zu-j228hrlichem-grundgehalt-von-einem-dollar-bereit?ref=rss) · [ORF](https://orf.at/stories/3450589/)
 
-### Microsoft: KI „entgleitet unserer Kontrolle“
+### Meta unterliegt vor EU-Gericht bei Daten für personalisierte Werbung
 
-Microsoft-Präsident Brad Smith fordert vom US-Kongress umfassende KI-Sicherheitsgesetze bis Juli 2027. Man solle nicht auf eine wirklich katastrophale Entwicklung warten, bevor man handelt.
+Das EU-Gericht bestätigt die Eilentscheidung des Europäischen Datenschutzausschusses: Meta darf Nutzerdaten nicht ohne Zustimmung für personalisierte Werbung verwenden. Die Entscheidung von 2023 zwang Meta, EU-Nutzern die Ablehnung zu ermöglichen.
 
-→ [The Guardian](https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith) · [Al Jazeera](https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000353324/meta-verliert-vor-eu-gericht-im-streit-um-daten-fuer-werbung?ref=rss) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/eu-court-upholds-decision-against-metas-targeted-ad-policies/)
 
 ## IT-Security
 
-### Microsoft-Patchday: über 1.300 Lücken, Exchange-Zero-Day
+### Microsoft-Patchday: über 1300 Lücken, IIS-Lücke NemesIIS aktiv ausgenutzt
 
-Microsoft hat mehr als 1.300 Sicherheitslücken in Windows und verwandter Software geschlossen, der zweitgrößte Patchday überhaupt. Zugleich warnt das Unternehmen vor einer Zero-Day-Lücke in Exchange.
+Microsoft schließt am Patchday mehr als 1300 Lücken; Angriffe auf Azure, Exchange und IIS laufen bereits. Für die Exchange-Lücke gibt es nur eine Notlösung. Die IIS/ASP.NET-Lücken NemesIIS und iis2bleed erlauben Codeschmuggel, CERT.at stuft NemesIIS als kritisch ein, Updates sind verfügbar.
 
-→ [Krebs on Security](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
+→ [CERT.at](https://www.cert.at/de/warnungen/2026/12/kritische-schwachstellen-in-iis) · [heise online](https://www.heise.de/news/Microsoft-Patchday-Attacken-auf-Azure-Patch-fuer-Exchange-Luecke-fehlt-noch-11554223.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [heise online](https://www.heise.de/news/NemesIIS-und-iis2bleed-Admins-muessen-Microsoft-IIS-patchen-11554135.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
 
-### Hoster Ionos und webgo von Cyberangriffen betroffen
+### Linux-Kernel: Lokale Apps können fremde TCP-Ports kapern
 
-Beim Angriff auf Ionos waren laut heise viele Konzernteile betroffen, das Ausmaß wird erst nach und nach klar. Bei webgo sind Kundendaten bei Kriminellen gelandet, Mail- und Hostingserver wurden aber nicht übernommen; Betroffene sollten handeln.
+Ein Leck in Linux-Kerneln seit 2017 erlaubt lokalen Anwendungen, den Traffic anderer Prozesse zu übernehmen. Ein Patch ist verfügbar und sollte eingespielt werden.
 
-→ [heise online](https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [heise Security](https://www.heise.de/news/Sicherheitsvorfall-bei-webgo-Cyberkriminelle-gelangen-an-Kundendaten-11552770.html)
+→ [heise online](https://www.heise.de/news/Linux-Luecke-laesst-lokale-Apps-fremde-TCP-Ports-kapern-11554777.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
 
-### Anthropic verbietet Claude-Einsatz zum Knacken von Verschlüsselung
+### KI und Hacking: Anthropic verschärft Regeln, chinesisches Modell holt auf
 
-Anthropic weitet seine Schutzvorkehrungen im Cyberbereich aus, als Reaktion auf die wachsenden mathematischen Fähigkeiten von KI-Modellen. Regierungen und Tech-Branche sorgen sich wegen jüngster Durchbrüche bei KI und Kryptografie.
+KI-Labore haben offenbar Schwachstellen in Verschlüsselung gefunden, Anthropic passt deshalb seine Nutzungsregeln an. Laut dem britischen AI Security Institute erreicht das frei verfügbare chinesische Modell Kimi K3.1 Pro bei simulierten Angriffen auf Firmennetze das Niveau von Anthropics Mythos.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353168/anthropic-verbietet-claude-einsatz-zum-knacken-von-verschl252sselung?ref=rss) · [The Guardian](https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption)
+→ [heise online](https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [The Record](https://therecord.media/china-anthropic-mythos-kimi) · [The Guardian](https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute)
 
 ## Wissenschaft
 
-### Roman-Weltraumteleskop liefert erste Bilder
+### Älteste bekannte Elefantenschlachtung: 2,6 Millionen Jahre alt
 
-Rund drei Monate nach dem Start hat die NASA erste Aufnahmen des Nancy Grace Roman Space Telescope gezeigt, darunter die „kosmischen Klippen“ im Carinanebel und die Große Magellansche Wolke. NASA-Chef Isaacman nennt die Bilder „geradezu magisch“.
+In Äthiopien wurde ein rund 10 Tonnen schwerer Elefant gefunden, der vor 2,6 Millionen Jahren zerlegt wurde. Schnittspuren und Zahnspuren wilder Raubtiere zeigen, dass frühe Menschen mit anderen Fleischfressern um den Kadaver konkurrierten. Die Funde deuten auf gemeinsame, geplante Zerlegung hin.
 
-→ [ORF](https://orf.at/stories/3450434/) · [ZDFheute](https://www.zdfheute.de/wissen/nancy-grace-roman-weltraum-teleskop-bilder-kosmische-klippen-100.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000353226/die-aelteste-bekannte-elefantenschlachtung-fand-vor-26-millionen-jahren-statt?ref=rss) · [The Guardian](https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar)
+
+### Nasa und Italien wollen gemeinsam Mondhabitat entwickeln
+
+Die Nasa und die italienische Raumfahrtbehörde haben die Zusammenarbeit an einem druckbeaufschlagten Habitat für Astronauten auf dem Mond besiegelt. Ministerpräsidentin Meloni spricht von einem bedeutenden Erfolg.
+
+→ [Der Standard](https://www.derstandard.at/story/3000000353283/nasa-und-italienische-raumfahrtbehoerde-kooperieren-fuer-mondbasis?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal)
 
 ## Nahost
 
-### Huthi-Rakete trifft Kingdom Tower in Riad
+### Israel: Knesset stimmt über Eisenkots Regierung ab
 
-Bei dem Angriff auf den 99 Stockwerke hohen Wolkenkratzer wurden mindestens 13 Menschen verletzt. Es ist der dritte Anschlag auf ein großes Hochhaus in der saudischen Hauptstadt binnen einer Woche.
+Oppositionschef Gadi Eisenkot hat sich mit der ultraorthodoxen Partei Vereinigtes Tora-Judentum auf eine Koalition geeinigt. Am Donnerstag stimmt die Knesset über seine Minderheitsregierung ab, er würde Netanjahu ablösen. Das Parlament hat zuvor Teile der Justizreform Netanjahus aufgehoben.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353178/mindestens-13-verletzte-bei-huthi-angriff-auf-wolkenkratzer-in-riad?ref=rss) · [ORF](https://orf.at/stories/3450481/) · [The Guardian](https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia)
+→ [Der Standard](https://www.derstandard.at/story/3000000353201/knesset-stimmt-am-donnerstag-ueber-eisenkots-regierung-ab?ref=rss) · [Die Presse](https://www.diepresse.com/41537542/israel-abkommen-zwischen-eisenkot-und-ultraorthodoxen) · [BBC](https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss)
 
-### Libanon: Hisbollah ruft nach Machtkampf zum Generalstreik auf
+### Libanon: Hisbollah-Proteste verschärfen Machtkampf mit der Regierung
 
-Anhänger der Hisbollah lieferten sich in Beirut Zusammenstöße mit der Polizei, die Regierung verweist den Sprengstoff-Fall ans oberste Gericht. Die Hisbollah ruft für Mittwoch zum Generalstreik auf, Präsident Aoun will den Fall weiter verfolgen.
+Hisbollah-Anhänger legten Beirut mit Barrikaden lahm, im Streit um beschlagnahmten Sprengstoff und die geforderte Entwaffnung. Laut Standard wurden die Straßenblockaden inzwischen beendet, die Hisbollah widersetzt sich aber weiter einer Entwaffnung.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353164/streit-um-waffen-libanons-pr228sident-schaltet-gericht-ein?ref=rss) · [France 24](https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case)
-
-### Israel: Netanjahu mobilisiert gegen Eisenkots Minderheitsregierung
-
-Gadi Eisenkot hat Präsident Herzog die Bildung einer Minderheitsregierung angekündigt, laut Guardian mit Unterstützung der ultraorthodoxen Partei Vereinigtes Tora-Judentum. Netanjahu ruft zu Protesten auf: „Wir müssen alles tun, um das zu stoppen.“
-
-→ [Die Presse](https://www.diepresse.com/41533828/alles-tun-um-das-zu-stoppen-netanyahu-ruft-zu-protesten-gegen-eisenkot-regierung-in-israel-auf) · [Der Standard](https://www.derstandard.at/story/3000000353177/netanyahu-ruft-zu-protesten-gegen-eisenkot-regierung-in-israel-auf?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel)
+→ [ORF](https://orf.at/stories/3450509/) · [Der Standard](https://www.derstandard.at/story/3000000353206/stra223ensperren-in-beirut-machtprobe-im-libanon-eskaliert?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41534083/warum-eine-halbe-tonne-sprengstoff-die-hisbollah-im-libanon-hochgradig-nervoes-macht)
 
 ## USA
 
-### Trump droht bei Shutdown mit Truppenabzug aus Europa
+### US-Shutdown droht: Repräsentantenhaus beschließt Übergangsbudget
 
-Sollten sich Republikaner und Demokraten nicht bis zur Frist am 11. Dezember auf ein Budget einigen, will das Pentagon laut BBC Truppen aus Europa abziehen und die Ukraine-Hilfen stoppen. Selenskyj bat die USA, ihre Truppen in Europa zu belassen.
+Das Repräsentantenhaus hat mit großer Mehrheit eine Übergangsfinanzierung beschlossen. Im Senat scheiterte ein konkurrierendes Paket, nachdem vier Republikaner mit den Demokraten stimmten. Die Finanzierung läuft in der Nacht auf Samstag aus, ob der Stillstand abgewendet wird, ist offen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353089/streit-um-us-shutdown-verteidigungsminister-hegseth-bereitet-ukraine-hilfsstopp-und-truppenabzugvor?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss)
+→ [ORF](https://orf.at/stories/3450581/) · [Der Standard](https://www.derstandard.at/story/3000000353392/shutdown-droht-us-repr228sentantenhaus-stimmt-f252r-budget?ref=rss) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill)
 
-### US-Senat lässt Atomabkommen mit Saudi-Arabien passieren
+### FBI-Chef Patel reist unangekündigt nach Moskau
 
-Der Versuch, Trump die Weitergabe von Nukleartechnologie an Saudi-Arabien zu untersagen, ist gescheitert. Die Initiatoren wollen das Thema nach dem 3. Jänner erneut aufgreifen, wenn die Demokraten den Kongress übernehmen.
+FBI-Direktor Kash Patel ist unangekündigt nach Russland gereist, Justizminister Blanche bestätigte den Besuch. Laut Axios traf er den Chef des Inlandsgeheimdienstes FSB, Bortnikow. Es ist die erste Reise eines FBI-Direktors dorthin seit 2013.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353182/us-senat-blockiert-veto-gegen-trumps-atomabkommen-mit-saudi-arabien?ref=rss) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia)
+→ [ORF](https://orf.at/stories/3450588/) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/fbi-chef-reiste-nach-moskau-art-688490) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow)
