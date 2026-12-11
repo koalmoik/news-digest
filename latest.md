@@ -1,143 +1,143 @@
-# Morgen-Digest · Donnerstag, 10. Dezember 2026
+# Morgen-Digest · Freitag, 11. Dezember 2026
 
-_In Israel steht am Donnerstag der Machtwechsel von Netanjahu zu Eisenkot zur Abstimmung, in Sachsen-Anhalt hat die AfD erstmals eine Landesregierung gebildet. In Österreich beschließt der Nationalrat den längeren Wehrdienst, die EU einigt sich auf den Rechtsrahmen für den digitalen Euro._
+_Israel hat nach Jahrzehnten einen Machtwechsel: Gadi Eisenkot löst Benjamin Netanjahu als Premier ab. In Österreich beschloss der Nationalrat die neue Sozialhilfe und schärfere Integrationspflichten, in Brüssel kündigte Ursula von der Leyen an, 2029 abzutreten._
 
 ## Innenpolitik
 
-### Nationalrat beschließt längeren Wehrdienst
+### Nationalrat beschließt „Sozialhilfe neu“ trotz Kritik
 
-Der Nationalrat hat die Wehrdienstreform verabschiedet: Wer zum Bundesheer einrückt, leistet künftig insgesamt neun Monate Dienst. Beim Zivildienst gibt es laut Standard einen Kompromiss auf Zeit, eine rasche Verlängerung gilt als wahrscheinlich. Es ist die größte Reform der drei Plenartage zum Jahresabschluss.
+Die ÖVP-SPÖ-Neos-Koalition hat die Reform der Sozialhilfe im Nationalrat beschlossen, die von Hilfsorganisationen stark kritisiert wurde. Die Länderregelungen werden damit vereinheitlicht, in letzter Minute war noch eine Verbesserung für Menschen mit Behinderung angekündigt.
 
-→ [ORF](https://orf.at/stories/3450513/) · [Der Standard](https://www.derstandard.at/story/3000000353194/marketingschmaeh-oder-aktenbasierte-massnahmen-kalter-winter-bringt-heisse-debatte-im-parlament?ref=rss) · [Die Presse](https://www.diepresse.com/41537473/nationalrat-beschliesst-laengeren-wehrdienst)
+→ [ORF](https://orf.at/stories/3450623/) · [Der Standard](https://www.derstandard.at/story/3000000353302/sozialhilfe-vor-beschluss-regierung-erhoert-ruf-nach-linderung-fast-nicht?ref=rss)
 
-### Grüne ermöglichen Strompreis-Mechanismus und Ökostrom-Novelle
+### Strengere Integrationspflichten im Nationalrat beschlossen
 
-Mit den Stimmen der Grünen kommt die nötige Zwei-Drittel-Mehrheit für den Strompreiskrisen-Mechanismus und die Novelle des Erneuerbaren-Ausbau-Gesetzes zustande. Laut Standard soll eine neue Strompreisbremse ab 2027 greifen, falls die Preise weiter steigen; dazu kommt eine Förderung von 750 Millionen Euro.
+Der Nationalrat hat die Novelle mit schärferen Integrationspflichten abgesegnet. Gegenüber dem ursprünglichen Entwurf wurde abgeschwächt: Menschen über dem Pensionsalter sind ausgenommen. Wer sich verweigert, riskiert hohe Geldstrafen.
 
-→ [ORF](https://orf.at/stories/3450575/) · [Der Standard](https://www.derstandard.at/story/3000000353368/hohe-strompreise-oesterreich-bekommt-wieder-eine-preisbremse?ref=rss) · [Die Presse](https://www.diepresse.com/41537550/gruene-ermoeglichen-beschluss-von-energiegesetzen)
+→ [ORF](https://orf.at/stories/3450674/) · [Der Standard](https://www.derstandard.at/story/3000000353421/integration-wird-zur-pflicht-und-streng-geprueft-wer-verweigert-riskiert-hohe-geldstrafen?ref=rss)
 
 ## EU
 
-### EU einigt sich auf Rechtsrahmen für den digitalen Euro
+### Von der Leyen will 2029 nicht für dritte Amtszeit kandidieren
 
-EU-Staaten und Europaparlament haben sich auf das Regelwerk für den digitalen Euro geeinigt, die Einführung ist für 2029 vorgesehen. Händler müssen das Zahlungsmittel akzeptieren, Zahlungen sollen auch offline möglich sein. EZB-Chefin Lagarde nannte eine Obergrenze von 3000 Euro pro Konto.
+Die EU-Kommissionspräsidentin hat angekündigt, nach dem Ende ihrer laufenden Amtszeit 2029 aufzuhören. Sie wolle mehr Zeit mit Kindern und Enkeln verbringen und nach dann zehn Jahren im Amt nicht weitermachen.
 
-→ [ORF](https://orf.at/stories/3450591/) · [Der Standard](https://www.derstandard.at/story/3000000353397/eu-macht-weg-frei-grundsaetzliches-regelwerk-fuer-digitalen-euro-steht?ref=rss) · [Die Presse](https://www.diepresse.com/41537675/eu-einigt-sich-auf-regelwerk-fuer-digitalen-euro)
+→ [ORF](https://orf.at/stories/3450687/) · [Der Standard](https://www.derstandard.at/story/3000000353628/von-der-leyen-will-nicht-fuer-dritte-amtszeit-kandidieren?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html)
 
-### EU-Kommission will Käfighaltung und Kükentöten verbieten
+### EU-Budgetentscheidung wird auf Jänner verschoben
 
-Die Kommission schlägt ein Verbot der Käfighaltung von Legehennen vor, außerdem sollen männliche Küken nicht mehr massenhaft getötet werden. Für die Verbote sind lange Übergangsfristen vorgesehen. Für Masthühner bringt der Vorschlag laut Rapporteur kaum Änderungen.
+Der geplante EU-Gipfel zum Finanzrahmen 2028–2034 wird verkürzt, das Sondertreffen zum Budget findet erst im Jänner statt. Hintergrund ist die Wahlniederlage des spanischen Premiers Sánchez, der laut Bericht derzeit nicht verhandlungsfähig ist. Es geht um bis zu zwei Billionen Euro.
 
-→ [ORF](https://orf.at/stories/3450560/) · [Der Standard](https://www.derstandard.at/story/3000000353375/eu-kommission-will-k228fighaltung-verbieten?ref=rss) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/commissions-poultry-welfare-plan-falls-short-for-meat-chickens/)
+→ [Der Standard](https://www.derstandard.at/story/3000000353468/eu-sondertreffen-zu-budget-erst-im-jaenner-sozialdemokraten-akzeptieren-metsola-als-parlamentspraesidentin?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/eu-gipfel-verschoben-100.html) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/brussels-stunned-as-sanchez-blows-up-eu-budget-summit/)
 
 ## Welt
 
-### AfD stellt in Sachsen-Anhalt erstmals eine Landesregierung
+### Putin kündigt bei TV-Show Fortsetzung des Krieges an
 
-Ulrich Siegmund führt in Sachsen-Anhalt eine AfD-Minderheitsregierung und kündigt unter anderem den Ausstieg aus dem Medienstaatsvertrag an. Andere Bundesländer schränken die Weitergabe sensibler Sicherheitsinformationen ein, Kanzler Merz weist im Bundestag den Vorwurf zurück, CDU-Stimmen hätten die Wahl ermöglicht.
+In seiner vierstündigen Jahrespressekonferenz nannte Putin die Einnahme des Donbass „unausweichlich“ und nannte keinen Zeitplan für ein Kriegsende. Bundeskanzler Merz wies seine Drohungen zurück. Zugleich bestätigten die USA einen unangekündigten Russland-Besuch von FBI-Chef Kash Patel.
 
-→ [ORF](https://orf.at/stories/3450561/) · [Der Standard](https://www.derstandard.at/story/3000000353144/wegen-afd-regierung-deutsche-innenminister-schneiden-sachsen-anhalt-von-sensiblen-infos-ab?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss)
+→ [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000353383/direkter-draht-mit-wladimir-putin-kreml-inszeniert-wieder-den-jahresrueckblick?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/putin-donbass-100.html) · [BBC](https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss)
 
-### Ukraine: Selenskyj-Besuch in Paris verschoben, Gespräche offen
+### Erste Regierung unter AfD-Führung in Sachsen-Anhalt verhängt Haushaltssperre
 
-Der Besuch von Präsident Selenskyj bei Macron wurde verschoben. Die Nato geht von 700.000 gefallenen russischen Soldaten seit Kriegsbeginn aus. Ukraine, USA und Europa erwägen Gespräche mit Russland, US-Gesandter Kushner warnt vor erheblichen Hindernissen.
+Der neue Finanzminister Peter Kurth stoppt alle Ausgaben, die nicht rechtlich zwingend sind, und nennt die Lage „ernst“. Bei der ersten Ministerpräsidentenkonferenz mit AfD-Regierungschef Ulrich Siegmund in Berlin wurde dieser auffallend distanziert behandelt; die AfD beantragte zudem die Kündigung der Rundfunkstaatsverträge.
 
-→ [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000353152/us-verteidigungsminister-bereitet-ukraine-hilfsstopp-vor?ref=rss) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss) · [BBC](https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000353579/afd-regierung-in-sachsen-anhalt-verh228ngt-bis-auf-weiteres-haushaltssperre?ref=rss) · [Tagesschau](https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html) · [Tagesschau](https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html)
 
 ## Wirtschaft
 
-### US-Notenbank erhöht Leitzins trotz Druck von Trump
+### Fiskalrat fordert höheres Pensionsantrittsalter
 
-Die Fed hat den Leitzins um 0,25 Prozentpunkte auf 4,00 bis 4,25 Prozent angehoben, die zweite Erhöhung in diesem Jahr. Präsident Trump hatte eine Senkung gefordert. Laut BBC signalisiert die Notenbank weitere Anhebungen im Jahr 2027.
+Das Budgetgremium empfiehlt, das Pensionsantrittsalter an die Lebenserwartung zu koppeln, und verlangt rasch ein Konsolidierungsprogramm. Das Defizit bleibt laut Prognose bis 2030 über drei Prozent, eine Stabilisierung der Schulden ist nicht in Sicht.
 
-→ [ORF](https://orf.at/stories/3450577/) · [Der Standard](https://www.derstandard.at/story/3000000353222/trump-soll-fed-zu-zinssenkung-gedraengt-haben-an-der-boerse-rechnet-niemand-damit?ref=rss) · [SRF](https://www.srf.ch/news/international/leitzins-in-den-usa-us-notenbank-hebt-leitzins-um-0-25-prozentpunkte-an)
+→ [Der Standard](https://www.derstandard.at/story/3000000353480/hoeheres-pensionsalter-sparen-bei-gesundheit-fiskalrat-will-ans-eingemachte-ran?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41537912/fiskalrat-sieht-defizit-bis-2030-bei-ueber-drei-prozent-und-fordert-hoeheres-pensionsantrittsalter)
 
-### Julian Jäger wird neuer ÖBB-Chef
+### Fed erhöht Zinsen, US-Inflation bei 3,7 Prozent – Börsen im Minus
 
-Der ÖBB-Aufsichtsrat hat den bisherigen Flughafen-Wien-Vorstand Julian Jäger an die Konzernspitze bestellt, den Wechsel vollzieht er im kommenden Jahr. Er ist seit 2011 im Flughafen-Vorstand. Kritisiert wird, dass keine Frau zum Zug kam.
+Die US-Notenbank hat den Leitzins um 25 Basispunkte angehoben und weitere Erhöhungen in Aussicht gestellt. Die Inflation lag im November bei 3,7 Prozent; Trump kritisierte die Entscheidung scharf. Die US-Börsen gaben nach, der Dow Jones verlor zeitweise 2,5 Prozent.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353311/julian-jaeger-ein-flughafen-liebhaber-faehrt-nun-bahn?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000353095/tag-der-entscheidung-bei-den-oebb-wer-fuehrt-kuenftig-den-konzern?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41536534/die-eigentliche-frage-zur-besetzung-der-oebb-spitze-wird-gar-nicht-gestellt)
+→ [Der Standard](https://www.derstandard.at/story/3000000353399/nach-fed-zinsentscheid-goldpreis-faellt-von-drei-wochen-hoch?ref=rss) · [ORF](https://orf.at/stories/3450650/) · [ZDFheute](https://www.zdfheute.de/wirtschaft/trump-fed-notenbank-leitzins-erhoehung-usa-100.html)
 
 ## Klima
 
-### November erstmals mehr als zwei Grad über vorindustriellem Niveau
+### Nationalrat beschließt Energiegesetze mit Strompreisbremse
 
-Laut dem EU-Klimawandeldienst Copernicus war der November weltweit 2,05 Grad wärmer als ein vorindustrieller Durchschnitts-November, so hoch lag noch kein Monat. 2026 steuert auf das wärmste Jahr seit Messbeginn zu. Das britische Met Office hält 2027 für praktisch sicher noch wärmer.
+Gemeinsam mit den Grünen beschloss die Regierung einen Preisdeckel für Krisenzeiten und eine Novelle für den Ausbau erneuerbarer Energien. Die Windkraft soll fast verdoppelt werden.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353396/weltweit-mehr-als-zwei-grad-waermer-november-brach-alle-rekorde?ref=rss) · [Die Presse](https://www.diepresse.com/41537674/november-uebersteigt-erstmals-zwei-grad-globaler-erwaermung) · [The Guardian](https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record)
+→ [ORF](https://orf.at/stories/3450700/) · [Der Standard](https://www.derstandard.at/story/3000000353460/fast-doppelt-so-viel-windkraft-und-ein-preisdeckel-fuer-den-krisenfall-was-die-energienovellen-aendern?ref=rss)
+
+### November erstmals über zwei Grad wärmer als vorindustriell
+
+Laut EU-Klimadienst Copernicus lag die globale Durchschnittstemperatur im November um 2,05 Grad über dem vorindustriellen Wert. 2026 steuert auf das wärmste je gemessene Jahr zu.
+
+→ [Der Standard](https://www.derstandard.at/story/3000000353396/weltweit-mehr-als-zwei-grad-waermer-november-brach-alle-rekorde?ref=rss) · [Die Presse](https://www.diepresse.com/41537674/november-uebersteigt-erstmals-zwei-grad-globaler-erwaermung) · [Tagesschau](https://www.tagesschau.de/wissen/klima/eu-klimadienst-copernicus-klima-100.html)
 
 ## Tech/KI
 
-### Nvidia: Huang bekommt nur noch einen Dollar Gehalt
+### Nvidia-Chef sagt Kongress schärfere Exportkontrollen für KI-Chips zu
 
-Nvidia-Chef Jensen Huang erhält bis zum Geschäftsjahr 2028 ein Grundgehalt von einem Dollar, keine Barprämien und keine neuen Aktienzuteilungen. Der Konzern legte nach Fristverzug seinen Quartalsbericht vor und warnt vor erheblichen Strafen wegen Lieferungen nach Taiwan.
+Jensen Huang will Inspektionen durchführen und Cloud-Anbieter zur Offenlegung ihrer Kunden verpflichten, damit keine Chips illegal nach China gelangen. Abgeordnete reagierten kühl, ein Demokrat sprach von einer „Spionageabwehr-Katastrophe“. Nvidia kürzte Huangs Gehalt auf einen Dollar.
 
-→ [ORF](https://orf.at/stories/3450590/) · [Der Standard](https://www.derstandard.at/story/3000000353398/nvidia-chef-huang-zu-j228hrlichem-grundgehalt-von-einem-dollar-bereit?ref=rss) · [ORF](https://orf.at/stories/3450589/)
+→ [ORF](https://orf.at/stories/3450691/) · [Der Standard](https://www.derstandard.at/story/3000000353631/nvidia-chef-sagt-us-kongress-sch228rfere-ausfuhr-kontrollen-zu?ref=rss) · [France 24](https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion)
 
-### Meta unterliegt vor EU-Gericht bei Daten für personalisierte Werbung
+### „Time“ kürt Anthropic-Chef Dario Amodei zur Person des Jahres
 
-Das EU-Gericht bestätigt die Eilentscheidung des Europäischen Datenschutzausschusses: Meta darf Nutzerdaten nicht ohne Zustimmung für personalisierte Werbung verwenden. Die Entscheidung von 2023 zwang Meta, EU-Nutzern die Ablehnung zu ermöglichen.
+Das Magazin würdigt Amodei für seine Rolle bei der Entwicklung künstlicher Intelligenz. Die Wahl fällt in eine Zeit wachsender Sorgen über die Risiken der Technologie.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353324/meta-verliert-vor-eu-gericht-im-streit-um-daten-fuer-werbung?ref=rss) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/eu-court-upholds-decision-against-metas-targeted-ad-policies/)
+→ [ORF](https://orf.at/stories/3450657/) · [Die Presse](https://www.diepresse.com/41540607/time-kuert-anthropic-chef-dario-amodei-zur-person-des-jahres) · [BBC](https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss)
 
 ## IT-Security
 
-### Microsoft-Patchday: über 1300 Lücken, IIS-Lücke NemesIIS aktiv ausgenutzt
+### F5 BIG-IP APM: Kritische Lücke aktiv ausgenutzt, Hotfixes verfügbar
 
-Microsoft schließt am Patchday mehr als 1300 Lücken; Angriffe auf Azure, Exchange und IIS laufen bereits. Für die Exchange-Lücke gibt es nur eine Notlösung. Die IIS/ASP.NET-Lücken NemesIIS und iis2bleed erlauben Codeschmuggel, CERT.at stuft NemesIIS als kritisch ein, Updates sind verfügbar.
+F5 hat eine kritische Sicherheitslücke in BIG-IP Access Policy Manager gemeldet, die bereits angegriffen wird. Die US-Behörde CISA nahm zudem sechs aktiv ausgenutzte Schwachstellen in den KEV-Katalog auf, darunter eine Root-Lücke in Cisco Secure Email. Patches sollten umgehend eingespielt werden.
 
-→ [CERT.at](https://www.cert.at/de/warnungen/2026/12/kritische-schwachstellen-in-iis) · [heise online](https://www.heise.de/news/Microsoft-Patchday-Attacken-auf-Azure-Patch-fuer-Exchange-Luecke-fehlt-noch-11554223.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [heise online](https://www.heise.de/news/NemesIIS-und-iis2bleed-Admins-muessen-Microsoft-IIS-patchen-11554135.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
+→ [CERT.at](https://www.cert.at/de/warnungen/2026/12/kritische-sicherheitslucke-in-f5-big-ip-apm-aktiv-ausgenutzt-hotfixes-verfugbar) · [heise Security](https://www.heise.de/news/Luecken-in-F5-BIG-IP-Cisco-Secure-Email-NET-und-WhatsApp-attackiert-11555654.html)
 
-### Linux-Kernel: Lokale Apps können fremde TCP-Ports kapern
+### Nestlé bestätigt Cyberangriff, 80 Millionen Dollar gefordert
 
-Ein Leck in Linux-Kerneln seit 2017 erlaubt lokalen Anwendungen, den Traffic anderer Prozesse zu übernehmen. Ein Patch ist verfügbar und sollte eingespielt werden.
+Der Konzern bestätigte einen Datenabfluss, nannte aber keine Details. Zwei Cybercrime-Gruppen reklamieren den Angriff für sich, laut ORF werden 80 Millionen Dollar Lösegeld gefordert.
 
-→ [heise online](https://www.heise.de/news/Linux-Luecke-laesst-lokale-Apps-fremde-TCP-Ports-kapern-11554777.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
+→ [ORF](https://orf.at/stories/3450666/) · [The Record](https://therecord.media/nestle-data-breach-two-groups-claim-hack)
 
-### KI und Hacking: Anthropic verschärft Regeln, chinesisches Modell holt auf
+### Australien: Hackerwelle trifft Supermärkte und Behörden
 
-KI-Labore haben offenbar Schwachstellen in Verschlüsselung gefunden, Anthropic passt deshalb seine Nutzungsregeln an. Laut dem britischen AI Security Institute erreicht das frei verfügbare chinesische Modell Kimi K3.1 Pro bei simulierten Angriffen auf Firmennetze das Niveau von Anthropics Mythos.
+Die Regierung macht kriminelle Banden verantwortlich, die KI einsetzen; der Geheimdienstchef spricht von „hunderten“ beteiligten Akteuren. Woolworths hat die Online-Plattformen abgeschaltet, auch eine Behörde bestätigte unbefugten Zugriff auf Personendaten.
 
-→ [heise online](https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [The Record](https://therecord.media/china-anthropic-mythos-kimi) · [The Guardian](https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute)
+→ [The Guardian](https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline) · [The Record](https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms)
 
 ## Wissenschaft
 
-### Älteste bekannte Elefantenschlachtung: 2,6 Millionen Jahre alt
+### BepiColombo: Trennung der Merkur-Sonden gelungen
 
-In Äthiopien wurde ein rund 10 Tonnen schwerer Elefant gefunden, der vor 2,6 Millionen Jahren zerlegt wurde. Schnittspuren und Zahnspuren wilder Raubtiere zeigen, dass frühe Menschen mit anderen Fleischfressern um den Kadaver konkurrierten. Die Funde deuten auf gemeinsame, geplante Zerlegung hin.
+Die europäische und die japanische Sonde der Mission wurden erfolgreich getrennt, ein kritischer Meilenstein. Sie sollen unter anderem untersuchen, ob es auf dem sonnennächsten Planeten Wasser gibt.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353226/die-aelteste-bekannte-elefantenschlachtung-fand-vor-26-millionen-jahren-statt?ref=rss) · [The Guardian](https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar)
-
-### Nasa und Italien wollen gemeinsam Mondhabitat entwickeln
-
-Die Nasa und die italienische Raumfahrtbehörde haben die Zusammenarbeit an einem druckbeaufschlagten Habitat für Astronauten auf dem Mond besiegelt. Ministerpräsidentin Meloni spricht von einem bedeutenden Erfolg.
-
-→ [Der Standard](https://www.derstandard.at/story/3000000353283/nasa-und-italienische-raumfahrtbehoerde-kooperieren-fuer-mondbasis?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal)
+→ [Der Standard](https://www.derstandard.at/story/3000000353496/kritischer-meilenstein-satelliten-bei-merkur-mission-erfolgreich-getrennt?ref=rss) · [ZDFheute](https://www.zdfheute.de/wissen/esa-mission-bepicolombo-merkur-100.html)
 
 ## Nahost
 
-### Israel: Knesset stimmt über Eisenkots Regierung ab
+### Eisenkot löst Netanjahu als Israels Premier ab
 
-Oppositionschef Gadi Eisenkot hat sich mit der ultraorthodoxen Partei Vereinigtes Tora-Judentum auf eine Koalition geeinigt. Am Donnerstag stimmt die Knesset über seine Minderheitsregierung ab, er würde Netanjahu ablösen. Das Parlament hat zuvor Teile der Justizreform Netanjahus aufgehoben.
+Gadi Eisenkot gewann die Vertrauensabstimmung in der Knesset mit 58 zu 50 Stimmen und wurde vereidigt. Er führt eine ungewöhnlich breite Koalition, die als fragil gilt und auf Unterstützung arabischer Abgeordneter angewiesen ist. Weltweit gab es Gratulationen, auch von Trump.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353201/knesset-stimmt-am-donnerstag-ueber-eisenkots-regierung-ab?ref=rss) · [Die Presse](https://www.diepresse.com/41537542/israel-abkommen-zwischen-eisenkot-und-ultraorthodoxen) · [BBC](https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss)
+→ [ORF](https://orf.at/stories/3450662/) · [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000353572/eisenkot-ab?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html)
 
-### Libanon: Hisbollah-Proteste verschärfen Machtkampf mit der Regierung
+### Unwetter im Gazastreifen: Tote, Baby erfroren
 
-Hisbollah-Anhänger legten Beirut mit Barrikaden lahm, im Streit um beschlagnahmten Sprengstoff und die geforderte Entwaffnung. Laut Standard wurden die Straßenblockaden inzwischen beendet, die Hisbollah widersetzt sich aber weiter einer Entwaffnung.
+Beim Einsturz eines kriegsbeschädigten Gebäudes starben mehrere Menschen. Zehntausende Zelte wurden beschädigt, mehr als 1.000 Notlager sind betroffen.
 
-→ [ORF](https://orf.at/stories/3450509/) · [Der Standard](https://www.derstandard.at/story/3000000353206/stra223ensperren-in-beirut-machtprobe-im-libanon-eskaliert?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41534083/warum-eine-halbe-tonne-sprengstoff-die-hisbollah-im-libanon-hochgradig-nervoes-macht)
+→ [ORF](https://orf.at/stories/3450667/) · [Der Standard](https://www.derstandard.at/story/3000000353564/erneut-tote-bei-unwettern-im-gazastreifen?ref=rss)
 
 ## USA
 
-### US-Shutdown droht: Repräsentantenhaus beschließt Übergangsbudget
+### US-Shutdown: Einigung auf Übergangsbudget in Reichweite
 
-Das Repräsentantenhaus hat mit großer Mehrheit eine Übergangsfinanzierung beschlossen. Im Senat scheiterte ein konkurrierendes Paket, nachdem vier Republikaner mit den Demokraten stimmten. Die Finanzierung läuft in der Nacht auf Samstag aus, ob der Stillstand abgewendet wird, ist offen.
+Der Senat will nun doch über eine Übergangsfinanzierung abstimmen; die Frist läuft bis Freitag um Mitternacht Ortszeit. Ohne Einigung drohen Behörden vor Weihnachten den Betrieb einzustellen.
 
-→ [ORF](https://orf.at/stories/3450581/) · [Der Standard](https://www.derstandard.at/story/3000000353392/shutdown-droht-us-repr228sentantenhaus-stimmt-f252r-budget?ref=rss) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill)
+→ [Der Standard](https://www.derstandard.at/story/3000000353632/usa-droht-erneuter-shutdown-l246sung-in-reichweite?ref=rss) · [Die Presse](https://www.diepresse.com/41541026/us-shutdown-vor-weihnachten-trump-droht-neuer-stillstand-der-regierungsgeschaefte) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss)
 
-### FBI-Chef Patel reist unangekündigt nach Moskau
+### US-Repräsentantenhaus fordert Ende des Iran-Kriegs
 
-FBI-Direktor Kash Patel ist unangekündigt nach Russland gereist, Justizminister Blanche bestätigte den Besuch. Laut Axios traf er den Chef des Inlandsgeheimdienstes FSB, Bortnikow. Es ist die erste Reise eines FBI-Direktors dorthin seit 2013.
+Mit 213 zu 208 Stimmen beschloss das Haus die vierte Kriegsermächtigungs-Resolution, unterstützt von allen Demokraten und vier Republikanern. Sie verlangt den Abzug der US-Truppen aus dem Konflikt, der laut Al Jazeera seit neun Monaten andauert.
 
-→ [ORF](https://orf.at/stories/3450588/) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/fbi-chef-reiste-nach-moskau-art-688490) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow)
+→ [The Guardian](https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss)
