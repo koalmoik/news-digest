@@ -1,0 +1,348 @@
+{
+ "date": "2026-12-12",
+ "title": "Morgen-Digest · Samstag, 12. Dezember 2026",
+ "generated": "2026-12-12T06:06+01:00",
+ "intro": "Russland und die Ukraine stimmen laut Trump zwei kurzen Feiertags-Waffenruhen zu, in Israel löst Gadi Eisenkot Netanjahu als Premier ab. In Österreich geht der Nationalrat mit Sozialhilfe-Reform und Energienovellen in die Weihnachtspause, an den Börsen sorgen KI-Sorgen für Kursverluste.",
+ "topics": [
+  {
+   "name": "Innenpolitik",
+   "items": [
+    {
+     "id": "2026-12-12-01",
+     "title": "Nationalrat beschließt vor der Pause Sozialhilfe, Klimaticket und mehr",
+     "summary": "In der vorletzten Sitzung des Jahres hat der Nationalrat bis in die Nacht unter anderem die Sozialhilfe-Reform, die ÖBB-Reform und die Preise für Klimaticket und Vignette behandelt. Die Grünen sprechen von einem „Herbst der Versäumnisse“, während die Regierung ihre Bilanz positiv sieht. Innerhalb der ÖVP gibt es Widerstand gegen die Sozialhilfe-Reform.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353651/klimaticket-preis-und-ruestungsexporte-dafuer-tagte-der-nationalrat-bis-in-die-nacht?ref=rss"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450726/"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41543231/oevp-interner-widerstand-gegen-sozialhilfe-reform-anton-mattle-findet-signal-grundfalsch"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-12-02",
+     "title": "Quote für Familiennachzug sinkt von 314 auf 278",
+     "summary": "Die Regierung verkleinert die Quote für den Familiennachzug. Einem Veto des Burgenlands wurde stattgegeben, daher fällt die Zahl noch etwas niedriger aus als zuvor geplant.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353694/asyl-familiennachzug-schrumpft-noch-einmal?ref=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "EU",
+   "items": [
+    {
+     "id": "2026-12-12-03",
+     "title": "Von der Leyen will 2029 nicht für dritte Amtszeit kandidieren",
+     "summary": "Die EU-Kommissionspräsidentin kündigte ihren Rückzug für 2029 an, was für Unruhe sorgt. Zugleich bringt ein Boykott des Budget-Gipfels durch Spaniens Regierungschef Sánchez die Staats- und Regierungschefs unter Zeitdruck.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353704/von-der-leyen-sorgt-mit-ankuendigung-ihres-rueckzugs-fuer-unruhe?ref=rss"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/tv-shows/talking-europe/20261211-a-moment-of-truth-for-the-eu-budget-countries-scramble-to-reach-a-deal"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-12-04",
+     "title": "EU-Finanzminister erhöhen Mindeststeuer auf Tabak",
+     "summary": "Die Finanzminister einigten sich auf höhere Steuern für Zigaretten und Tabakprodukte; erstmals werden auch E-Zigaretten einbezogen. Nikotinbeutel blieben von der Besteuerung ausgenommen.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450765/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353756/eu-finanzminister-beschliessen-steuererhoehung-auf-zigaretten-und-tabakprodukte?ref=rss"
+      },
+      {
+       "name": "Rapporteur (ex-Euractiv)",
+       "url": "https://www.rapporteur.com/news/eu-tobacco-taxation-drama-comes-to-an-end/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Welt",
+   "items": [
+    {
+     "id": "2026-12-12-05",
+     "title": "Putin stimmt laut Trump zwei befristeten Waffenruhen zu",
+     "summary": "Nach Angaben von Trump soll es Ende Dezember und Anfang Jänner zwei kurze Waffenruhen in der Ukraine geben, auch ein Gefangenenaustausch ist vereinbart. Die Ukraine unterstützt den Vorschlag.",
+     "sources": [
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41543709/trump-putin-stimmt-zwei-zeitlich-begrenzten-waffenruhen-zu"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-12-06",
+     "title": "Russische Angriffe auf Busse in Saporischschja, Autobombe in Kiew",
+     "summary": "Bei russischen Angriffen auf Busse in Saporischschja starben mindestens 25 Menschen. In Kiew wurden bei einer Autoexplosion Brigadegeneral Serhij Sirtschenko und weitere Offiziere getötet.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450769/"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450749/"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wirtschaft",
+   "items": [
+    {
+     "id": "2026-12-12-07",
+     "title": "ATX fällt auf Zwei-Wochen-Tief, KI-Sorgen belasten Börsen",
+     "summary": "Nach dem Baustopp eines KI-Rechenzentrums in den USA gab es erneut Kursverluste, auch der ATX schloss tiefrot. An der Wall Street gerieten Tech-Werte unter Druck, Trump kritisierte die Zinspolitik der Fed.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353825/wiener-aktienmarkt-am-freitag-schwer-belastet-atx-geht-tiefrot-ins-wochenende?ref=rss"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353673/ein-kursrutsch-folgt-auf-den-anderen-warum-hat-der-wind-an-der-boerse-gedreht?ref=rss"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353669/schon-wieder-kursrutsch-an-der-wall-street-trump-wirft-fed-wahnsinnige-zinspolitik-vor?ref=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Klima",
+   "items": [
+    {
+     "id": "2026-12-12-08",
+     "title": "Stärkster je gemessener El Niño verursacht schon jetzt schwere Schäden",
+     "summary": "Asien und Ozeanien erleben die stärkste je gemessene El-Niño-Saison, mit Dürren, Bränden und Preissteigerungen. Der Höhepunkt ist noch nicht erreicht. Neue Studien sehen einen Zusammenhang mit dem Klimawandel.",
+     "sources": [
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/wissen/klima/el-nino-auswirkungen-asien-ozeanien-100.html"
+      },
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdf.de/video/dokus/planet-e-106/el-nino-klimawandel-102"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tech/KI",
+   "items": [
+    {
+     "id": "2026-12-12-09",
+     "title": "OpenAI veröffentlicht neues KI-Modell",
+     "summary": "OpenAI hat ein neues KI-Modell vorgestellt. Die Veröffentlichung fällt in eine Phase, in der Märkte die Finanzierbarkeit des KI-Booms hinterfragen.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450797/"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-12-10",
+     "title": "Anthropic stuft Risiko automatisierter KI-Entwicklung als „ungewiss“ ein",
+     "summary": "Das Unternehmen hat seine Einschätzung von „gering“ auf „ungewiss“ angehoben. Es könne nach eigenen Angaben nicht mehr sicher sagen, dass das Risiko durch automatisierte KI-Entwicklung gering ist.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353648/automatisierte-ki-entwicklung-anthropic-erh246ht-risikoeinsch228tzung?ref=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "IT-Security",
+   "items": [
+    {
+     "id": "2026-12-12-11",
+     "title": "Datendiebstahl bei Ryanair, Wizz Air und Jet2",
+     "summary": "Hacker haben Daten von rund 500.000 Ryanair-Passagieren entwendet; auch Wizz Air und Jet2 sind betroffen. Wizz Air fordert Kunden auf, Passwörter zu ändern.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450796/"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-12-12",
+     "title": "Passdaten von Staatschefs über Lücken in Grenzsystemen offen",
+     "summary": "Ein Sicherheitsforscher griff Millionen Pass- und Visadaten aus Einwanderungssystemen von sechs Ländern ab, darunter Daten von Johnson, Blair und Macron. London prüft das Datenleck.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353792/passdaten-von-politikern-und-promis-london-pr252ft-m246gliches-datenleck?ref=rss"
+      },
+      {
+       "name": "heise Security",
+       "url": "https://www.heise.de/news/Passdaten-von-Politikern-und-Promis-London-prueft-moegliches-Datenleck-11557767.html"
+      },
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-12-13",
+     "title": "Angriffe auf FortiManager, IIS, PAN-OS und TeamCity; Samba-Updates",
+     "summary": "Die CISA warnt vor aktiv ausgenutzten Lücken in FortiManager, IIS, PAN-OS und TeamCity. Microsoft liefert ein außerplanmäßiges Update für eine weitere IIS-Lücke, und Samba hat gravierende Sicherheitslücken geschlossen.",
+     "sources": [
+      {
+       "name": "heise Security",
+       "url": "https://www.heise.de/news/Sicherheitsluecken-in-FortiManager-IIS-PAN-OS-und-TeamCity-attackiert-11557204.html"
+      },
+      {
+       "name": "heise Security",
+       "url": "https://www.heise.de/news/Admin-Sonderschichten-Weitere-IIS-Luecke-mit-ungeplantem-Windows-Update-11557012.html"
+      },
+      {
+       "name": "heise Security",
+       "url": "https://www.heise.de/news/Sicherheitsreleases-Samba-Updates-stopfen-kritische-Sicherheitsluecke-11557639.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wissenschaft",
+   "items": [
+    {
+     "id": "2026-12-12-14",
+     "title": "Voyager 1 sendet dank Notizen von 1981 wieder Daten",
+     "summary": "Nachdem die mehr als einen Lichttag entfernte Sonde die Kommunikation eingestellt hatte, konnte die NASA sie mit Hilfe alter Unterlagen wieder zum Senden bringen.",
+     "sources": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/NASA-Voyager-1-sendet-dank-Notizen-aus-dem-Jahr-1981-wieder-Daten-11556994.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      },
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nahost",
+   "items": [
+    {
+     "id": "2026-12-12-15",
+     "title": "Eisenkot löst Netanjahu als Israels Premier ab",
+     "summary": "Gadi Eisenkot führt eine fragile Minderheitsregierung, Netanjahu ruft zu Protesten auf. Weltweit gratulieren Regierungschefs, Trump lud Eisenkot ins Weiße Haus ein.",
+     "sources": [
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/ausland/israel-regierung-eisenkot-nahostpolitik-102.html"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353643/regierungschefs-aus-aller-welt-gratulieren?ref=rss"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-12-16",
+     "title": "Iran schließt Schulen und Behörden wegen Gasmangels",
+     "summary": "Kriegsschäden an vier Aufbereitungsanlagen und US-Sanktionen verursachen laut Gasgesellschaft akute Knappheit. Studierende protestieren gegen die Schließung der Unis.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353800/nahost-ticker-iran-schlie223t-schulen-und-beh246rden-wegen-gasmangels?ref=rss"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450789/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "USA",
+   "items": [
+    {
+     "id": "2026-12-12-17",
+     "title": "US-Kongress wendet Shutdown ab",
+     "summary": "Der Kongress hat das Haushaltsgesetz verabschiedet und damit einen drohenden Stillstand der Regierung verhindert.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450810/"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-12-18",
+     "title": "Repräsentantenhaus stimmt knapp gegen den Irankrieg",
+     "summary": "Mit 213 zu 208 Stimmen verabschiedeten die Abgeordneten eine Resolution gegen den Krieg. Die Regierung Trump hatte sich dagegen gestellt.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353644/us-repr228sentantenhaus-stimmte-knapp-f252r-resolution-gegen-iran-krieg?ref=rss"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

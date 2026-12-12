@@ -1,143 +1,131 @@
-# Morgen-Digest · Freitag, 11. Dezember 2026
+# Morgen-Digest · Samstag, 12. Dezember 2026
 
-_Israel hat nach Jahrzehnten einen Machtwechsel: Gadi Eisenkot löst Benjamin Netanjahu als Premier ab. In Österreich beschloss der Nationalrat die neue Sozialhilfe und schärfere Integrationspflichten, in Brüssel kündigte Ursula von der Leyen an, 2029 abzutreten._
+_Russland und die Ukraine stimmen laut Trump zwei kurzen Feiertags-Waffenruhen zu, in Israel löst Gadi Eisenkot Netanjahu als Premier ab. In Österreich geht der Nationalrat mit Sozialhilfe-Reform und Energienovellen in die Weihnachtspause, an den Börsen sorgen KI-Sorgen für Kursverluste._
 
 ## Innenpolitik
 
-### Nationalrat beschließt „Sozialhilfe neu“ trotz Kritik
+### Nationalrat beschließt vor der Pause Sozialhilfe, Klimaticket und mehr
 
-Die ÖVP-SPÖ-Neos-Koalition hat die Reform der Sozialhilfe im Nationalrat beschlossen, die von Hilfsorganisationen stark kritisiert wurde. Die Länderregelungen werden damit vereinheitlicht, in letzter Minute war noch eine Verbesserung für Menschen mit Behinderung angekündigt.
+In der vorletzten Sitzung des Jahres hat der Nationalrat bis in die Nacht unter anderem die Sozialhilfe-Reform, die ÖBB-Reform und die Preise für Klimaticket und Vignette behandelt. Die Grünen sprechen von einem „Herbst der Versäumnisse“, während die Regierung ihre Bilanz positiv sieht. Innerhalb der ÖVP gibt es Widerstand gegen die Sozialhilfe-Reform.
 
-→ [ORF](https://orf.at/stories/3450623/) · [Der Standard](https://www.derstandard.at/story/3000000353302/sozialhilfe-vor-beschluss-regierung-erhoert-ruf-nach-linderung-fast-nicht?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000353651/klimaticket-preis-und-ruestungsexporte-dafuer-tagte-der-nationalrat-bis-in-die-nacht?ref=rss) · [ORF](https://orf.at/stories/3450726/) · [Die Presse](https://www.diepresse.com/41543231/oevp-interner-widerstand-gegen-sozialhilfe-reform-anton-mattle-findet-signal-grundfalsch)
 
-### Strengere Integrationspflichten im Nationalrat beschlossen
+### Quote für Familiennachzug sinkt von 314 auf 278
 
-Der Nationalrat hat die Novelle mit schärferen Integrationspflichten abgesegnet. Gegenüber dem ursprünglichen Entwurf wurde abgeschwächt: Menschen über dem Pensionsalter sind ausgenommen. Wer sich verweigert, riskiert hohe Geldstrafen.
+Die Regierung verkleinert die Quote für den Familiennachzug. Einem Veto des Burgenlands wurde stattgegeben, daher fällt die Zahl noch etwas niedriger aus als zuvor geplant.
 
-→ [ORF](https://orf.at/stories/3450674/) · [Der Standard](https://www.derstandard.at/story/3000000353421/integration-wird-zur-pflicht-und-streng-geprueft-wer-verweigert-riskiert-hohe-geldstrafen?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000353694/asyl-familiennachzug-schrumpft-noch-einmal?ref=rss)
 
 ## EU
 
 ### Von der Leyen will 2029 nicht für dritte Amtszeit kandidieren
 
-Die EU-Kommissionspräsidentin hat angekündigt, nach dem Ende ihrer laufenden Amtszeit 2029 aufzuhören. Sie wolle mehr Zeit mit Kindern und Enkeln verbringen und nach dann zehn Jahren im Amt nicht weitermachen.
+Die EU-Kommissionspräsidentin kündigte ihren Rückzug für 2029 an, was für Unruhe sorgt. Zugleich bringt ein Boykott des Budget-Gipfels durch Spaniens Regierungschef Sánchez die Staats- und Regierungschefs unter Zeitdruck.
 
-→ [ORF](https://orf.at/stories/3450687/) · [Der Standard](https://www.derstandard.at/story/3000000353628/von-der-leyen-will-nicht-fuer-dritte-amtszeit-kandidieren?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000353704/von-der-leyen-sorgt-mit-ankuendigung-ihres-rueckzugs-fuer-unruhe?ref=rss) · [France 24](https://www.france24.com/en/tv-shows/talking-europe/20261211-a-moment-of-truth-for-the-eu-budget-countries-scramble-to-reach-a-deal)
 
-### EU-Budgetentscheidung wird auf Jänner verschoben
+### EU-Finanzminister erhöhen Mindeststeuer auf Tabak
 
-Der geplante EU-Gipfel zum Finanzrahmen 2028–2034 wird verkürzt, das Sondertreffen zum Budget findet erst im Jänner statt. Hintergrund ist die Wahlniederlage des spanischen Premiers Sánchez, der laut Bericht derzeit nicht verhandlungsfähig ist. Es geht um bis zu zwei Billionen Euro.
+Die Finanzminister einigten sich auf höhere Steuern für Zigaretten und Tabakprodukte; erstmals werden auch E-Zigaretten einbezogen. Nikotinbeutel blieben von der Besteuerung ausgenommen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353468/eu-sondertreffen-zu-budget-erst-im-jaenner-sozialdemokraten-akzeptieren-metsola-als-parlamentspraesidentin?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/eu-gipfel-verschoben-100.html) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/brussels-stunned-as-sanchez-blows-up-eu-budget-summit/)
+→ [ORF](https://orf.at/stories/3450765/) · [Der Standard](https://www.derstandard.at/story/3000000353756/eu-finanzminister-beschliessen-steuererhoehung-auf-zigaretten-und-tabakprodukte?ref=rss) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/eu-tobacco-taxation-drama-comes-to-an-end/)
 
 ## Welt
 
-### Putin kündigt bei TV-Show Fortsetzung des Krieges an
+### Putin stimmt laut Trump zwei befristeten Waffenruhen zu
 
-In seiner vierstündigen Jahrespressekonferenz nannte Putin die Einnahme des Donbass „unausweichlich“ und nannte keinen Zeitplan für ein Kriegsende. Bundeskanzler Merz wies seine Drohungen zurück. Zugleich bestätigten die USA einen unangekündigten Russland-Besuch von FBI-Chef Kash Patel.
+Nach Angaben von Trump soll es Ende Dezember und Anfang Jänner zwei kurze Waffenruhen in der Ukraine geben, auch ein Gefangenenaustausch ist vereinbart. Die Ukraine unterstützt den Vorschlag.
 
-→ [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000353383/direkter-draht-mit-wladimir-putin-kreml-inszeniert-wieder-den-jahresrueckblick?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/putin-donbass-100.html) · [BBC](https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss)
+→ [Die Presse](https://www.diepresse.com/41543709/trump-putin-stimmt-zwei-zeitlich-begrenzten-waffenruhen-zu) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html) · [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss)
 
-### Erste Regierung unter AfD-Führung in Sachsen-Anhalt verhängt Haushaltssperre
+### Russische Angriffe auf Busse in Saporischschja, Autobombe in Kiew
 
-Der neue Finanzminister Peter Kurth stoppt alle Ausgaben, die nicht rechtlich zwingend sind, und nennt die Lage „ernst“. Bei der ersten Ministerpräsidentenkonferenz mit AfD-Regierungschef Ulrich Siegmund in Berlin wurde dieser auffallend distanziert behandelt; die AfD beantragte zudem die Kündigung der Rundfunkstaatsverträge.
+Bei russischen Angriffen auf Busse in Saporischschja starben mindestens 25 Menschen. In Kiew wurden bei einer Autoexplosion Brigadegeneral Serhij Sirtschenko und weitere Offiziere getötet.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353579/afd-regierung-in-sachsen-anhalt-verh228ngt-bis-auf-weiteres-haushaltssperre?ref=rss) · [Tagesschau](https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html) · [Tagesschau](https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html)
+→ [ORF](https://orf.at/stories/3450769/) · [ORF](https://orf.at/stories/3450749/) · [France 24](https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25)
 
 ## Wirtschaft
 
-### Fiskalrat fordert höheres Pensionsantrittsalter
+### ATX fällt auf Zwei-Wochen-Tief, KI-Sorgen belasten Börsen
 
-Das Budgetgremium empfiehlt, das Pensionsantrittsalter an die Lebenserwartung zu koppeln, und verlangt rasch ein Konsolidierungsprogramm. Das Defizit bleibt laut Prognose bis 2030 über drei Prozent, eine Stabilisierung der Schulden ist nicht in Sicht.
+Nach dem Baustopp eines KI-Rechenzentrums in den USA gab es erneut Kursverluste, auch der ATX schloss tiefrot. An der Wall Street gerieten Tech-Werte unter Druck, Trump kritisierte die Zinspolitik der Fed.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353480/hoeheres-pensionsalter-sparen-bei-gesundheit-fiskalrat-will-ans-eingemachte-ran?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41537912/fiskalrat-sieht-defizit-bis-2030-bei-ueber-drei-prozent-und-fordert-hoeheres-pensionsantrittsalter)
-
-### Fed erhöht Zinsen, US-Inflation bei 3,7 Prozent – Börsen im Minus
-
-Die US-Notenbank hat den Leitzins um 25 Basispunkte angehoben und weitere Erhöhungen in Aussicht gestellt. Die Inflation lag im November bei 3,7 Prozent; Trump kritisierte die Entscheidung scharf. Die US-Börsen gaben nach, der Dow Jones verlor zeitweise 2,5 Prozent.
-
-→ [Der Standard](https://www.derstandard.at/story/3000000353399/nach-fed-zinsentscheid-goldpreis-faellt-von-drei-wochen-hoch?ref=rss) · [ORF](https://orf.at/stories/3450650/) · [ZDFheute](https://www.zdfheute.de/wirtschaft/trump-fed-notenbank-leitzins-erhoehung-usa-100.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000353825/wiener-aktienmarkt-am-freitag-schwer-belastet-atx-geht-tiefrot-ins-wochenende?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000353673/ein-kursrutsch-folgt-auf-den-anderen-warum-hat-der-wind-an-der-boerse-gedreht?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000353669/schon-wieder-kursrutsch-an-der-wall-street-trump-wirft-fed-wahnsinnige-zinspolitik-vor?ref=rss)
 
 ## Klima
 
-### Nationalrat beschließt Energiegesetze mit Strompreisbremse
+### Stärkster je gemessener El Niño verursacht schon jetzt schwere Schäden
 
-Gemeinsam mit den Grünen beschloss die Regierung einen Preisdeckel für Krisenzeiten und eine Novelle für den Ausbau erneuerbarer Energien. Die Windkraft soll fast verdoppelt werden.
+Asien und Ozeanien erleben die stärkste je gemessene El-Niño-Saison, mit Dürren, Bränden und Preissteigerungen. Der Höhepunkt ist noch nicht erreicht. Neue Studien sehen einen Zusammenhang mit dem Klimawandel.
 
-→ [ORF](https://orf.at/stories/3450700/) · [Der Standard](https://www.derstandard.at/story/3000000353460/fast-doppelt-so-viel-windkraft-und-ein-preisdeckel-fuer-den-krisenfall-was-die-energienovellen-aendern?ref=rss)
-
-### November erstmals über zwei Grad wärmer als vorindustriell
-
-Laut EU-Klimadienst Copernicus lag die globale Durchschnittstemperatur im November um 2,05 Grad über dem vorindustriellen Wert. 2026 steuert auf das wärmste je gemessene Jahr zu.
-
-→ [Der Standard](https://www.derstandard.at/story/3000000353396/weltweit-mehr-als-zwei-grad-waermer-november-brach-alle-rekorde?ref=rss) · [Die Presse](https://www.diepresse.com/41537674/november-uebersteigt-erstmals-zwei-grad-globaler-erwaermung) · [Tagesschau](https://www.tagesschau.de/wissen/klima/eu-klimadienst-copernicus-klima-100.html)
+→ [Tagesschau](https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html) · [Tagesschau](https://www.tagesschau.de/wissen/klima/el-nino-auswirkungen-asien-ozeanien-100.html) · [ZDFheute](https://www.zdf.de/video/dokus/planet-e-106/el-nino-klimawandel-102)
 
 ## Tech/KI
 
-### Nvidia-Chef sagt Kongress schärfere Exportkontrollen für KI-Chips zu
+### OpenAI veröffentlicht neues KI-Modell
 
-Jensen Huang will Inspektionen durchführen und Cloud-Anbieter zur Offenlegung ihrer Kunden verpflichten, damit keine Chips illegal nach China gelangen. Abgeordnete reagierten kühl, ein Demokrat sprach von einer „Spionageabwehr-Katastrophe“. Nvidia kürzte Huangs Gehalt auf einen Dollar.
+OpenAI hat ein neues KI-Modell vorgestellt. Die Veröffentlichung fällt in eine Phase, in der Märkte die Finanzierbarkeit des KI-Booms hinterfragen.
 
-→ [ORF](https://orf.at/stories/3450691/) · [Der Standard](https://www.derstandard.at/story/3000000353631/nvidia-chef-sagt-us-kongress-sch228rfere-ausfuhr-kontrollen-zu?ref=rss) · [France 24](https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion)
+→ [ORF](https://orf.at/stories/3450797/)
 
-### „Time“ kürt Anthropic-Chef Dario Amodei zur Person des Jahres
+### Anthropic stuft Risiko automatisierter KI-Entwicklung als „ungewiss“ ein
 
-Das Magazin würdigt Amodei für seine Rolle bei der Entwicklung künstlicher Intelligenz. Die Wahl fällt in eine Zeit wachsender Sorgen über die Risiken der Technologie.
+Das Unternehmen hat seine Einschätzung von „gering“ auf „ungewiss“ angehoben. Es könne nach eigenen Angaben nicht mehr sicher sagen, dass das Risiko durch automatisierte KI-Entwicklung gering ist.
 
-→ [ORF](https://orf.at/stories/3450657/) · [Die Presse](https://www.diepresse.com/41540607/time-kuert-anthropic-chef-dario-amodei-zur-person-des-jahres) · [BBC](https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000353648/automatisierte-ki-entwicklung-anthropic-erh246ht-risikoeinsch228tzung?ref=rss)
 
 ## IT-Security
 
-### F5 BIG-IP APM: Kritische Lücke aktiv ausgenutzt, Hotfixes verfügbar
+### Datendiebstahl bei Ryanair, Wizz Air und Jet2
 
-F5 hat eine kritische Sicherheitslücke in BIG-IP Access Policy Manager gemeldet, die bereits angegriffen wird. Die US-Behörde CISA nahm zudem sechs aktiv ausgenutzte Schwachstellen in den KEV-Katalog auf, darunter eine Root-Lücke in Cisco Secure Email. Patches sollten umgehend eingespielt werden.
+Hacker haben Daten von rund 500.000 Ryanair-Passagieren entwendet; auch Wizz Air und Jet2 sind betroffen. Wizz Air fordert Kunden auf, Passwörter zu ändern.
 
-→ [CERT.at](https://www.cert.at/de/warnungen/2026/12/kritische-sicherheitslucke-in-f5-big-ip-apm-aktiv-ausgenutzt-hotfixes-verfugbar) · [heise Security](https://www.heise.de/news/Luecken-in-F5-BIG-IP-Cisco-Secure-Email-NET-und-WhatsApp-attackiert-11555654.html)
+→ [ORF](https://orf.at/stories/3450796/) · [Tagesschau](https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html)
 
-### Nestlé bestätigt Cyberangriff, 80 Millionen Dollar gefordert
+### Passdaten von Staatschefs über Lücken in Grenzsystemen offen
 
-Der Konzern bestätigte einen Datenabfluss, nannte aber keine Details. Zwei Cybercrime-Gruppen reklamieren den Angriff für sich, laut ORF werden 80 Millionen Dollar Lösegeld gefordert.
+Ein Sicherheitsforscher griff Millionen Pass- und Visadaten aus Einwanderungssystemen von sechs Ländern ab, darunter Daten von Johnson, Blair und Macron. London prüft das Datenleck.
 
-→ [ORF](https://orf.at/stories/3450666/) · [The Record](https://therecord.media/nestle-data-breach-two-groups-claim-hack)
+→ [Der Standard](https://www.derstandard.at/story/3000000353792/passdaten-von-politikern-und-promis-london-pr252ft-m246gliches-datenleck?ref=rss) · [heise Security](https://www.heise.de/news/Passdaten-von-Politikern-und-Promis-London-prueft-moegliches-Datenleck-11557767.html) · [Ars Technica](https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/)
 
-### Australien: Hackerwelle trifft Supermärkte und Behörden
+### Angriffe auf FortiManager, IIS, PAN-OS und TeamCity; Samba-Updates
 
-Die Regierung macht kriminelle Banden verantwortlich, die KI einsetzen; der Geheimdienstchef spricht von „hunderten“ beteiligten Akteuren. Woolworths hat die Online-Plattformen abgeschaltet, auch eine Behörde bestätigte unbefugten Zugriff auf Personendaten.
+Die CISA warnt vor aktiv ausgenutzten Lücken in FortiManager, IIS, PAN-OS und TeamCity. Microsoft liefert ein außerplanmäßiges Update für eine weitere IIS-Lücke, und Samba hat gravierende Sicherheitslücken geschlossen.
 
-→ [The Guardian](https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline) · [The Record](https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms)
+→ [heise Security](https://www.heise.de/news/Sicherheitsluecken-in-FortiManager-IIS-PAN-OS-und-TeamCity-attackiert-11557204.html) · [heise Security](https://www.heise.de/news/Admin-Sonderschichten-Weitere-IIS-Luecke-mit-ungeplantem-Windows-Update-11557012.html) · [heise Security](https://www.heise.de/news/Sicherheitsreleases-Samba-Updates-stopfen-kritische-Sicherheitsluecke-11557639.html)
 
 ## Wissenschaft
 
-### BepiColombo: Trennung der Merkur-Sonden gelungen
+### Voyager 1 sendet dank Notizen von 1981 wieder Daten
 
-Die europäische und die japanische Sonde der Mission wurden erfolgreich getrennt, ein kritischer Meilenstein. Sie sollen unter anderem untersuchen, ob es auf dem sonnennächsten Planeten Wasser gibt.
+Nachdem die mehr als einen Lichttag entfernte Sonde die Kommunikation eingestellt hatte, konnte die NASA sie mit Hilfe alter Unterlagen wieder zum Senden bringen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353496/kritischer-meilenstein-satelliten-bei-merkur-mission-erfolgreich-getrennt?ref=rss) · [ZDFheute](https://www.zdfheute.de/wissen/esa-mission-bepicolombo-merkur-100.html)
+→ [heise online](https://www.heise.de/news/NASA-Voyager-1-sendet-dank-Notizen-aus-dem-Jahr-1981-wieder-Daten-11556994.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [Ars Technica](https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/)
 
 ## Nahost
 
 ### Eisenkot löst Netanjahu als Israels Premier ab
 
-Gadi Eisenkot gewann die Vertrauensabstimmung in der Knesset mit 58 zu 50 Stimmen und wurde vereidigt. Er führt eine ungewöhnlich breite Koalition, die als fragil gilt und auf Unterstützung arabischer Abgeordneter angewiesen ist. Weltweit gab es Gratulationen, auch von Trump.
+Gadi Eisenkot führt eine fragile Minderheitsregierung, Netanjahu ruft zu Protesten auf. Weltweit gratulieren Regierungschefs, Trump lud Eisenkot ins Weiße Haus ein.
 
-→ [ORF](https://orf.at/stories/3450662/) · [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000353572/eisenkot-ab?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html)
+→ [ZDFheute](https://www.zdfheute.de/politik/ausland/israel-regierung-eisenkot-nahostpolitik-102.html) · [Der Standard](https://www.derstandard.at/story/3000000353643/regierungschefs-aus-aller-welt-gratulieren?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)
 
-### Unwetter im Gazastreifen: Tote, Baby erfroren
+### Iran schließt Schulen und Behörden wegen Gasmangels
 
-Beim Einsturz eines kriegsbeschädigten Gebäudes starben mehrere Menschen. Zehntausende Zelte wurden beschädigt, mehr als 1.000 Notlager sind betroffen.
+Kriegsschäden an vier Aufbereitungsanlagen und US-Sanktionen verursachen laut Gasgesellschaft akute Knappheit. Studierende protestieren gegen die Schließung der Unis.
 
-→ [ORF](https://orf.at/stories/3450667/) · [Der Standard](https://www.derstandard.at/story/3000000353564/erneut-tote-bei-unwettern-im-gazastreifen?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000353800/nahost-ticker-iran-schlie223t-schulen-und-beh246rden-wegen-gasmangels?ref=rss) · [ORF](https://orf.at/stories/3450789/)
 
 ## USA
 
-### US-Shutdown: Einigung auf Übergangsbudget in Reichweite
+### US-Kongress wendet Shutdown ab
 
-Der Senat will nun doch über eine Übergangsfinanzierung abstimmen; die Frist läuft bis Freitag um Mitternacht Ortszeit. Ohne Einigung drohen Behörden vor Weihnachten den Betrieb einzustellen.
+Der Kongress hat das Haushaltsgesetz verabschiedet und damit einen drohenden Stillstand der Regierung verhindert.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353632/usa-droht-erneuter-shutdown-l246sung-in-reichweite?ref=rss) · [Die Presse](https://www.diepresse.com/41541026/us-shutdown-vor-weihnachten-trump-droht-neuer-stillstand-der-regierungsgeschaefte) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss)
+→ [ORF](https://orf.at/stories/3450810/) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html)
 
-### US-Repräsentantenhaus fordert Ende des Iran-Kriegs
+### Repräsentantenhaus stimmt knapp gegen den Irankrieg
 
-Mit 213 zu 208 Stimmen beschloss das Haus die vierte Kriegsermächtigungs-Resolution, unterstützt von allen Demokraten und vier Republikanern. Sie verlangt den Abzug der US-Truppen aus dem Konflikt, der laut Al Jazeera seit neun Monaten andauert.
+Mit 213 zu 208 Stimmen verabschiedeten die Abgeordneten eine Resolution gegen den Krieg. Die Regierung Trump hatte sich dagegen gestellt.
 
-→ [The Guardian](https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000353644/us-repr228sentantenhaus-stimmte-knapp-f252r-resolution-gegen-iran-krieg?ref=rss)
