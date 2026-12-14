@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-14",
+ "title": "Morgen-Digest · Montag, 14. Dezember 2026",
+ "generated": "2026-12-14T06:06+01:00",
+ "intro": "In Miami beginnt der G20-Gipfel unter Trumps Gastgeberschaft, mit Putin per Video und ohne Selenskyj. In Österreich ist die Reform zur weisungsfreien Bundesstaatsanwaltschaft vorerst gescheitert.",
+ "topics": [
+  {
+   "name": "Innenpolitik",
+   "items": [
+    {
+     "id": "2026-12-14-01",
+     "title": "Bundesstaatsanwaltschaft: Verhandlungen gescheitert",
+     "summary": "Laut ÖVP-Justizsprecher Klaus Fürlinger wird das Projekt einer weisungsfreien Bundesstaatsanwaltschaft nicht weiterverfolgt. Für die nötige Zweidrittelmehrheit fehlen der Regierung die Stimmen der Grünen, die ein Verhandlungsangebot der Neos zuletzt abgelehnt hatten. Die ÖVP macht die Grünen verantwortlich.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450946/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353985/-bundesstaatsanwaltschaft-verhandlungen-f252r-214vp-gescheitert?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41546771/bundesstaatsanwaltschaft-verhandlungen-gescheitert-oevp-macht-gruene-verantwortlich"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-14-02",
+     "title": "Bauer will Familienleistungen ab 2029 wieder valorisieren",
+     "summary": "Familienministerin Bauer kündigte in der ORF-„Pressestunde“ an, die Familienleistungen 2029 wieder an die Inflation anzupassen. Sie verteidigte zudem die Wehrpflichtreform und will einen neuen Anlauf beim Kopftuchverbot unternehmen, falls der VfGH es kippt.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450913/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353967/bauer-will-familienleistungen-2029-wieder-an-inflation-anpassen?ref=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "EU",
+   "items": [
+    {
+     "id": "2026-12-14-03",
+     "title": "Meloni blockiert Einigung zum EU-Emissionshandel",
+     "summary": "Rechtsgerichtete Regierungen wollen ein deutlich schwächeres Emissionshandelssystem (ETS). Am Freitag scheiterte ein Deal an Italiens Regierungschefin Meloni, was den Druck gegen grüne Klimapolitik in der EU zeigt.",
+     "sources": [
+      {
+       "name": "Politico Europe",
+       "url": "https://www.politico.eu/article/italy-giorgia-meloni-torpedoes-deal-on-eu-carbon-market-as-rights-anti-green-push-gains-momentum/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-14-04",
+     "title": "Von der Leyen und Costa fordern von Xi Handelsergebnisse",
+     "summary": "Vor dem G20-Gipfel verlangten die EU-Spitzen von Chinas Präsident Xi „greifbare und dauerhafte Ergebnisse“ bei den Handelsfragen. Das Treffen zeigt die angespannten Handelsbeziehungen zwischen Brüssel und Peking.",
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Welt",
+   "items": [
+    {
+     "id": "2026-12-14-05",
+     "title": "Serbien trauert nach Explosion in Rüstungsfabrik",
+     "summary": "Bei den Explosionen in der Sprengstofffabrik in Barič bei Belgrad starben mindestens 13 bis 14 Menschen, fast 1.800 wurden verletzt. Serbien hat drei Tage Staatstrauer ausgerufen, die Sonderstaatsanwaltschaft ermittelt, Sabotage wird nicht ausgeschlossen. Die Sicherheitsvorkehrungen an Militäranlagen wurden verstärkt.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353904/elf-tote-und-1800-verletzte-staatstrauer-in-serbien-nach-explosionen-in-munitionsfabrik?ref=rss"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450917/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-14-06",
+     "title": "Erdbeben im Nordwesten Chinas: mindestens 39 Tote",
+     "summary": "Ein Beben der Stärke 5,8 erschütterte die Provinz Gansu, betroffen ist auch die Region Ningxia. Laut Staatsmedien starben mindestens 39 Menschen, Schneefälle und Erdrutsche erschweren die Rettung Verschütteter.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353994/mindestens-39-tote-bei-erdbeben-im-nordwesten-chinas?ref=rss"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html"
+      },
+      {
+       "name": "SRF",
+       "url": "https://www.srf.ch/news/international/erdbeben-der-staerke-5-8-mindestens-39-tote-bei-erdbeben-im-nordwesten-chinas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wirtschaft",
+   "items": [
+    {
+     "id": "2026-12-14-07",
+     "title": "Österreichs Gasspeicher sind schon vor Winter halbleer",
+     "summary": "Erste Industriebetriebe drosseln laut Die Presse bereits die Produktion. In Deutschland könnten ab Februar nicht mehr alle Kunden mit Gas versorgt werden.",
+     "sources": [
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41540293/oesterreichs-gasspeicher-sind-schon-vor-winterbeginn-halbleer",
+       "paywall": true
+      }
+     ]
+    },
+    {
+     "id": "2026-12-14-08",
+     "title": "Kanada und Indien schließen Freihandelsabkommen",
+     "summary": "Mehr als 95 Prozent der Zölle sollen gesenkt oder abgeschafft werden. Hintergrund ist auch die aggressive Zollpolitik von US-Präsident Trump.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353909/kanada-und-indien-schlie223en-freihandelsabkommen?ref=rss"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Klima",
+   "items": [
+    {
+     "id": "2026-12-14-09",
+     "title": "Ecuador ruft wegen El Niño den Notstand aus",
+     "summary": "Starkregen, Erdrutsche und Überschwemmungen setzen dem Land seit Wochen zu, der nationale Notstand gilt drei Monate. In Peru hat sich die Zahl der Dengue-Toten laut Tagesschau mehr als verdreifacht, auch dort verschärft El Niño die Lage.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353995/ecuador-ruft-dreimonatigen-nationalen-notstand-wegen-el-ni241o-aus?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41546768/ecuador-ruft-dreimonatigen-nationalen-notstand-wegen-el-nino-aus"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/dengue-fieber-todesopfer-peru-100.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tech/KI",
+   "items": [
+    {
+     "id": "2026-12-14-10",
+     "title": "Anthropic-Chef: KI-Branche versteht ihre Modelle nicht",
+     "summary": "Dario Amodei sagte gegenüber CBS, man wisse nicht genau, wie KI-Modelle im Inneren funktionieren. Es sei „eher wie das Züchten einer Pflanze als das Konstruieren einer Brücke“.",
+     "sources": [
+      {
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/wirtschaft/welt/anthropic-chef-ki-ist-undurchschaubar-art-689145",
+       "paywall": true
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-14-11",
+     "title": "G20: Regierungen fordern von KI-Konzernen Antworten auf Cyberangriffe",
+     "summary": "Vor dem Gipfel in Miami wurden Tech-Chefs aufgefordert, Lösungen gegen KI-gestützte Cyberangriffe zu liefern. Australiens Premier Albanese verlangte, KI müsse „eine Lösung, kein Beschleuniger“ sein.",
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "IT-Security",
+   "items": [
+    {
+     "id": "2026-12-14-12",
+     "title": "Cyberangriff auf britische Atomenergiebehörde UKAEA",
+     "summary": "Die Behörde schaltete nach einem Cybervorfall vorsorglich Microsoft-Dienste ab, Mitarbeiter haben seit Mittwoch keinen Zugriff darauf. Die Lage sei inzwischen unter Kontrolle.",
+     "sources": [
+      {
+       "name": "heise Security",
+       "url": "https://www.heise.de/news/Cyberangriff-auf-britische-Atomenergiebehoerde-UKAEA-11558733.html"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353916/hackerangriff-auf-britische-atomenergiebehoerde?ref=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-14-13",
+     "title": "Woolworths: 180 Mio. Dollar Schaden nach Cyberangriff",
+     "summary": "Der Online-Einkauf des australischen Supermarktkonzerns ist seit dem Einbruch vor einer Woche gestört. Zugleich wurden gestohlene Kundendaten von Australia Post online zum Verkauf angeboten.",
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wissenschaft",
+   "items": [
+    {
+     "id": "2026-12-14-14",
+     "title": "Ältester Elefantenschlachtplatz der Welt in Äthiopien",
+     "summary": "Der Fundplatz zeigt, wie Frühmenschen vor rund 2,6 Millionen Jahren eine große Fleischressource nutzten.",
+     "sources": [
+      {
+       "name": "SRF",
+       "url": "https://www.srf.ch/wissen/mensch/ein-festmahl-fuer-fruehmenschen-aeltester-elefantenschlachtplatz-der-welt-entdeckt"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-14-15",
+     "title": "KI verändert die Mathematik",
+     "summary": "Das Jahr 2026 brachte spektakuläre Entdeckungen mit Hilfe von KI-Modellen, die das Forschungsfeld erschüttern und bereits Auswirkungen auf die Disziplin haben.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353508/wie-das-jahr-2026-die-mathematik-fuer-immer-veraenderte?ref=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nahost",
+   "items": [
+    {
+     "id": "2026-12-14-16",
+     "title": "Israel: Lapid schließt Palästinenserstaat auf Jahre aus",
+     "summary": "Israels neuer Außenminister kündigte zugleich bessere Beziehungen zu den Palästinensern an und will der Siedlergewalt im Westjordanland ein Ende setzen. Ministerpräsident Eisenkot will zudem eine staatliche Untersuchungskommission zum 7. Oktober 2023 einsetzen, auch zur Verantwortung Netanjahus.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450933/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353980/israels-neuer-au223enminister-schlie223t-pal228stinenserstaat-auf-jahre-aus?ref=rss"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353944/israel-will-untersuchungskommission-zu-7-oktober-2023-einsetzen?ref=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-14-17",
+     "title": "Iran meldet Minenexplosionen bei fünf Tankern, USA dementieren",
+     "summary": "Die Revolutionsgarden sagen, fünf Schiffe seien in der Straße von Hormus trotz US-Begleitung auf Seeminen gelaufen. Das US-Zentralkommando weist das zurück.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450931/"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41546778/iran-meldet-minenexplosionen-bei-fuenf-tankern-usa-dementieren"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3450949/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "USA",
+   "items": [
+    {
+     "id": "2026-12-14-18",
+     "title": "G20-Gipfel in Miami: Trump, Xi und Putin per Video",
+     "summary": "Trump hat nur 19 Länder eingeladen, aber Russland. Putin wird per Video zugeschaltet, Selenskyj ist nicht eingeladen. Im Mittelpunkt steht ein Treffen mit Xi, der Handelskrieg-Waffenstillstand soll verlängert werden.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353726/trump-laedt-nur-19-laender-zum-g20-gipfel-ein-sehr-wohl-aber-russland?ref=rss"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/jetzt/livebericht/3000000353990/putin-soll-bei-g20-gipfel-per-video-zugeschaltet-werden?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41542408/g-20-gipfel-wird-zur-buehne-fuer-einen-deal-zwischen-donald-trump-und-xi-jinping",
+       "paywall": true
+      }
+     ]
+    },
+    {
+     "id": "2026-12-14-19",
+     "title": "Trump droht Veto gegen Verteidigungsgesetz an",
+     "summary": "Er schließt ein Veto aus, falls Beschränkungen für die Finanzierung des Iran-Kriegs enthalten sind. Das Gesetz sieht Rekordausgaben von 1,15 Billionen Dollar vor.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353996/trump-schlie223t-veto-gegen-verteidigungsgesetz-nicht-aus?ref=rss"
+      },
+      {
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/politik/weltpolitik/trump-veto-gegen-verteidigungsgesetz-moeglich-art-689144",
+       "paywall": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
