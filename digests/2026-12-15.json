@@ -1,0 +1,410 @@
+{
+ "date": "2026-12-15",
+ "title": "Morgen-Digest · Dienstag, 15. Dezember 2026",
+ "generated": "2026-12-15T06:06+01:00",
+ "intro": "Beim G20-Gipfel in Miami konfrontieren die Europäer Putin, der sich nur per Video zuschaltet; in Serbien und China fordern eine Explosion und ein Erdbeben viele Opfer. In Österreich ist die Justizreform um die Bundesstaatsanwaltschaft gescheitert.",
+ "topics": [
+  {
+   "name": "Innenpolitik",
+   "items": [
+    {
+     "id": "2026-12-15-01",
+     "title": "Bundesstaatsanwaltschaft: ÖVP beendet die Verhandlungen",
+     "summary": "Die ÖVP hat die Gespräche über eine Bundesstaatsanwaltschaft für beendet erklärt, die Justizreform ist damit vorerst gescheitert. Justizministerin Sporrer (SPÖ) hätte weiterverhandelt und sieht im Parlament weiterhin eine mögliche Mehrheit für eine unabhängige Weisungsspitze.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451047/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354117/wie-die-justizreform-an-der-oevp-zerschellte?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41547372/sporrer-zu-bundesstaatsanwaltschaft-von-mir-aus-haetten-gespraeche-weitergefuehrt-werden-koennen",
+       "paywall": true
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-02",
+     "title": "Budgetdienst: Bei den Pensionen fehlen bis 2030 Milliarden",
+     "summary": "Der Budgetdienst des Parlaments bestätigt eine Zielabweichung bei den Pensionsausgaben. Laut einer Berechnung im Auftrag der Neos dürften bis 2030 mehrere Milliarden Euro im Budget fehlen, zusätzliche Maßnahmen gelten als wahrscheinlich.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451035/"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41550595/bei-den-pensionen-duerften-bis-2030-mehrere-milliarden-euro-im-budget-fehlen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "EU",
+   "items": [
+    {
+     "id": "2026-12-15-03",
+     "title": "EU-Parlament für strengere „Made in Europe“-Vorgaben",
+     "summary": "Die Abgeordneten stimmten für höhere europäische Mindestanteile bei geförderten Produkten, die in den kommenden Jahren schrittweise steigen sollen. Damit soll verhindert werden, dass europäische Staatsgelder nach China fließen.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451052/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354180/eu-abgeordnete-stimmen-f252r-strengere-made-in-europe-vorgaben?ref=rss"
+      },
+      {
+       "name": "Rapporteur (ex-Euractiv)",
+       "url": "https://www.rapporteur.com/news/european-parliament-agrees-made-in-europe-rules/"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-04",
+     "title": "Neue Euro-Banknoten zeigen Vögel und Flüsse",
+     "summary": "Die EZB hat die Motive der neuen Euro-Scheine vorgestellt: Vögel und Flüsse statt berühmter Persönlichkeiten. Rund zehn Millionen Menschen hatten abgestimmt; in Umlauf kommen die Scheine frühestens um das Jahr 2030.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451041/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354074/heute-werden-die-neuen-euro-banknoten-praesentiert-diese-designs-stehen-zur-auswahl?ref=rss"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Welt",
+   "items": [
+    {
+     "id": "2026-12-15-05",
+     "title": "G20 in Miami: Europäer konfrontieren Putin, Trump bremst",
+     "summary": "Beim G20-Gipfel auf Trumps Golfresort schaltete sich Putin per Video zu und knüpfte ein Friedensabkommen an Bedingungen; Kanzler Merz griff Russlands Außenminister Lawrow scharf an. Trump nannte den Krieg „absurd“ und sagte, es brauche zwei, um ihn zu beenden. Russland kündigte zudem Waffenruhen über Weihnachten und Neujahr an.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354065/putin-per-video-bei-g20-gipfel-trump-will-ueber-handel-krieg-und-frieden-vor-allem-frieden-sprechen?ref=rss"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451034/"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451019/"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-06",
+     "title": "Serbien: Explosion in Sprengstofffabrik bei Belgrad",
+     "summary": "Nach den Explosionen im Werk in Barič starben mindestens 14 Menschen, laut BBC-Analyse wurden über 2.000 Gebäude beschädigt oder zerstört. Die Ursache ist ungeklärt; bekannt wurde, dass der Werksdirektor seit Jahren mehr Lagerhallen forderte und der Abstand zum Wohngebiet kritisiert wird.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354111/zu-wenig-platz-warnungen-bei-explodierter-sprengstofffabrik-in-serbien-wurden-ignoriert?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41547358/explosionskatastrophe-in-serbien-hier-haette-nie-so-abnormal-viel-sprengstoff-gelagert-werden-duerfen",
+       "paywall": true
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-07",
+     "title": "Erdbeben in Nordwestchina: mehr als 60 Tote",
+     "summary": "Im Nordwesten Chinas, in der Provinz Gansu, kamen bei einem Erdbeben mindestens 62 Menschen ums Leben, über 120 wurden verletzt. Schnee, Frost und Erdrutsche erschweren die Suche nach Verschütteten in der ärmsten Region des Landes.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353994/mindestens-39-tote-bei-erdbeben-im-nordwesten-chinas?ref=rss"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wirtschaft",
+   "items": [
+    {
+     "id": "2026-12-15-08",
+     "title": "Uniqa kauft türkischen Kfz-Versicherer Hepiyi",
+     "summary": "Die Uniqa übernimmt zunächst 75,66 Prozent an der Hepiyi Sigorta und zahlt dafür 734 Millionen Euro. Das digitale Unternehmen betreut rund drei Millionen Kunden mit nur 180 Mitarbeitern.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451049/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354178/-uniqa-252bernimmt-t252rkischen-kfz-versicherer-f252r-734-mio-euro?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41550855/uniqa-uebernimmt-tuerkischen-kfz-versicherer-fuer-734-mio-euro"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-09",
+     "title": "USA schließen Handelsabkommen mit Indien und Vietnam",
+     "summary": "Am Rande des G20-Gipfels unterzeichneten die USA Abkommen mit Indien und Vietnam. Indien soll in fünf Jahren US-Waren im Wert von 500 Milliarden Dollar kaufen; laut Trump sinken die Zölle auf US-Exporte.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451058/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Klima",
+   "items": [
+    {
+     "id": "2026-12-15-10",
+     "title": "El Niño: Notstand in Ecuador, Dengue-Alarm in Peru",
+     "summary": "Ecuador rief wegen Starkregen, Erdrutschen und Überschwemmungen einen dreimonatigen Notstand aus, Peru einen Gesundheitsnotstand wegen eines Dengue-Ausbruchs. Das Phänomen fällt heuer so stark aus, dass es laut Klimaforschern die Messskala überschreitet.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000353995/ecuador-ruft-dreimonatigen-nationalen-notstand-wegen-el-ni241o-aus?ref=rss"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451053/"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/ecuador-ruft-wegen-el-niño-den-nationalen-notstand-aus/a-80220552?maca=de-rss-de-all-1119-rdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tech/KI",
+   "items": [
+    {
+     "id": "2026-12-15-11",
+     "title": "Stundenlange Störung bei Instagram, Facebook und WhatsApp",
+     "summary": "Die Meta-Dienste waren weltweit mehrere Stunden gestört, nach Angaben von Downdetector meldeten über 40.000 Nutzer Probleme. Meta hat die Ursache behoben und erklärt, es habe keinen Cyberangriff gegeben.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354001/zahlreiche-st246rungen-bei-meta-diensten-gemeldet?ref=rss"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/meta-stoerungen-100.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-12",
+     "title": "Italienische Richterin schrieb 27 Urteile mit ChatGPT",
+     "summary": "Vor der Disziplinarkammer des Obersten Gerichtsrats läuft ein erstmaliges Verfahren gegen eine Richterin eines Berufungsgerichts. Sie soll 27 Urteile mit Hilfe von ChatGPT verfasst haben.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354061/eklat-in-italien-richterin-verfasste-urteile-mit-chatgpt?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41548178/27-urteile-auf-dem-pruefstand-italienische-richterin-verfasste-urteile-mit-chatgpt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "IT-Security",
+   "items": [
+    {
+     "id": "2026-12-15-13",
+     "title": "Schlag gegen Ransomware-Gruppe Akira",
+     "summary": "Nach rund drei Jahren Vorbereitung beschlagnahmten Behörden in 13 Ländern koordiniert etwa 300 Server und Kryptowährung in Millionenhöhe. Akira gilt als eine der erfolgreichsten Cybercrime-Gruppen seit 2023; die Schweiz unterstützte die Ermittlungen.",
+     "sources": [
+      {
+       "name": "heise Security",
+       "url": "https://www.heise.de/news/300-Server-offline-Schlag-gegen-Ransomwarebande-Akira-11560735.html"
+      },
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/akira-ransomware-takedown"
+      },
+      {
+       "name": "SRF",
+       "url": "https://www.srf.ch/news/international/cyberkriminalitaet-internationaler-schlag-gegen-akira-hacker-mit-schweizer-hilfe"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-14",
+     "title": "Großbritannien macht FSB für Cyberangriff auf Energiesektor verantwortlich",
+     "summary": "Premier Burnham beschuldigt den russischen Geheimdienst, im Juni den britischen Energiesektor angegriffen zu haben. Es ist der erste bekannte Angriff dieser Art; London kündigt eine „robuste Antwort“ an.",
+     "sources": [
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41548076/die-spuren-fuehren-zum-fsb-grossbritannien-macht-russland-fuer-cyberangriff-verantwortlich",
+       "paywall": true
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-15",
+     "title": "WordPress-Plug-in Popup Maker verteilt Backdoor",
+     "summary": "Der Hinweis-Feed des Plug-ins mit über 600.000 Installationen wurde kompromittiert, Angreifer installierten darüber Backdoors. Betreiber sollten ihre Installationen prüfen und aktualisieren.",
+     "sources": [
+      {
+       "name": "heise Security",
+       "url": "https://www.heise.de/news/WordPress-Plug-in-Popup-Maker-Hinweis-Feed-kompromittiert-Backdoor-verteilt-11559091.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wissenschaft",
+   "items": [
+    {
+     "id": "2026-12-15-16",
+     "title": "Echte Grabkammer von Pharao Sahure entdeckt",
+     "summary": "In der rund 4.500 Jahre alten Pyramide von Abusir fand ein Team hinter der bisher als Grab gedeuteten Kammer den eigentlichen Raum. Der seit 1837 als Grabkammer geltende Raum war demnach nur eine Vorkammer.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354140/pharao-sahuras-eigentliche-grabkammer-in-4500-jahre-alter-pyramide-entdeckt?ref=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nahost",
+   "items": [
+    {
+     "id": "2026-12-15-17",
+     "title": "Israel setzt Untersuchungskommission zum 7. Oktober ein",
+     "summary": "Die neue Regierung unter Ministerpräsident Eisenkot beschloss eine staatliche Kommission zum Hamas-Überfall 2023, seiner Vorgeschichte und dem Gaza-Krieg. Die Vorgängerregierung unter Netanjahu hatte sich dagegen gewehrt; dessen Führung dürfte nun unter Druck geraten.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354067/israel-setzt-untersuchungskommission-zum-7-oktober-ein?ref=rss"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-18",
+     "title": "Libanon: US-Plan für Koalition, erster israelischer Angriff unter Eisenkot",
+     "summary": "Die USA wollen Beirut mit einer internationalen Koalition unterstützen, ein israelischer Abzug bleibt an die Entwaffnung der Hisbollah geknüpft. Zugleich griff Israel Ziele im Libanon an, um nach eigenen Angaben Waffenproduktion in der Bekaa-Region zu stoppen.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354032/neue-us-plaene-fuer-den-libanon-hoffnung-mit-sprengpotenzial?ref=rss"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "USA",
+   "items": [
+    {
+     "id": "2026-12-15-19",
+     "title": "Richter weist Anklage gegen Ex-FBI-Chef Comey ab",
+     "summary": "Ein Bundesrichter wies das Verfahren wegen der Weitergabe geheimer Informationen ab, die Anklage kam laut Gericht nach Ablauf der Verjährungsfrist. Trump kündigte an, die Vorwürfe erneut einzubringen.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451063/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-15-20",
+     "title": "USA erhöhen Druck auf Kuba",
+     "summary": "Laut Berichten drohen die USA mit einer Intervention und bieten der kubanischen Führung ein Exil in der Türkei an. Washington könnte noch im Dezember grünes Licht für eine Militäroperation geben; bestätigt ist das nicht.",
+     "sources": [
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41547224/in-kuba-wird-etwas-geschehen-stuerzen-die-usa-noch-vor-silvester-das-regime-in-havanna",
+       "paywall": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,137 +1,143 @@
-# Morgen-Digest · Montag, 14. Dezember 2026
+# Morgen-Digest · Dienstag, 15. Dezember 2026
 
-_In Miami beginnt der G20-Gipfel unter Trumps Gastgeberschaft, mit Putin per Video und ohne Selenskyj. In Österreich ist die Reform zur weisungsfreien Bundesstaatsanwaltschaft vorerst gescheitert._
+_Beim G20-Gipfel in Miami konfrontieren die Europäer Putin, der sich nur per Video zuschaltet; in Serbien und China fordern eine Explosion und ein Erdbeben viele Opfer. In Österreich ist die Justizreform um die Bundesstaatsanwaltschaft gescheitert._
 
 ## Innenpolitik
 
-### Bundesstaatsanwaltschaft: Verhandlungen gescheitert
+### Bundesstaatsanwaltschaft: ÖVP beendet die Verhandlungen
 
-Laut ÖVP-Justizsprecher Klaus Fürlinger wird das Projekt einer weisungsfreien Bundesstaatsanwaltschaft nicht weiterverfolgt. Für die nötige Zweidrittelmehrheit fehlen der Regierung die Stimmen der Grünen, die ein Verhandlungsangebot der Neos zuletzt abgelehnt hatten. Die ÖVP macht die Grünen verantwortlich.
+Die ÖVP hat die Gespräche über eine Bundesstaatsanwaltschaft für beendet erklärt, die Justizreform ist damit vorerst gescheitert. Justizministerin Sporrer (SPÖ) hätte weiterverhandelt und sieht im Parlament weiterhin eine mögliche Mehrheit für eine unabhängige Weisungsspitze.
 
-→ [ORF](https://orf.at/stories/3450946/) · [Der Standard](https://www.derstandard.at/story/3000000353985/-bundesstaatsanwaltschaft-verhandlungen-f252r-214vp-gescheitert?ref=rss) · [Die Presse](https://www.diepresse.com/41546771/bundesstaatsanwaltschaft-verhandlungen-gescheitert-oevp-macht-gruene-verantwortlich)
+→ [ORF](https://orf.at/stories/3451047/) · [Der Standard](https://www.derstandard.at/story/3000000354117/wie-die-justizreform-an-der-oevp-zerschellte?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41547372/sporrer-zu-bundesstaatsanwaltschaft-von-mir-aus-haetten-gespraeche-weitergefuehrt-werden-koennen)
 
-### Bauer will Familienleistungen ab 2029 wieder valorisieren
+### Budgetdienst: Bei den Pensionen fehlen bis 2030 Milliarden
 
-Familienministerin Bauer kündigte in der ORF-„Pressestunde“ an, die Familienleistungen 2029 wieder an die Inflation anzupassen. Sie verteidigte zudem die Wehrpflichtreform und will einen neuen Anlauf beim Kopftuchverbot unternehmen, falls der VfGH es kippt.
+Der Budgetdienst des Parlaments bestätigt eine Zielabweichung bei den Pensionsausgaben. Laut einer Berechnung im Auftrag der Neos dürften bis 2030 mehrere Milliarden Euro im Budget fehlen, zusätzliche Maßnahmen gelten als wahrscheinlich.
 
-→ [ORF](https://orf.at/stories/3450913/) · [Der Standard](https://www.derstandard.at/story/3000000353967/bauer-will-familienleistungen-2029-wieder-an-inflation-anpassen?ref=rss)
+→ [ORF](https://orf.at/stories/3451035/) · [Die Presse](https://www.diepresse.com/41550595/bei-den-pensionen-duerften-bis-2030-mehrere-milliarden-euro-im-budget-fehlen)
 
 ## EU
 
-### Meloni blockiert Einigung zum EU-Emissionshandel
+### EU-Parlament für strengere „Made in Europe“-Vorgaben
 
-Rechtsgerichtete Regierungen wollen ein deutlich schwächeres Emissionshandelssystem (ETS). Am Freitag scheiterte ein Deal an Italiens Regierungschefin Meloni, was den Druck gegen grüne Klimapolitik in der EU zeigt.
+Die Abgeordneten stimmten für höhere europäische Mindestanteile bei geförderten Produkten, die in den kommenden Jahren schrittweise steigen sollen. Damit soll verhindert werden, dass europäische Staatsgelder nach China fließen.
 
-→ [Politico Europe](https://www.politico.eu/article/italy-giorgia-meloni-torpedoes-deal-on-eu-carbon-market-as-rights-anti-green-push-gains-momentum/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+→ [ORF](https://orf.at/stories/3451052/) · [Der Standard](https://www.derstandard.at/story/3000000354180/eu-abgeordnete-stimmen-f252r-strengere-made-in-europe-vorgaben?ref=rss) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/european-parliament-agrees-made-in-europe-rules/)
 
-### Von der Leyen und Costa fordern von Xi Handelsergebnisse
+### Neue Euro-Banknoten zeigen Vögel und Flüsse
 
-Vor dem G20-Gipfel verlangten die EU-Spitzen von Chinas Präsident Xi „greifbare und dauerhafte Ergebnisse“ bei den Handelsfragen. Das Treffen zeigt die angespannten Handelsbeziehungen zwischen Brüssel und Peking.
+Die EZB hat die Motive der neuen Euro-Scheine vorgestellt: Vögel und Flüsse statt berühmter Persönlichkeiten. Rund zehn Millionen Menschen hatten abgestimmt; in Umlauf kommen die Scheine frühestens um das Jahr 2030.
 
-→ [France 24](https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit)
+→ [ORF](https://orf.at/stories/3451041/) · [Der Standard](https://www.derstandard.at/story/3000000354074/heute-werden-die-neuen-euro-banknoten-praesentiert-diese-designs-stehen-zur-auswahl?ref=rss) · [Tagesschau](https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html)
 
 ## Welt
 
-### Serbien trauert nach Explosion in Rüstungsfabrik
+### G20 in Miami: Europäer konfrontieren Putin, Trump bremst
 
-Bei den Explosionen in der Sprengstofffabrik in Barič bei Belgrad starben mindestens 13 bis 14 Menschen, fast 1.800 wurden verletzt. Serbien hat drei Tage Staatstrauer ausgerufen, die Sonderstaatsanwaltschaft ermittelt, Sabotage wird nicht ausgeschlossen. Die Sicherheitsvorkehrungen an Militäranlagen wurden verstärkt.
+Beim G20-Gipfel auf Trumps Golfresort schaltete sich Putin per Video zu und knüpfte ein Friedensabkommen an Bedingungen; Kanzler Merz griff Russlands Außenminister Lawrow scharf an. Trump nannte den Krieg „absurd“ und sagte, es brauche zwei, um ihn zu beenden. Russland kündigte zudem Waffenruhen über Weihnachten und Neujahr an.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353904/elf-tote-und-1800-verletzte-staatstrauer-in-serbien-nach-explosionen-in-munitionsfabrik?ref=rss) · [ORF](https://orf.at/stories/3450917/) · [BBC](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000354065/putin-per-video-bei-g20-gipfel-trump-will-ueber-handel-krieg-und-frieden-vor-allem-frieden-sprechen?ref=rss) · [ORF](https://orf.at/stories/3451034/) · [ORF](https://orf.at/stories/3451019/)
 
-### Erdbeben im Nordwesten Chinas: mindestens 39 Tote
+### Serbien: Explosion in Sprengstofffabrik bei Belgrad
 
-Ein Beben der Stärke 5,8 erschütterte die Provinz Gansu, betroffen ist auch die Region Ningxia. Laut Staatsmedien starben mindestens 39 Menschen, Schneefälle und Erdrutsche erschweren die Rettung Verschütteter.
+Nach den Explosionen im Werk in Barič starben mindestens 14 Menschen, laut BBC-Analyse wurden über 2.000 Gebäude beschädigt oder zerstört. Die Ursache ist ungeklärt; bekannt wurde, dass der Werksdirektor seit Jahren mehr Lagerhallen forderte und der Abstand zum Wohngebiet kritisiert wird.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353994/mindestens-39-tote-bei-erdbeben-im-nordwesten-chinas?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html) · [SRF](https://www.srf.ch/news/international/erdbeben-der-staerke-5-8-mindestens-39-tote-bei-erdbeben-im-nordwesten-chinas)
+→ [Der Standard](https://www.derstandard.at/story/3000000354111/zu-wenig-platz-warnungen-bei-explodierter-sprengstofffabrik-in-serbien-wurden-ignoriert?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41547358/explosionskatastrophe-in-serbien-hier-haette-nie-so-abnormal-viel-sprengstoff-gelagert-werden-duerfen) · [BBC](https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss)
+
+### Erdbeben in Nordwestchina: mehr als 60 Tote
+
+Im Nordwesten Chinas, in der Provinz Gansu, kamen bei einem Erdbeben mindestens 62 Menschen ums Leben, über 120 wurden verletzt. Schnee, Frost und Erdrutsche erschweren die Suche nach Verschütteten in der ärmsten Region des Landes.
+
+→ [Der Standard](https://www.derstandard.at/story/3000000353994/mindestens-39-tote-bei-erdbeben-im-nordwesten-chinas?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html) · [BBC](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)
 
 ## Wirtschaft
 
-### Österreichs Gasspeicher sind schon vor Winter halbleer
+### Uniqa kauft türkischen Kfz-Versicherer Hepiyi
 
-Erste Industriebetriebe drosseln laut Die Presse bereits die Produktion. In Deutschland könnten ab Februar nicht mehr alle Kunden mit Gas versorgt werden.
+Die Uniqa übernimmt zunächst 75,66 Prozent an der Hepiyi Sigorta und zahlt dafür 734 Millionen Euro. Das digitale Unternehmen betreut rund drei Millionen Kunden mit nur 180 Mitarbeitern.
 
-→ [Die Presse 🔒](https://www.diepresse.com/41540293/oesterreichs-gasspeicher-sind-schon-vor-winterbeginn-halbleer)
+→ [ORF](https://orf.at/stories/3451049/) · [Der Standard](https://www.derstandard.at/story/3000000354178/-uniqa-252bernimmt-t252rkischen-kfz-versicherer-f252r-734-mio-euro?ref=rss) · [Die Presse](https://www.diepresse.com/41550855/uniqa-uebernimmt-tuerkischen-kfz-versicherer-fuer-734-mio-euro)
 
-### Kanada und Indien schließen Freihandelsabkommen
+### USA schließen Handelsabkommen mit Indien und Vietnam
 
-Mehr als 95 Prozent der Zölle sollen gesenkt oder abgeschafft werden. Hintergrund ist auch die aggressive Zollpolitik von US-Präsident Trump.
+Am Rande des G20-Gipfels unterzeichneten die USA Abkommen mit Indien und Vietnam. Indien soll in fünf Jahren US-Waren im Wert von 500 Milliarden Dollar kaufen; laut Trump sinken die Zölle auf US-Exporte.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353909/kanada-und-indien-schlie223en-freihandelsabkommen?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss)
+→ [ORF](https://orf.at/stories/3451058/) · [BBC](https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss) · [Al Jazeera](https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss)
 
 ## Klima
 
-### Ecuador ruft wegen El Niño den Notstand aus
+### El Niño: Notstand in Ecuador, Dengue-Alarm in Peru
 
-Starkregen, Erdrutsche und Überschwemmungen setzen dem Land seit Wochen zu, der nationale Notstand gilt drei Monate. In Peru hat sich die Zahl der Dengue-Toten laut Tagesschau mehr als verdreifacht, auch dort verschärft El Niño die Lage.
+Ecuador rief wegen Starkregen, Erdrutschen und Überschwemmungen einen dreimonatigen Notstand aus, Peru einen Gesundheitsnotstand wegen eines Dengue-Ausbruchs. Das Phänomen fällt heuer so stark aus, dass es laut Klimaforschern die Messskala überschreitet.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353995/ecuador-ruft-dreimonatigen-nationalen-notstand-wegen-el-ni241o-aus?ref=rss) · [Die Presse](https://www.diepresse.com/41546768/ecuador-ruft-dreimonatigen-nationalen-notstand-wegen-el-nino-aus) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/dengue-fieber-todesopfer-peru-100.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000353995/ecuador-ruft-dreimonatigen-nationalen-notstand-wegen-el-ni241o-aus?ref=rss) · [ORF](https://orf.at/stories/3451053/) · [Deutsche Welle](https://www.dw.com/de/ecuador-ruft-wegen-el-niño-den-nationalen-notstand-aus/a-80220552?maca=de-rss-de-all-1119-rdf)
 
 ## Tech/KI
 
-### Anthropic-Chef: KI-Branche versteht ihre Modelle nicht
+### Stundenlange Störung bei Instagram, Facebook und WhatsApp
 
-Dario Amodei sagte gegenüber CBS, man wisse nicht genau, wie KI-Modelle im Inneren funktionieren. Es sei „eher wie das Züchten einer Pflanze als das Konstruieren einer Brücke“.
+Die Meta-Dienste waren weltweit mehrere Stunden gestört, nach Angaben von Downdetector meldeten über 40.000 Nutzer Probleme. Meta hat die Ursache behoben und erklärt, es habe keinen Cyberangriff gegeben.
 
-→ [Salzburger Nachrichten 🔒](https://www.sn.at/wirtschaft/welt/anthropic-chef-ki-ist-undurchschaubar-art-689145) · [BBC](https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000354001/zahlreiche-st246rungen-bei-meta-diensten-gemeldet?ref=rss) · [Tagesschau](https://www.tagesschau.de/wirtschaft/unternehmen/meta-stoerungen-100.html) · [The Guardian](https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia)
 
-### G20: Regierungen fordern von KI-Konzernen Antworten auf Cyberangriffe
+### Italienische Richterin schrieb 27 Urteile mit ChatGPT
 
-Vor dem Gipfel in Miami wurden Tech-Chefs aufgefordert, Lösungen gegen KI-gestützte Cyberangriffe zu liefern. Australiens Premier Albanese verlangte, KI müsse „eine Lösung, kein Beschleuniger“ sein.
+Vor der Disziplinarkammer des Obersten Gerichtsrats läuft ein erstmaliges Verfahren gegen eine Richterin eines Berufungsgerichts. Sie soll 27 Urteile mit Hilfe von ChatGPT verfasst haben.
 
-→ [The Guardian](https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks) · [The Guardian](https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant)
+→ [Der Standard](https://www.derstandard.at/story/3000000354061/eklat-in-italien-richterin-verfasste-urteile-mit-chatgpt?ref=rss) · [Die Presse](https://www.diepresse.com/41548178/27-urteile-auf-dem-pruefstand-italienische-richterin-verfasste-urteile-mit-chatgpt)
 
 ## IT-Security
 
-### Cyberangriff auf britische Atomenergiebehörde UKAEA
+### Schlag gegen Ransomware-Gruppe Akira
 
-Die Behörde schaltete nach einem Cybervorfall vorsorglich Microsoft-Dienste ab, Mitarbeiter haben seit Mittwoch keinen Zugriff darauf. Die Lage sei inzwischen unter Kontrolle.
+Nach rund drei Jahren Vorbereitung beschlagnahmten Behörden in 13 Ländern koordiniert etwa 300 Server und Kryptowährung in Millionenhöhe. Akira gilt als eine der erfolgreichsten Cybercrime-Gruppen seit 2023; die Schweiz unterstützte die Ermittlungen.
 
-→ [heise Security](https://www.heise.de/news/Cyberangriff-auf-britische-Atomenergiebehoerde-UKAEA-11558733.html) · [Der Standard](https://www.derstandard.at/story/3000000353916/hackerangriff-auf-britische-atomenergiebehoerde?ref=rss)
+→ [heise Security](https://www.heise.de/news/300-Server-offline-Schlag-gegen-Ransomwarebande-Akira-11560735.html) · [The Record](https://therecord.media/akira-ransomware-takedown) · [SRF](https://www.srf.ch/news/international/cyberkriminalitaet-internationaler-schlag-gegen-akira-hacker-mit-schweizer-hilfe)
 
-### Woolworths: 180 Mio. Dollar Schaden nach Cyberangriff
+### Großbritannien macht FSB für Cyberangriff auf Energiesektor verantwortlich
 
-Der Online-Einkauf des australischen Supermarktkonzerns ist seit dem Einbruch vor einer Woche gestört. Zugleich wurden gestohlene Kundendaten von Australia Post online zum Verkauf angeboten.
+Premier Burnham beschuldigt den russischen Geheimdienst, im Juni den britischen Energiesektor angegriffen zu haben. Es ist der erste bekannte Angriff dieser Art; London kündigt eine „robuste Antwort“ an.
 
-→ [The Guardian](https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses)
+→ [Tagesschau](https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html) · [The Guardian](https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector) · [Die Presse 🔒](https://www.diepresse.com/41548076/die-spuren-fuehren-zum-fsb-grossbritannien-macht-russland-fuer-cyberangriff-verantwortlich)
+
+### WordPress-Plug-in Popup Maker verteilt Backdoor
+
+Der Hinweis-Feed des Plug-ins mit über 600.000 Installationen wurde kompromittiert, Angreifer installierten darüber Backdoors. Betreiber sollten ihre Installationen prüfen und aktualisieren.
+
+→ [heise Security](https://www.heise.de/news/WordPress-Plug-in-Popup-Maker-Hinweis-Feed-kompromittiert-Backdoor-verteilt-11559091.html)
 
 ## Wissenschaft
 
-### Ältester Elefantenschlachtplatz der Welt in Äthiopien
+### Echte Grabkammer von Pharao Sahure entdeckt
 
-Der Fundplatz zeigt, wie Frühmenschen vor rund 2,6 Millionen Jahren eine große Fleischressource nutzten.
+In der rund 4.500 Jahre alten Pyramide von Abusir fand ein Team hinter der bisher als Grab gedeuteten Kammer den eigentlichen Raum. Der seit 1837 als Grabkammer geltende Raum war demnach nur eine Vorkammer.
 
-→ [SRF](https://www.srf.ch/wissen/mensch/ein-festmahl-fuer-fruehmenschen-aeltester-elefantenschlachtplatz-der-welt-entdeckt)
-
-### KI verändert die Mathematik
-
-Das Jahr 2026 brachte spektakuläre Entdeckungen mit Hilfe von KI-Modellen, die das Forschungsfeld erschüttern und bereits Auswirkungen auf die Disziplin haben.
-
-→ [Der Standard](https://www.derstandard.at/story/3000000353508/wie-das-jahr-2026-die-mathematik-fuer-immer-veraenderte?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000354140/pharao-sahuras-eigentliche-grabkammer-in-4500-jahre-alter-pyramide-entdeckt?ref=rss)
 
 ## Nahost
 
-### Israel: Lapid schließt Palästinenserstaat auf Jahre aus
+### Israel setzt Untersuchungskommission zum 7. Oktober ein
 
-Israels neuer Außenminister kündigte zugleich bessere Beziehungen zu den Palästinensern an und will der Siedlergewalt im Westjordanland ein Ende setzen. Ministerpräsident Eisenkot will zudem eine staatliche Untersuchungskommission zum 7. Oktober 2023 einsetzen, auch zur Verantwortung Netanjahus.
+Die neue Regierung unter Ministerpräsident Eisenkot beschloss eine staatliche Kommission zum Hamas-Überfall 2023, seiner Vorgeschichte und dem Gaza-Krieg. Die Vorgängerregierung unter Netanjahu hatte sich dagegen gewehrt; dessen Führung dürfte nun unter Druck geraten.
 
-→ [ORF](https://orf.at/stories/3450933/) · [Der Standard](https://www.derstandard.at/story/3000000353980/israels-neuer-au223enminister-schlie223t-pal228stinenserstaat-auf-jahre-aus?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000353944/israel-will-untersuchungskommission-zu-7-oktober-2023-einsetzen?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000354067/israel-setzt-untersuchungskommission-zum-7-oktober-ein?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html) · [The Guardian](https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks)
 
-### Iran meldet Minenexplosionen bei fünf Tankern, USA dementieren
+### Libanon: US-Plan für Koalition, erster israelischer Angriff unter Eisenkot
 
-Die Revolutionsgarden sagen, fünf Schiffe seien in der Straße von Hormus trotz US-Begleitung auf Seeminen gelaufen. Das US-Zentralkommando weist das zurück.
+Die USA wollen Beirut mit einer internationalen Koalition unterstützen, ein israelischer Abzug bleibt an die Entwaffnung der Hisbollah geknüpft. Zugleich griff Israel Ziele im Libanon an, um nach eigenen Angaben Waffenproduktion in der Bekaa-Region zu stoppen.
 
-→ [ORF](https://orf.at/stories/3450931/) · [Die Presse](https://www.diepresse.com/41546778/iran-meldet-minenexplosionen-bei-fuenf-tankern-usa-dementieren) · [ORF](https://orf.at/stories/3450949/)
+→ [Der Standard](https://www.derstandard.at/story/3000000354032/neue-us-plaene-fuer-den-libanon-hoffnung-mit-sprengpotenzial?ref=rss) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss)
 
 ## USA
 
-### G20-Gipfel in Miami: Trump, Xi und Putin per Video
+### Richter weist Anklage gegen Ex-FBI-Chef Comey ab
 
-Trump hat nur 19 Länder eingeladen, aber Russland. Putin wird per Video zugeschaltet, Selenskyj ist nicht eingeladen. Im Mittelpunkt steht ein Treffen mit Xi, der Handelskrieg-Waffenstillstand soll verlängert werden.
+Ein Bundesrichter wies das Verfahren wegen der Weitergabe geheimer Informationen ab, die Anklage kam laut Gericht nach Ablauf der Verjährungsfrist. Trump kündigte an, die Vorwürfe erneut einzubringen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353726/trump-laedt-nur-19-laender-zum-g20-gipfel-ein-sehr-wohl-aber-russland?ref=rss) · [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000353990/putin-soll-bei-g20-gipfel-per-video-zugeschaltet-werden?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41542408/g-20-gipfel-wird-zur-buehne-fuer-einen-deal-zwischen-donald-trump-und-xi-jinping)
+→ [ORF](https://orf.at/stories/3451063/) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss)
 
-### Trump droht Veto gegen Verteidigungsgesetz an
+### USA erhöhen Druck auf Kuba
 
-Er schließt ein Veto aus, falls Beschränkungen für die Finanzierung des Iran-Kriegs enthalten sind. Das Gesetz sieht Rekordausgaben von 1,15 Billionen Dollar vor.
+Laut Berichten drohen die USA mit einer Intervention und bieten der kubanischen Führung ein Exil in der Türkei an. Washington könnte noch im Dezember grünes Licht für eine Militäroperation geben; bestätigt ist das nicht.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353996/trump-schlie223t-veto-gegen-verteidigungsgesetz-nicht-aus?ref=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/trump-veto-gegen-verteidigungsgesetz-moeglich-art-689144)
+→ [Tagesschau](https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html) · [Die Presse 🔒](https://www.diepresse.com/41547224/in-kuba-wird-etwas-geschehen-stuerzen-die-usa-noch-vor-silvester-das-regime-in-havanna)
