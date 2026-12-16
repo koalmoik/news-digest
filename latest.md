@@ -1,143 +1,137 @@
-# Morgen-Digest · Dienstag, 15. Dezember 2026
+# Morgen-Digest · Mittwoch, 16. Dezember 2026
 
-_Beim G20-Gipfel in Miami konfrontieren die Europäer Putin, der sich nur per Video zuschaltet; in Serbien und China fordern eine Explosion und ein Erdbeben viele Opfer. In Österreich ist die Justizreform um die Bundesstaatsanwaltschaft gescheitert._
+_Im Korruptionsprozess gegen Siegfried Wolf und Ex-Finanzminister Schelling gab es Freisprüche, beim G20-Gipfel in Miami blieben Ukraine und Klima in der Abschlusserklärung unerwähnt. Dazu beschloss das EU-Parlament die Lockerung des Verbrenner-Aus._
 
 ## Innenpolitik
 
-### Bundesstaatsanwaltschaft: ÖVP beendet die Verhandlungen
+### Wolf und Schelling im Korruptionsprozess freigesprochen
 
-Die ÖVP hat die Gespräche über eine Bundesstaatsanwaltschaft für beendet erklärt, die Justizreform ist damit vorerst gescheitert. Justizministerin Sporrer (SPÖ) hätte weiterverhandelt und sieht im Parlament weiterhin eine mögliche Mehrheit für eine unabhängige Weisungsspitze.
+Im Prozess um eine Steuernachsicht für den Industriellen Siegfried Wolf hat das Gericht alle Angeklagten freigesprochen, darunter Ex-Finanzminister Hans Jörg Schelling (ÖVP) und eine Finanzbeamtin. Die WKStA hatte einen "korruptiven Deal" vorgeworfen. Das Urteil ist nicht rechtskräftig.
 
-→ [ORF](https://orf.at/stories/3451047/) · [Der Standard](https://www.derstandard.at/story/3000000354117/wie-die-justizreform-an-der-oevp-zerschellte?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41547372/sporrer-zu-bundesstaatsanwaltschaft-von-mir-aus-haetten-gespraeche-weitergefuehrt-werden-koennen)
+→ [ORF](https://orf.at/stories/3451130/) · [Der Standard](https://www.derstandard.at/story/3000000354225/causa-siegfried-wolf-warum-sprach-das-gericht-alle-angeklagten-freigesprochen?ref=rss) · [Die Presse](https://www.diepresse.com/41553599/siegfried-wolf-und-hans-joerg-schelling-in-korruptionsprozess-freigesprochen)
 
-### Budgetdienst: Bei den Pensionen fehlen bis 2030 Milliarden
+### Pensionspläne bringen deutlich weniger als erhofft
 
-Der Budgetdienst des Parlaments bestätigt eine Zielabweichung bei den Pensionsausgaben. Laut einer Berechnung im Auftrag der Neos dürften bis 2030 mehrere Milliarden Euro im Budget fehlen, zusätzliche Maßnahmen gelten als wahrscheinlich.
+Zwei große Konsolidierungspläne des Sozialministeriums bei den Pensionen entpuppen sich laut Standard als Flop: Dem Beschäftigungspaket für Ältere fehlt die Einigung, die Teilpension wird kaum nachgefragt. Dadurch brechen Einsparungen von rund drei Milliarden Euro weg.
 
-→ [ORF](https://orf.at/stories/3451035/) · [Die Presse](https://www.diepresse.com/41550595/bei-den-pensionen-duerften-bis-2030-mehrere-milliarden-euro-im-budget-fehlen)
+→ [Der Standard](https://www.derstandard.at/story/3000000354203/wie-drei-milliarden-an-einsparungen-bei-den-pensionen-wegbrechen?ref=rss)
 
 ## EU
 
-### EU-Parlament für strengere „Made in Europe“-Vorgaben
+### EU-Parlament stimmt für Lockerung des Verbrenner-Aus
 
-Die Abgeordneten stimmten für höhere europäische Mindestanteile bei geförderten Produkten, die in den kommenden Jahren schrittweise steigen sollen. Damit soll verhindert werden, dass europäische Staatsgelder nach China fließen.
+Eine Mehrheit der Abgeordneten hat für eine Abkehr vom Verbrenner-Aus gestimmt. Nach 2035 sollen weiter neue Verbrenner und Hybridfahrzeuge zugelassen werden können, sofern die EU-Staaten folgen. Zudem soll die Anschaffung emissionsfreier und emissionsarmer Fahrzeuge in Firmenflotten gefördert werden.
 
-→ [ORF](https://orf.at/stories/3451052/) · [Der Standard](https://www.derstandard.at/story/3000000354180/eu-abgeordnete-stimmen-f252r-strengere-made-in-europe-vorgaben?ref=rss) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/european-parliament-agrees-made-in-europe-rules/)
+→ [ORF](https://orf.at/stories/3451113/) · [Der Standard](https://www.derstandard.at/story/3000000354370/eu-parlament-stimmt-fuer-lockerung-des-verbrenner-aus?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html)
 
-### Neue Euro-Banknoten zeigen Vögel und Flüsse
+### Hernández de Cos soll neuer EZB-Chef werden
 
-Die EZB hat die Motive der neuen Euro-Scheine vorgestellt: Vögel und Flüsse statt berühmter Persönlichkeiten. Rund zehn Millionen Menschen hatten abgestimmt; in Umlauf kommen die Scheine frühestens um das Jahr 2030.
+Das EU-Parlament hat für Pablo Hernández de Cos als EZB-Chef gestimmt.
 
-→ [ORF](https://orf.at/stories/3451041/) · [Der Standard](https://www.derstandard.at/story/3000000354074/heute-werden-die-neuen-euro-banknoten-praesentiert-diese-designs-stehen-zur-auswahl?ref=rss) · [Tagesschau](https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html)
+→ [ORF](https://orf.at/stories/3451119/)
 
 ## Welt
 
-### G20 in Miami: Europäer konfrontieren Putin, Trump bremst
+### G20-Gipfel in Miami endet ohne Wort zu Ukraine und Klima
 
-Beim G20-Gipfel auf Trumps Golfresort schaltete sich Putin per Video zu und knüpfte ein Friedensabkommen an Bedingungen; Kanzler Merz griff Russlands Außenminister Lawrow scharf an. Trump nannte den Krieg „absurd“ und sagte, es brauche zwei, um ihn zu beenden. Russland kündigte zudem Waffenruhen über Weihnachten und Neujahr an.
+Die Abschlusserklärung des G20-Gipfels erwähnt weder den Klimawandel noch den Ukraine-Krieg, ein Novum. Europäische Staats- und Regierungschefs wie Merz kritisierten Putin scharf, Trump sagte zum Abschluss, Putin wolle einen Deal, Selenskyj nicht.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354065/putin-per-video-bei-g20-gipfel-trump-will-ueber-handel-krieg-und-frieden-vor-allem-frieden-sprechen?ref=rss) · [ORF](https://orf.at/stories/3451034/) · [ORF](https://orf.at/stories/3451019/)
+→ [Der Standard](https://www.derstandard.at/story/3000000354263/europaeer-kontern-putin-bei-g20-ein-russischer-soldat-ueberlebt-weniger-als-eine-halbe-stunde?ref=rss) · [ZDFheute](https://www.zdfheute.de/politik/ausland/klima-g20-miami-erklaerung-klimawandel-100.html) · [The Guardian](https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches)
 
-### Serbien: Explosion in Sprengstofffabrik bei Belgrad
+### Größter Gefangenenaustausch seit Kriegsbeginn gestartet
 
-Nach den Explosionen im Werk in Barič starben mindestens 14 Menschen, laut BBC-Analyse wurden über 2.000 Gebäude beschädigt oder zerstört. Die Ursache ist ungeklärt; bekannt wurde, dass der Werksdirektor seit Jahren mehr Lagerhallen forderte und der Abstand zum Wohngebiet kritisiert wird.
+Russland und die Ukraine tauschen in Belarus Kriegsgefangene aus, es ist der bislang größte Austausch des Krieges; am Dienstag wurden je rund 500 Soldaten übergeben. Gleichzeitig griff Russland Kiew mit Raketen an, dabei gab es mehrere Tote. Selenskyj bot an, bei einem Kriegsende zurückzutreten.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354111/zu-wenig-platz-warnungen-bei-explodierter-sprengstofffabrik-in-serbien-wurden-ignoriert?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41547358/explosionskatastrophe-in-serbien-hier-haette-nie-so-abnormal-viel-sprengstoff-gelagert-werden-duerfen) · [BBC](https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss)
+→ [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000354176/putin-soll-bei-g20-gipfel-per-video-zugeschaltet-werden?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html) · [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss)
 
-### Erdbeben in Nordwestchina: mehr als 60 Tote
+### AfD-Ministerpräsident Siegmund kündigt "Remigrations"-Stelle an
 
-Im Nordwesten Chinas, in der Provinz Gansu, kamen bei einem Erdbeben mindestens 62 Menschen ums Leben, über 120 wurden verletzt. Schnee, Frost und Erdrutsche erschweren die Suche nach Verschütteten in der ärmsten Region des Landes.
+In seiner ersten Regierungserklärung in Sachsen-Anhalt kündigte Ulrich Siegmund eine Stelle für "Remigration" in der Staatskanzlei und einen harten Sparkurs an. Es gibt breite Kritik, auch weil seine Pläne laut Tagesschau vage blieben.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353994/mindestens-39-tote-bei-erdbeben-im-nordwesten-chinas?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html) · [BBC](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000354315/afd-ministerpraesident-siegmund-schafft-neue-stelle-fuer-remigration-in-seiner-staatskanzlei?ref=rss) · [Tagesschau](https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html) · [Tagesschau](https://www.tagesschau.de/inland/siegmund-regierungserklaerung-102.html)
 
 ## Wirtschaft
 
-### Uniqa kauft türkischen Kfz-Versicherer Hepiyi
+### Handels-KV: Gehälter steigen um 2,9 Prozent
 
-Die Uniqa übernimmt zunächst 75,66 Prozent an der Hepiyi Sigorta und zahlt dafür 734 Millionen Euro. Das digitale Unternehmen betreut rund drei Millionen Kunden mit nur 180 Mitarbeitern.
+Nach fünf Verhandlungsrunden und Warnstreiks haben sich die Sozialpartner auf einen neuen Kollektivvertrag im Handel geeinigt. Die Gehälter steigen um 2,9 Prozent und damit unter der Inflation.
 
-→ [ORF](https://orf.at/stories/3451049/) · [Der Standard](https://www.derstandard.at/story/3000000354178/-uniqa-252bernimmt-t252rkischen-kfz-versicherer-f252r-734-mio-euro?ref=rss) · [Die Presse](https://www.diepresse.com/41550855/uniqa-uebernimmt-tuerkischen-kfz-versicherer-fuer-734-mio-euro)
-
-### USA schließen Handelsabkommen mit Indien und Vietnam
-
-Am Rande des G20-Gipfels unterzeichneten die USA Abkommen mit Indien und Vietnam. Indien soll in fünf Jahren US-Waren im Wert von 500 Milliarden Dollar kaufen; laut Trump sinken die Zölle auf US-Exporte.
-
-→ [ORF](https://orf.at/stories/3451058/) · [BBC](https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss) · [Al Jazeera](https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss)
+→ [ORF](https://orf.at/stories/3451128/) · [Der Standard](https://www.derstandard.at/story/3000000354202/handels-kvgehaelter-steigen-um-29-prozent?ref=rss) · [Die Presse](https://www.diepresse.com/41554304/gehaelter-im-handel-steigen-um-2-9-prozent)
 
 ## Klima
 
-### El Niño: Notstand in Ecuador, Dengue-Alarm in Peru
+### Österreich will wieder Strom exportieren
 
-Ecuador rief wegen Starkregen, Erdrutschen und Überschwemmungen einen dreimonatigen Notstand aus, Peru einen Gesundheitsnotstand wegen eines Dengue-Ausbruchs. Das Phänomen fällt heuer so stark aus, dass es laut Klimaforschern die Messskala überschreitet.
+Wirtschaftsminister Wolfgang Hattmannsdorfer (ÖVP) hat einen neuen Fahrplan für den Energiebereich vorgestellt. Er setzt auf Elektrifizierung und weniger Abhängigkeit von fossilen Energieträgern statt auf Wasserstoff; die Ziele gelten als ambitioniert.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000353995/ecuador-ruft-dreimonatigen-nationalen-notstand-wegen-el-ni241o-aus?ref=rss) · [ORF](https://orf.at/stories/3451053/) · [Deutsche Welle](https://www.dw.com/de/ecuador-ruft-wegen-el-niño-den-nationalen-notstand-aus/a-80220552?maca=de-rss-de-all-1119-rdf)
+→ [ORF](https://orf.at/stories/3451115/) · [Der Standard](https://www.derstandard.at/story/3000000354368/wasserstoff-nation-war-gestern-oevp-wirtschaftsminister-verabschiedet-sich-von-alten-dogmen?ref=rss)
 
 ## Tech/KI
 
-### Stundenlange Störung bei Instagram, Facebook und WhatsApp
+### Trump lehnt globale KI-Regulierung ab
 
-Die Meta-Dienste waren weltweit mehrere Stunden gestört, nach Angaben von Downdetector meldeten über 40.000 Nutzer Probleme. Meta hat die Ursache behoben und erklärt, es habe keinen Cyberangriff gegeben.
+US-Präsident Trump hat internationale Regeln für Künstliche Intelligenz zurückgewiesen und will stattdessen einen Ansatz zwischen den USA und China. Großbritannien wirbt dagegen für ein freiwilliges internationales Sicherheitsabkommen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354001/zahlreiche-st246rungen-bei-meta-diensten-gemeldet?ref=rss) · [Tagesschau](https://www.tagesschau.de/wirtschaft/unternehmen/meta-stoerungen-100.html) · [The Guardian](https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia)
+→ [ORF](https://orf.at/stories/3451148/) · [France 24](https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach) · [The Guardian](https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement)
 
-### Italienische Richterin schrieb 27 Urteile mit ChatGPT
+### EU gibt Teslas teilautonomes Fahrassistenzsystem frei
 
-Vor der Disziplinarkammer des Obersten Gerichtsrats läuft ein erstmaliges Verfahren gegen eine Richterin eines Berufungsgerichts. Sie soll 27 Urteile mit Hilfe von ChatGPT verfasst haben.
+Eine qualifizierte Mehrheit der EU-Staaten hat für die Zulassung von Teslas Assistenzsystem gestimmt, das Fahrer weiterhin beaufsichtigen müssen. Damit kann Tesla es EU-weit anbieten.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354061/eklat-in-italien-richterin-verfasste-urteile-mit-chatgpt?ref=rss) · [Die Presse](https://www.diepresse.com/41548178/27-urteile-auf-dem-pruefstand-italienische-richterin-verfasste-urteile-mit-chatgpt)
+→ [Der Standard](https://www.derstandard.at/story/3000000354320/eu-gibt-gr252nes-licht-f252r-teslas-teilautonomes-fahrassistenzsystem?ref=rss) · [Tagesschau](https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html) · [France 24](https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval)
 
 ## IT-Security
 
-### Schlag gegen Ransomware-Gruppe Akira
+### Schlag gegen Ransomware-Gruppe Akira: 300 Server offline
 
-Nach rund drei Jahren Vorbereitung beschlagnahmten Behörden in 13 Ländern koordiniert etwa 300 Server und Kryptowährung in Millionenhöhe. Akira gilt als eine der erfolgreichsten Cybercrime-Gruppen seit 2023; die Schweiz unterstützte die Ermittlungen.
+Nach dreijähriger Vorbereitung haben Behörden in 13 Ländern Hunderte Server und Kryptowährung im Millionenwert der Ransomware-Bande Akira beschlagnahmt. Die Gruppe hat weltweit Tausende Firmen angegriffen.
 
-→ [heise Security](https://www.heise.de/news/300-Server-offline-Schlag-gegen-Ransomwarebande-Akira-11560735.html) · [The Record](https://therecord.media/akira-ransomware-takedown) · [SRF](https://www.srf.ch/news/international/cyberkriminalitaet-internationaler-schlag-gegen-akira-hacker-mit-schweizer-hilfe)
+→ [heise Security](https://www.heise.de/news/300-Server-offline-Schlag-gegen-Ransomwarebande-Akira-11560735.html) · [SRF](https://www.srf.ch/news/international/schlag-gegen-cyber-erpresser-wer-steckt-hinter-der-hackergruppe-akira)
 
-### Großbritannien macht FSB für Cyberangriff auf Energiesektor verantwortlich
+### NemesIIS-Lücke: Massenangriffe auf ASP.NET-Anwendungen
 
-Premier Burnham beschuldigt den russischen Geheimdienst, im Juni den britischen Energiesektor angegriffen zu haben. Es ist der erste bekannte Angriff dieser Art; London kündigt eine „robuste Antwort“ an.
+Eine Schwachstelle in Microsofts Webserver-Umfeld (ASP.NET) führte zu tausenden übernommenen Systemen, betroffen waren auch Atomforscher, die NASA und dutzende US-Behörden. Sicherheitsfirmen sehen darin einen Vorgeschmack auf KI-beschleunigte Ausnutzung.
 
-→ [Tagesschau](https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html) · [The Guardian](https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector) · [Die Presse 🔒](https://www.diepresse.com/41548076/die-spuren-fuehren-zum-fsb-grossbritannien-macht-russland-fuer-cyberangriff-verantwortlich)
+→ [heise Security](https://www.heise.de/news/Microsoft-Luecke-Angreifer-dringen-bei-Atomforschern-und-NASA-ein-11560763.html) · [Der Standard](https://www.derstandard.at/story/3000000354275/massenhafte-angriffe-auf-microsoft-luecke-sind-bloss-ein-erster-vorgeschmack-auf-das-ki-zeitalter?ref=rss)
 
-### WordPress-Plug-in Popup Maker verteilt Backdoor
+### Exchange-Online-Lücke ermöglichte Spoofing von über 100 Marken
 
-Der Hinweis-Feed des Plug-ins mit über 600.000 Installationen wurde kompromittiert, Angreifer installierten darüber Backdoors. Betreiber sollten ihre Installationen prüfen und aktualisieren.
+Seit Oktober lief eine Phishing-Kampagne, die über eine Schwachstelle in Exchange Online mehr als 100 Marken fälschte. Zudem will Microsoft künftig kein Legacy-BIOS mehr unterstützen, UEFI wird Pflicht.
 
-→ [heise Security](https://www.heise.de/news/WordPress-Plug-in-Popup-Maker-Hinweis-Feed-kompromittiert-Backdoor-verteilt-11559091.html)
+→ [heise online](https://www.heise.de/news/Angreifer-faelschten-ueber-100-Marken-durch-Exchange-Online-Spoofing-Luecke-11561019.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [heise online](https://www.heise.de/news/Microsoft-verpennt-Support-Ende-und-deinstalliert-MS365-App-Updates-11560791.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
 
 ## Wissenschaft
 
-### Echte Grabkammer von Pharao Sahure entdeckt
+### Europa will eigenständig Astronauten ins All bringen
 
-In der rund 4.500 Jahre alten Pyramide von Abusir fand ein Team hinter der bisher als Grab gedeuteten Kammer den eigentlichen Raum. Der seit 1837 als Grabkammer geltende Raum war demnach nur eine Vorkammer.
+Die europäischen Minister haben in Rom den Start eines eigenen bemannten Raumfahrtprogramms ohne NASA und SpaceX beschlossen. Das auf rund ein Jahrzehnt angelegte Projekt soll etwa 10 Milliarden Euro kosten, 260 Millionen Euro fließen zunächst in die Vorbereitung.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354140/pharao-sahuras-eigentliche-grabkammer-in-4500-jahre-alter-pyramide-entdeckt?ref=rss)
+→ [Tagesschau](https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html) · [BBC](https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss) · [The Guardian](https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa)
 
 ## Nahost
 
-### Israel setzt Untersuchungskommission zum 7. Oktober ein
+### EU und neue israelische Regierung wollen Beziehungen kitten
 
-Die neue Regierung unter Ministerpräsident Eisenkot beschloss eine staatliche Kommission zum Hamas-Überfall 2023, seiner Vorgeschichte und dem Gaza-Krieg. Die Vorgängerregierung unter Netanjahu hatte sich dagegen gewehrt; dessen Führung dürfte nun unter Druck geraten.
+EU-Außenbeauftragte Kallas traf in Israel den neuen Außenminister Yair Lapid, der Maßnahmen gegen Siedlergewalt versprach. Beide Seiten wollen die belasteten Beziehungen reparieren, die neue Regierung unter Gadi Eisenkot treibt aber weiter den Siedlungsausbau voran.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354067/israel-setzt-untersuchungskommission-zum-7-oktober-ein?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html) · [The Guardian](https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks)
+→ [SRF](https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-israels-neue-regierung-und-eu-hoffen-auf-einen-neuanfang) · [BBC](https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame)
 
-### Libanon: US-Plan für Koalition, erster israelischer Angriff unter Eisenkot
+### Huthis greifen Saudi-Arabien an, Vorfälle in Hormus häufen sich
 
-Die USA wollen Beirut mit einer internationalen Koalition unterstützen, ein israelischer Abzug bleibt an die Entwaffnung der Hisbollah geknüpft. Zugleich griff Israel Ziele im Libanon an, um nach eigenen Angaben Waffenproduktion in der Bekaa-Region zu stoppen.
+Die Huthis geben an, sechs Ziele in Saudi-Arabien angegriffen zu haben, darunter Hafen von Jeddah und eine Raffinerie in Riad. In der Straße von Hormus häufen sich zudem Explosionen und Vorfälle an Schiffen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354032/neue-us-plaene-fuer-den-libanon-hoffnung-mit-sprengpotenzial?ref=rss) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000354431/huthis-griffen-nach-eigenen-angaben-sechs-ziele-in-saudi-arabien-an?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000354343/erneut-vorf228lle-in-stra223e-von-hormuz?ref=rss)
 
 ## USA
 
-### Richter weist Anklage gegen Ex-FBI-Chef Comey ab
+### Grenzschutzbeamter wegen Tod von Alex Pretti angeklagt
 
-Ein Bundesrichter wies das Verfahren wegen der Weitergabe geheimer Informationen ab, die Anklage kam laut Gericht nach Ablauf der Verjährungsfrist. Trump kündigte an, die Vorwürfe erneut einzubringen.
+Knapp ein Jahr nach den Schüssen in Minnesota ist der Beamte Jesus Ochoa wegen Mordes zweiten Grades angeklagt. Er soll achtmal auf den Krankenpfleger Alex Pretti geschossen haben; Behörden hatten zunächst von Notwehr gesprochen.
 
-→ [ORF](https://orf.at/stories/3451063/) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss)
+→ [ORF](https://orf.at/stories/3451161/) · [Der Standard](https://www.derstandard.at/story/3000000354446/t246dliche-sch252sse-in-minnesota-beamter-angeklagt?ref=rss) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss)
 
-### USA erhöhen Druck auf Kuba
+### FDA lässt ersten Bluttest zur Krebsfrüherkennung zu
 
-Laut Berichten drohen die USA mit einer Intervention und bieten der kubanischen Führung ein Exil in der Türkei an. Washington könnte noch im Dezember grünes Licht für eine Militäroperation geben; bestätigt ist das nicht.
+Die US-Arzneibehörde hat den Galleri-Test zugelassen. Experten warnen, er habe 60 Prozent der Krebsfälle übersehen und liefere falsch-positive Ergebnisse, er solle andere Vorsorge nicht ersetzen.
 
-→ [Tagesschau](https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html) · [Die Presse 🔒](https://www.diepresse.com/41547224/in-kuba-wird-etwas-geschehen-stuerzen-die-usa-noch-vor-silvester-das-regime-in-havanna)
+→ [The Guardian](https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda) · [Ars Technica](https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/)
