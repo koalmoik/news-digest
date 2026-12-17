@@ -1,0 +1,400 @@
+{
+ "date": "2026-12-17",
+ "title": "Morgen-Digest · Donnerstag, 17. Dezember 2026",
+ "generated": "2026-12-17T06:06+01:00",
+ "intro": "Die EU-Staats- und Regierungschefs haben den Spanier Pablo Hernández de Cos zum neuen EZB-Chef ernannt und das Freihandelsabkommen mit Indien unterzeichnet. Der UN-Sicherheitsrat findet weiter keinen Nachfolger für Guterres, und Israel hat in Syrien versehentlich vier UN-Soldaten getötet.",
+ "topics": [
+  {
+   "name": "Innenpolitik",
+   "items": [
+    {
+     "id": "2026-12-17-01",
+     "title": "Doskozil erhält nach Kehlkopf-Entfernung Strahlentherapie",
+     "summary": "Der burgenländische Landeshauptmann Hans Peter Doskozil leidet an einer Krebserkrankung im Rachenraum. Nachdem ihm bereits der Kehlkopf entfernt wurde, wird er nun im Rachenraum mit Strahlentherapie weiterbehandelt.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354487/doskozil-bekommt-strahlentherapie-wegen-erkrankung-im-rachenraum?ref=rss"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451245/"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-02",
+     "title": "Ministerrat beschließt zentrales Verwaltungsstrafregister",
+     "summary": "Behörden sollen künftig zentral auf Verwaltungsstrafen zugreifen können. Die Gesetzesvorlage geht nun in Begutachtung.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451210/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354602/ministerrat-beschloss-verwaltungsstrafregister?ref=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "EU",
+   "items": [
+    {
+     "id": "2026-12-17-03",
+     "title": "EU und Indien unterzeichnen Freihandelsabkommen",
+     "summary": "Nach knapp 20 Jahren Verhandlungen haben die EU und Indien ihr Handelsabkommen unterzeichnet. Es öffnet der EU einen riesigen Markt; als Hauptgewinner gilt die Autoindustrie. Für das Inkrafttreten müssen noch weitere Hürden genommen werden.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451238/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354625/handelsabkommen-zwischen-eu-und-indien-unterzeichnet?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41554666/eu-und-indien-unterzeichnen-handelsabkommen-mit-viel-licht-und-etwas-schatten",
+       "paywall": true
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-04",
+     "title": "Spanier Hernández de Cos wird neuer EZB-Präsident",
+     "summary": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum Nachfolger von Christine Lagarde ernannt. Er übernimmt im Februar; Lagarde tritt zum 7. Februar 2027 vorzeitig ab. Der 51-Jährige war lange Notenbanker.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451262/"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41557697/spanier-hernandez-de-cos-wird-im-februar-neuer-ezb-praesident"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-05",
+     "title": "EU-Gipfel: Ukraine-Beitritt soll vorankommen, Budget vertagt",
+     "summary": "Die Staats- und Regierungschefs wollen die Beitrittsverhandlungen mit der Ukraine weiter voranbringen. Die Einigung über den EU-Budgetrahmen und Ukraine-Finanzierung wurde auf einen Gipfel am 21. Jänner 2027 verschoben.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451267/"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
+      },
+      {
+       "name": "Politico Europe",
+       "url": "https://www.politico.eu/article/eu-summit-tough-stuff-next-year/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Welt",
+   "items": [
+    {
+     "id": "2026-12-17-06",
+     "title": "Selenskyj wirft Trump Parteinahme für Russland vor",
+     "summary": "Nach dem G20-Gipfel in Miami sagte Trump, Putin wolle einen Deal, Selenskyj dagegen nicht, und forderte Neuwahlen in der Ukraine. Selenskyj entgegnete, Trump stehe auf der Seite Russlands. Zuvor hatte er seinen Rücktritt für ein Kriegsende angeboten.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451265/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354500/selenskyjs-ruecktrittsangebot-wird-ihm-angesichts-von-trumps-missgunst-keine-pluspunkte-bringen?ref=rss"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-all-1119-rdf"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-07",
+     "title": "UNO droht Führungsvakuum bei Guterres-Nachfolge",
+     "summary": "Zwei Wochen vor dem regulären Amtsende von Generalsekretär Guterres einigte sich der Sicherheitsrat auch in der elften Abstimmung nicht auf einen Nachfolger. Eine Übergangslösung wird wahrscheinlicher.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451258/"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41557701/uneinigkeit-ueber-guterres-nachfolge-uno-koennte-interimistischen-generalsekretaer-bekommen"
+      },
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/ausland/un-chef-guterres-nachfolge-abstimmung-uneinigkeit-100.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wirtschaft",
+   "items": [
+    {
+     "id": "2026-12-17-08",
+     "title": "EZB dürfte Leitzins zum dritten Mal heuer anheben",
+     "summary": "Die Märkte erwarten am Donnerstag wegen der hohen Inflation eine Anhebung der Leitzinsen von 2,5 auf 2,75 Prozent. Es wäre die dritte Erhöhung in diesem Jahr.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451204/"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-09",
+     "title": "Firmenpleiten in Österreich erstmals seit 2005 über 7.000",
+     "summary": "Der KSV1870 rechnet für heuer mit einem Plus der Insolvenzanmeldungen von 2,9 Prozent gegenüber 2025, getrieben von einer Zunahme im vierten Quartal. Auch für das kommende Jahr dürfte die Lage angespannt bleiben.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354531/zahl-der-firmenpleiten-duerfte-heuer-erstmals-seit-2005-bei-ueber-7000-liegen?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41553484/die-zahl-der-insolvenzen-steigt-doch-das-groessere-problem-mit-den-firmenpleiten-ist-ein-anderes",
+       "paywall": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Klima",
+   "items": [
+    {
+     "id": "2026-12-17-10",
+     "title": "El Niño: Korallenriffen droht großflächige Bleiche",
+     "summary": "Mehr als 90 Prozent der tropischen Korallenriffe vor Australien, in Asien und Afrika könnten in den nächsten sechs Monaten bleichen. Der Pazifik hat sich ungewöhnlich stark erwärmt; die Folgen könnten bis nach Europa reichen.",
+     "sources": [
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354600/wie-der-extreme-el-nino-europas-winter-beeinflussen-koennte?ref=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tech/KI",
+   "items": [
+    {
+     "id": "2026-12-17-11",
+     "title": "Google zahlt eine Milliarde Dollar wegen KI an Schulen",
+     "summary": "Google einigt sich mit der US-Handelsbehörde FTC auf einen Vergleich über eine Milliarde Dollar. Schulen dürfen die Google-Suche künftig auch ohne KI-Funktionen nutzen.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451264/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
+      },
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-12",
+     "title": "Vier US-Bundesstaaten klagen große KI-Labore",
+     "summary": "Die Generalstaatsanwälte verlangen verpflichtende Sicherheitsmaßnahmen und eine Haftung der Anbieter für Schäden ihrer Modelle. Die Klage richtet sich unter anderem gegen OpenAI, Anthropic, Meta und Google.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451231/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "IT-Security",
+   "items": [
+    {
+     "id": "2026-12-17-13",
+     "title": "Staatsschutz Ziel KI-generierter Cyberangriffe",
+     "summary": "Laut Innenministerium traf eine internationale Angriffswelle Anfang Dezember auch einen Teil des Netzwerks der Direktion Staatsschutz. Im Fokus standen Sicherheitslücken in Microsoft-Technologien.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354618/staatsschutz-wuki-generierten-angriffen-betroffen?ref=rss"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451234/"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41557550/oesterreichs-staatsschutz-von-ki-gestuetzten-cyberangriffen-betroffen"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-14",
+     "title": "Wurm „NemesIIS“ verbreitet sich auf anfälligen IIS-Servern",
+     "summary": "Eset hat einen Wurm entdeckt, der die Sicherheitslücke „NemesIIS“ in Microsofts IIS ausnutzt. Laut CISA setzen Ransomware-Gruppen die Lücke ein und installieren Schadsoftware teils binnen einer Minute nach dem Eindringen.",
+     "sources": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/NemesIIS-Wurm-befaellt-anfaellige-IIS-Server-11562528.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      },
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS"
+      },
+      {
+       "name": "CERT.at",
+       "url": "https://www.cert.at/de/tagesberichte/2026/12/tagesberichte-16122026"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-15",
+     "title": "Aktive Angriffe auf OnlyOffice, NetScaler und vCenter",
+     "summary": "Aktuell werden Sicherheitslücken in OnlyOffice, Citrix NetScaler und VMware vCenter ausgenutzt. Admins sollten verfügbare Updates rasch einspielen.",
+     "sources": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Angriffe-auf-Luecken-in-OnlyOffice-NetScaler-und-vCenter-11562407.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wissenschaft",
+   "items": [
+    {
+     "id": "2026-12-17-16",
+     "title": "Nasa-Sonde entdeckt Struktur am Rand des Sonnensystems",
+     "summary": "Das „Filament“ könnte auf riesige Wirbel im Sonnenwind zurückgehen. Das deutet darauf hin, dass die Schutzblase um Sonne und Planeten gewellt ist und sich ständig umbaut.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354350/nasa-sonde-entdeckt-unbekannte-struktur-am-rand-des-sonnensystems?ref=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nahost",
+   "items": [
+    {
+     "id": "2026-12-17-17",
+     "title": "Israelischer Beschuss tötet vier UN-Soldaten in Syrien",
+     "summary": "Die israelische Armee traf nach eigenen Angaben „versehentlich“ eine UN-Einrichtung im Süden Syriens. Getötet wurden mindestens vier nepalesische Blauhelmsoldaten. Israels Ministerpräsident Eisenkot ordnete eine Untersuchung an.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451260/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354633/-medien-uno-soldaten-bei-israelischem-beschuss-in-syrien-get246tet?ref=rss"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-18",
+     "title": "Israel genehmigt Tausende Wohnungen im Westjordanland",
+     "summary": "Laut einer NGO gibt es auch unter der neuen Regierung von Gadi Eisenkot grünes Licht für den Bau Tausender Wohnungen in Siedlungen. Zudem erhielten drei Außenposten offiziellen Status.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451266/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354662/ngo-israel-genehmigt-bau-von-tausenden-wohnungen-im-westjordanland?ref=rss"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "USA",
+   "items": [
+    {
+     "id": "2026-12-17-19",
+     "title": "Trump legt Veto gegen Epstein-Gesetz ein",
+     "summary": "Trump blockierte kurz vor Fristende ein Gesetz zur Herausgabe weiterer Epstein-Akten. Der Kongress kann das Veto wegen der großen Mehrheiten bei der Abstimmung voraussichtlich überstimmen.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451269/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-17-20",
+     "title": "Nvidia-Affäre: Nun ermittelt auch New York",
+     "summary": "Nach Kalifornien untersucht auch New Yorks Generalstaatsanwältin, was das Nvidia-Management über Konzernchef Huangs Affäre wusste. Berichten zufolge räumte Huang vor dem Kongress weitere Affären ein.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451254/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000354657/nvidia-skandal-nach-kalifornien-ermittelt-auch-new-york?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41557653/nach-kalifornien-leitet-nun-auch-new-york-ermittlungen-im-fall-nvidia-ein"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

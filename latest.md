@@ -1,137 +1,143 @@
-# Morgen-Digest · Mittwoch, 16. Dezember 2026
+# Morgen-Digest · Donnerstag, 17. Dezember 2026
 
-_Im Korruptionsprozess gegen Siegfried Wolf und Ex-Finanzminister Schelling gab es Freisprüche, beim G20-Gipfel in Miami blieben Ukraine und Klima in der Abschlusserklärung unerwähnt. Dazu beschloss das EU-Parlament die Lockerung des Verbrenner-Aus._
+_Die EU-Staats- und Regierungschefs haben den Spanier Pablo Hernández de Cos zum neuen EZB-Chef ernannt und das Freihandelsabkommen mit Indien unterzeichnet. Der UN-Sicherheitsrat findet weiter keinen Nachfolger für Guterres, und Israel hat in Syrien versehentlich vier UN-Soldaten getötet._
 
 ## Innenpolitik
 
-### Wolf und Schelling im Korruptionsprozess freigesprochen
+### Doskozil erhält nach Kehlkopf-Entfernung Strahlentherapie
 
-Im Prozess um eine Steuernachsicht für den Industriellen Siegfried Wolf hat das Gericht alle Angeklagten freigesprochen, darunter Ex-Finanzminister Hans Jörg Schelling (ÖVP) und eine Finanzbeamtin. Die WKStA hatte einen "korruptiven Deal" vorgeworfen. Das Urteil ist nicht rechtskräftig.
+Der burgenländische Landeshauptmann Hans Peter Doskozil leidet an einer Krebserkrankung im Rachenraum. Nachdem ihm bereits der Kehlkopf entfernt wurde, wird er nun im Rachenraum mit Strahlentherapie weiterbehandelt.
 
-→ [ORF](https://orf.at/stories/3451130/) · [Der Standard](https://www.derstandard.at/story/3000000354225/causa-siegfried-wolf-warum-sprach-das-gericht-alle-angeklagten-freigesprochen?ref=rss) · [Die Presse](https://www.diepresse.com/41553599/siegfried-wolf-und-hans-joerg-schelling-in-korruptionsprozess-freigesprochen)
+→ [Der Standard](https://www.derstandard.at/story/3000000354487/doskozil-bekommt-strahlentherapie-wegen-erkrankung-im-rachenraum?ref=rss) · [ORF](https://orf.at/stories/3451245/)
 
-### Pensionspläne bringen deutlich weniger als erhofft
+### Ministerrat beschließt zentrales Verwaltungsstrafregister
 
-Zwei große Konsolidierungspläne des Sozialministeriums bei den Pensionen entpuppen sich laut Standard als Flop: Dem Beschäftigungspaket für Ältere fehlt die Einigung, die Teilpension wird kaum nachgefragt. Dadurch brechen Einsparungen von rund drei Milliarden Euro weg.
+Behörden sollen künftig zentral auf Verwaltungsstrafen zugreifen können. Die Gesetzesvorlage geht nun in Begutachtung.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354203/wie-drei-milliarden-an-einsparungen-bei-den-pensionen-wegbrechen?ref=rss)
+→ [ORF](https://orf.at/stories/3451210/) · [Der Standard](https://www.derstandard.at/story/3000000354602/ministerrat-beschloss-verwaltungsstrafregister?ref=rss)
 
 ## EU
 
-### EU-Parlament stimmt für Lockerung des Verbrenner-Aus
+### EU und Indien unterzeichnen Freihandelsabkommen
 
-Eine Mehrheit der Abgeordneten hat für eine Abkehr vom Verbrenner-Aus gestimmt. Nach 2035 sollen weiter neue Verbrenner und Hybridfahrzeuge zugelassen werden können, sofern die EU-Staaten folgen. Zudem soll die Anschaffung emissionsfreier und emissionsarmer Fahrzeuge in Firmenflotten gefördert werden.
+Nach knapp 20 Jahren Verhandlungen haben die EU und Indien ihr Handelsabkommen unterzeichnet. Es öffnet der EU einen riesigen Markt; als Hauptgewinner gilt die Autoindustrie. Für das Inkrafttreten müssen noch weitere Hürden genommen werden.
 
-→ [ORF](https://orf.at/stories/3451113/) · [Der Standard](https://www.derstandard.at/story/3000000354370/eu-parlament-stimmt-fuer-lockerung-des-verbrenner-aus?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html)
+→ [ORF](https://orf.at/stories/3451238/) · [Der Standard](https://www.derstandard.at/story/3000000354625/handelsabkommen-zwischen-eu-und-indien-unterzeichnet?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41554666/eu-und-indien-unterzeichnen-handelsabkommen-mit-viel-licht-und-etwas-schatten)
 
-### Hernández de Cos soll neuer EZB-Chef werden
+### Spanier Hernández de Cos wird neuer EZB-Präsident
 
-Das EU-Parlament hat für Pablo Hernández de Cos als EZB-Chef gestimmt.
+Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum Nachfolger von Christine Lagarde ernannt. Er übernimmt im Februar; Lagarde tritt zum 7. Februar 2027 vorzeitig ab. Der 51-Jährige war lange Notenbanker.
 
-→ [ORF](https://orf.at/stories/3451119/)
+→ [ORF](https://orf.at/stories/3451262/) · [Die Presse](https://www.diepresse.com/41557697/spanier-hernandez-de-cos-wird-im-februar-neuer-ezb-praesident) · [Tagesschau](https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html)
+
+### EU-Gipfel: Ukraine-Beitritt soll vorankommen, Budget vertagt
+
+Die Staats- und Regierungschefs wollen die Beitrittsverhandlungen mit der Ukraine weiter voranbringen. Die Einigung über den EU-Budgetrahmen und Ukraine-Finanzierung wurde auf einen Gipfel am 21. Jänner 2027 verschoben.
+
+→ [ORF](https://orf.at/stories/3451267/) · [Tagesschau](https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html) · [Politico Europe](https://www.politico.eu/article/eu-summit-tough-stuff-next-year/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
 
 ## Welt
 
-### G20-Gipfel in Miami endet ohne Wort zu Ukraine und Klima
+### Selenskyj wirft Trump Parteinahme für Russland vor
 
-Die Abschlusserklärung des G20-Gipfels erwähnt weder den Klimawandel noch den Ukraine-Krieg, ein Novum. Europäische Staats- und Regierungschefs wie Merz kritisierten Putin scharf, Trump sagte zum Abschluss, Putin wolle einen Deal, Selenskyj nicht.
+Nach dem G20-Gipfel in Miami sagte Trump, Putin wolle einen Deal, Selenskyj dagegen nicht, und forderte Neuwahlen in der Ukraine. Selenskyj entgegnete, Trump stehe auf der Seite Russlands. Zuvor hatte er seinen Rücktritt für ein Kriegsende angeboten.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354263/europaeer-kontern-putin-bei-g20-ein-russischer-soldat-ueberlebt-weniger-als-eine-halbe-stunde?ref=rss) · [ZDFheute](https://www.zdfheute.de/politik/ausland/klima-g20-miami-erklaerung-klimawandel-100.html) · [The Guardian](https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches)
+→ [ORF](https://orf.at/stories/3451265/) · [Der Standard](https://www.derstandard.at/story/3000000354500/selenskyjs-ruecktrittsangebot-wird-ihm-angesichts-von-trumps-missgunst-keine-pluspunkte-bringen?ref=rss) · [Deutsche Welle](https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-all-1119-rdf)
 
-### Größter Gefangenenaustausch seit Kriegsbeginn gestartet
+### UNO droht Führungsvakuum bei Guterres-Nachfolge
 
-Russland und die Ukraine tauschen in Belarus Kriegsgefangene aus, es ist der bislang größte Austausch des Krieges; am Dienstag wurden je rund 500 Soldaten übergeben. Gleichzeitig griff Russland Kiew mit Raketen an, dabei gab es mehrere Tote. Selenskyj bot an, bei einem Kriegsende zurückzutreten.
+Zwei Wochen vor dem regulären Amtsende von Generalsekretär Guterres einigte sich der Sicherheitsrat auch in der elften Abstimmung nicht auf einen Nachfolger. Eine Übergangslösung wird wahrscheinlicher.
 
-→ [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000354176/putin-soll-bei-g20-gipfel-per-video-zugeschaltet-werden?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html) · [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss)
-
-### AfD-Ministerpräsident Siegmund kündigt "Remigrations"-Stelle an
-
-In seiner ersten Regierungserklärung in Sachsen-Anhalt kündigte Ulrich Siegmund eine Stelle für "Remigration" in der Staatskanzlei und einen harten Sparkurs an. Es gibt breite Kritik, auch weil seine Pläne laut Tagesschau vage blieben.
-
-→ [Der Standard](https://www.derstandard.at/story/3000000354315/afd-ministerpraesident-siegmund-schafft-neue-stelle-fuer-remigration-in-seiner-staatskanzlei?ref=rss) · [Tagesschau](https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html) · [Tagesschau](https://www.tagesschau.de/inland/siegmund-regierungserklaerung-102.html)
+→ [ORF](https://orf.at/stories/3451258/) · [Die Presse](https://www.diepresse.com/41557701/uneinigkeit-ueber-guterres-nachfolge-uno-koennte-interimistischen-generalsekretaer-bekommen) · [ZDFheute](https://www.zdfheute.de/politik/ausland/un-chef-guterres-nachfolge-abstimmung-uneinigkeit-100.html)
 
 ## Wirtschaft
 
-### Handels-KV: Gehälter steigen um 2,9 Prozent
+### EZB dürfte Leitzins zum dritten Mal heuer anheben
 
-Nach fünf Verhandlungsrunden und Warnstreiks haben sich die Sozialpartner auf einen neuen Kollektivvertrag im Handel geeinigt. Die Gehälter steigen um 2,9 Prozent und damit unter der Inflation.
+Die Märkte erwarten am Donnerstag wegen der hohen Inflation eine Anhebung der Leitzinsen von 2,5 auf 2,75 Prozent. Es wäre die dritte Erhöhung in diesem Jahr.
 
-→ [ORF](https://orf.at/stories/3451128/) · [Der Standard](https://www.derstandard.at/story/3000000354202/handels-kvgehaelter-steigen-um-29-prozent?ref=rss) · [Die Presse](https://www.diepresse.com/41554304/gehaelter-im-handel-steigen-um-2-9-prozent)
+→ [ORF](https://orf.at/stories/3451204/) · [Tagesschau](https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html)
+
+### Firmenpleiten in Österreich erstmals seit 2005 über 7.000
+
+Der KSV1870 rechnet für heuer mit einem Plus der Insolvenzanmeldungen von 2,9 Prozent gegenüber 2025, getrieben von einer Zunahme im vierten Quartal. Auch für das kommende Jahr dürfte die Lage angespannt bleiben.
+
+→ [Der Standard](https://www.derstandard.at/story/3000000354531/zahl-der-firmenpleiten-duerfte-heuer-erstmals-seit-2005-bei-ueber-7000-liegen?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41553484/die-zahl-der-insolvenzen-steigt-doch-das-groessere-problem-mit-den-firmenpleiten-ist-ein-anderes)
 
 ## Klima
 
-### Österreich will wieder Strom exportieren
+### El Niño: Korallenriffen droht großflächige Bleiche
 
-Wirtschaftsminister Wolfgang Hattmannsdorfer (ÖVP) hat einen neuen Fahrplan für den Energiebereich vorgestellt. Er setzt auf Elektrifizierung und weniger Abhängigkeit von fossilen Energieträgern statt auf Wasserstoff; die Ziele gelten als ambitioniert.
+Mehr als 90 Prozent der tropischen Korallenriffe vor Australien, in Asien und Afrika könnten in den nächsten sechs Monaten bleichen. Der Pazifik hat sich ungewöhnlich stark erwärmt; die Folgen könnten bis nach Europa reichen.
 
-→ [ORF](https://orf.at/stories/3451115/) · [Der Standard](https://www.derstandard.at/story/3000000354368/wasserstoff-nation-war-gestern-oevp-wirtschaftsminister-verabschiedet-sich-von-alten-dogmen?ref=rss)
+→ [France 24](https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming) · [Der Standard](https://www.derstandard.at/story/3000000354600/wie-der-extreme-el-nino-europas-winter-beeinflussen-koennte?ref=rss)
 
 ## Tech/KI
 
-### Trump lehnt globale KI-Regulierung ab
+### Google zahlt eine Milliarde Dollar wegen KI an Schulen
 
-US-Präsident Trump hat internationale Regeln für Künstliche Intelligenz zurückgewiesen und will stattdessen einen Ansatz zwischen den USA und China. Großbritannien wirbt dagegen für ein freiwilliges internationales Sicherheitsabkommen.
+Google einigt sich mit der US-Handelsbehörde FTC auf einen Vergleich über eine Milliarde Dollar. Schulen dürfen die Google-Suche künftig auch ohne KI-Funktionen nutzen.
 
-→ [ORF](https://orf.at/stories/3451148/) · [France 24](https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach) · [The Guardian](https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement)
+→ [ORF](https://orf.at/stories/3451264/) · [The Guardian](https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools) · [Ars Technica](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/)
 
-### EU gibt Teslas teilautonomes Fahrassistenzsystem frei
+### Vier US-Bundesstaaten klagen große KI-Labore
 
-Eine qualifizierte Mehrheit der EU-Staaten hat für die Zulassung von Teslas Assistenzsystem gestimmt, das Fahrer weiterhin beaufsichtigen müssen. Damit kann Tesla es EU-weit anbieten.
+Die Generalstaatsanwälte verlangen verpflichtende Sicherheitsmaßnahmen und eine Haftung der Anbieter für Schäden ihrer Modelle. Die Klage richtet sich unter anderem gegen OpenAI, Anthropic, Meta und Google.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354320/eu-gibt-gr252nes-licht-f252r-teslas-teilautonomes-fahrassistenzsystem?ref=rss) · [Tagesschau](https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html) · [France 24](https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval)
+→ [ORF](https://orf.at/stories/3451231/) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety) · [BBC](https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss)
 
 ## IT-Security
 
-### Schlag gegen Ransomware-Gruppe Akira: 300 Server offline
+### Staatsschutz Ziel KI-generierter Cyberangriffe
 
-Nach dreijähriger Vorbereitung haben Behörden in 13 Ländern Hunderte Server und Kryptowährung im Millionenwert der Ransomware-Bande Akira beschlagnahmt. Die Gruppe hat weltweit Tausende Firmen angegriffen.
+Laut Innenministerium traf eine internationale Angriffswelle Anfang Dezember auch einen Teil des Netzwerks der Direktion Staatsschutz. Im Fokus standen Sicherheitslücken in Microsoft-Technologien.
 
-→ [heise Security](https://www.heise.de/news/300-Server-offline-Schlag-gegen-Ransomwarebande-Akira-11560735.html) · [SRF](https://www.srf.ch/news/international/schlag-gegen-cyber-erpresser-wer-steckt-hinter-der-hackergruppe-akira)
+→ [Der Standard](https://www.derstandard.at/story/3000000354618/staatsschutz-wuki-generierten-angriffen-betroffen?ref=rss) · [ORF](https://orf.at/stories/3451234/) · [Die Presse](https://www.diepresse.com/41557550/oesterreichs-staatsschutz-von-ki-gestuetzten-cyberangriffen-betroffen)
 
-### NemesIIS-Lücke: Massenangriffe auf ASP.NET-Anwendungen
+### Wurm „NemesIIS“ verbreitet sich auf anfälligen IIS-Servern
 
-Eine Schwachstelle in Microsofts Webserver-Umfeld (ASP.NET) führte zu tausenden übernommenen Systemen, betroffen waren auch Atomforscher, die NASA und dutzende US-Behörden. Sicherheitsfirmen sehen darin einen Vorgeschmack auf KI-beschleunigte Ausnutzung.
+Eset hat einen Wurm entdeckt, der die Sicherheitslücke „NemesIIS“ in Microsofts IIS ausnutzt. Laut CISA setzen Ransomware-Gruppen die Lücke ein und installieren Schadsoftware teils binnen einer Minute nach dem Eindringen.
 
-→ [heise Security](https://www.heise.de/news/Microsoft-Luecke-Angreifer-dringen-bei-Atomforschern-und-NASA-ein-11560763.html) · [Der Standard](https://www.derstandard.at/story/3000000354275/massenhafte-angriffe-auf-microsoft-luecke-sind-bloss-ein-erster-vorgeschmack-auf-das-ki-zeitalter?ref=rss)
+→ [heise online](https://www.heise.de/news/NemesIIS-Wurm-befaellt-anfaellige-IIS-Server-11562528.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [The Record](https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS) · [CERT.at](https://www.cert.at/de/tagesberichte/2026/12/tagesberichte-16122026)
 
-### Exchange-Online-Lücke ermöglichte Spoofing von über 100 Marken
+### Aktive Angriffe auf OnlyOffice, NetScaler und vCenter
 
-Seit Oktober lief eine Phishing-Kampagne, die über eine Schwachstelle in Exchange Online mehr als 100 Marken fälschte. Zudem will Microsoft künftig kein Legacy-BIOS mehr unterstützen, UEFI wird Pflicht.
+Aktuell werden Sicherheitslücken in OnlyOffice, Citrix NetScaler und VMware vCenter ausgenutzt. Admins sollten verfügbare Updates rasch einspielen.
 
-→ [heise online](https://www.heise.de/news/Angreifer-faelschten-ueber-100-Marken-durch-Exchange-Online-Spoofing-Luecke-11561019.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [heise online](https://www.heise.de/news/Microsoft-verpennt-Support-Ende-und-deinstalliert-MS365-App-Updates-11560791.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
+→ [heise online](https://www.heise.de/news/Angriffe-auf-Luecken-in-OnlyOffice-NetScaler-und-vCenter-11562407.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
 
 ## Wissenschaft
 
-### Europa will eigenständig Astronauten ins All bringen
+### Nasa-Sonde entdeckt Struktur am Rand des Sonnensystems
 
-Die europäischen Minister haben in Rom den Start eines eigenen bemannten Raumfahrtprogramms ohne NASA und SpaceX beschlossen. Das auf rund ein Jahrzehnt angelegte Projekt soll etwa 10 Milliarden Euro kosten, 260 Millionen Euro fließen zunächst in die Vorbereitung.
+Das „Filament“ könnte auf riesige Wirbel im Sonnenwind zurückgehen. Das deutet darauf hin, dass die Schutzblase um Sonne und Planeten gewellt ist und sich ständig umbaut.
 
-→ [Tagesschau](https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html) · [BBC](https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss) · [The Guardian](https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa)
+→ [Der Standard](https://www.derstandard.at/story/3000000354350/nasa-sonde-entdeckt-unbekannte-struktur-am-rand-des-sonnensystems?ref=rss)
 
 ## Nahost
 
-### EU und neue israelische Regierung wollen Beziehungen kitten
+### Israelischer Beschuss tötet vier UN-Soldaten in Syrien
 
-EU-Außenbeauftragte Kallas traf in Israel den neuen Außenminister Yair Lapid, der Maßnahmen gegen Siedlergewalt versprach. Beide Seiten wollen die belasteten Beziehungen reparieren, die neue Regierung unter Gadi Eisenkot treibt aber weiter den Siedlungsausbau voran.
+Die israelische Armee traf nach eigenen Angaben „versehentlich“ eine UN-Einrichtung im Süden Syriens. Getötet wurden mindestens vier nepalesische Blauhelmsoldaten. Israels Ministerpräsident Eisenkot ordnete eine Untersuchung an.
 
-→ [SRF](https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-israels-neue-regierung-und-eu-hoffen-auf-einen-neuanfang) · [BBC](https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame)
+→ [ORF](https://orf.at/stories/3451260/) · [Der Standard](https://www.derstandard.at/story/3000000354633/-medien-uno-soldaten-bei-israelischem-beschuss-in-syrien-get246tet?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss)
 
-### Huthis greifen Saudi-Arabien an, Vorfälle in Hormus häufen sich
+### Israel genehmigt Tausende Wohnungen im Westjordanland
 
-Die Huthis geben an, sechs Ziele in Saudi-Arabien angegriffen zu haben, darunter Hafen von Jeddah und eine Raffinerie in Riad. In der Straße von Hormus häufen sich zudem Explosionen und Vorfälle an Schiffen.
+Laut einer NGO gibt es auch unter der neuen Regierung von Gadi Eisenkot grünes Licht für den Bau Tausender Wohnungen in Siedlungen. Zudem erhielten drei Außenposten offiziellen Status.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354431/huthis-griffen-nach-eigenen-angaben-sechs-ziele-in-saudi-arabien-an?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000354343/erneut-vorf228lle-in-stra223e-von-hormuz?ref=rss)
+→ [ORF](https://orf.at/stories/3451266/) · [Der Standard](https://www.derstandard.at/story/3000000354662/ngo-israel-genehmigt-bau-von-tausenden-wohnungen-im-westjordanland?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government)
 
 ## USA
 
-### Grenzschutzbeamter wegen Tod von Alex Pretti angeklagt
+### Trump legt Veto gegen Epstein-Gesetz ein
 
-Knapp ein Jahr nach den Schüssen in Minnesota ist der Beamte Jesus Ochoa wegen Mordes zweiten Grades angeklagt. Er soll achtmal auf den Krankenpfleger Alex Pretti geschossen haben; Behörden hatten zunächst von Notwehr gesprochen.
+Trump blockierte kurz vor Fristende ein Gesetz zur Herausgabe weiterer Epstein-Akten. Der Kongress kann das Veto wegen der großen Mehrheiten bei der Abstimmung voraussichtlich überstimmen.
 
-→ [ORF](https://orf.at/stories/3451161/) · [Der Standard](https://www.derstandard.at/story/3000000354446/t246dliche-sch252sse-in-minnesota-beamter-angeklagt?ref=rss) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss)
+→ [ORF](https://orf.at/stories/3451269/) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto)
 
-### FDA lässt ersten Bluttest zur Krebsfrüherkennung zu
+### Nvidia-Affäre: Nun ermittelt auch New York
 
-Die US-Arzneibehörde hat den Galleri-Test zugelassen. Experten warnen, er habe 60 Prozent der Krebsfälle übersehen und liefere falsch-positive Ergebnisse, er solle andere Vorsorge nicht ersetzen.
+Nach Kalifornien untersucht auch New Yorks Generalstaatsanwältin, was das Nvidia-Management über Konzernchef Huangs Affäre wusste. Berichten zufolge räumte Huang vor dem Kongress weitere Affären ein.
 
-→ [The Guardian](https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda) · [Ars Technica](https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/)
+→ [ORF](https://orf.at/stories/3451254/) · [Der Standard](https://www.derstandard.at/story/3000000354657/nvidia-skandal-nach-kalifornien-ermittelt-auch-new-york?ref=rss) · [Die Presse](https://www.diepresse.com/41557653/nach-kalifornien-leitet-nun-auch-new-york-ermittlungen-im-fall-nvidia-ein)
