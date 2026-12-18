@@ -1,143 +1,143 @@
-# Morgen-Digest · Donnerstag, 17. Dezember 2026
+# Morgen-Digest · Freitag, 18. Dezember 2026
 
-_Die EU-Staats- und Regierungschefs haben den Spanier Pablo Hernández de Cos zum neuen EZB-Chef ernannt und das Freihandelsabkommen mit Indien unterzeichnet. Der UN-Sicherheitsrat findet weiter keinen Nachfolger für Guterres, und Israel hat in Syrien versehentlich vier UN-Soldaten getötet._
+_Der US-Kongress hat Trumps Veto gegen die Freigabe weiterer Epstein-Akten überstimmt, die EZB hebt die Leitzinsen zum dritten Mal heuer an. In Österreich bleiben Syrer-Rückkehr und Wehrdienst Thema, die Konjunktur erholt sich, aber die Einkommen sinken._
 
 ## Innenpolitik
 
-### Doskozil erhält nach Kehlkopf-Entfernung Strahlentherapie
+### Meinl-Reisinger und Karner in Damaskus: Syrer-Rückkehr im Fokus
 
-Der burgenländische Landeshauptmann Hans Peter Doskozil leidet an einer Krebserkrankung im Rachenraum. Nachdem ihm bereits der Kehlkopf entfernt wurde, wird er nun im Rachenraum mit Strahlentherapie weiterbehandelt.
+Außenministerin Meinl-Reisinger und Innenminister Karner haben zwei Jahre nach dem Sturz des Assad-Regimes Damaskus besucht, um die Rückkehr von Syrern zu forcieren. Die syrische Seite pocht auf Freiwilligkeit und stellt Bedingungen. Karner reiste anschließend nach Jordanien, um auch dort die Stabilisierung Syriens und die Rückkehr zu besprechen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354487/doskozil-bekommt-strahlentherapie-wegen-erkrankung-im-rachenraum?ref=rss) · [ORF](https://orf.at/stories/3451245/)
+→ [ORF](https://orf.at/stories/3451325/) · [Die Presse 🔒](https://www.diepresse.com/41537913/oesterreich-will-rueckkehr-der-syrer-forcieren-doch-damaskus-stellt-bedingungen) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/karner-in-jordanien-gemeinsamer-einsatz-fuer-syrer-rueckkehr-art-689987)
 
-### Ministerrat beschließt zentrales Verwaltungsstrafregister
+### Wehrdienst: Zwei Modelle nebeneinander, erste Längerdiener ab Herbst
 
-Behörden sollen künftig zentral auf Verwaltungsstrafen zugreifen können. Die Gesetzesvorlage geht nun in Begutachtung.
+2027 rücken Rekruten sowohl zum alten sechsmonatigen als auch zum neuen neunmonatigen Wehrdienst ein. Die beiden Gruppen sollen jeweils in eigenen Verbänden zusammengezogen werden. Die ersten Längerdienenden sollen ab Herbst einrücken.
 
-→ [ORF](https://orf.at/stories/3451210/) · [Der Standard](https://www.derstandard.at/story/3000000354602/ministerrat-beschloss-verwaltungsstrafregister?ref=rss)
+→ [ORF](https://orf.at/stories/3451321/) · [Der Standard](https://www.derstandard.at/story/3000000354789/rekruten-mit-laengerem-und-kuerzerem-wehrdienst-werden-in-verbaenden-gesammelt?ref=rss)
 
 ## EU
 
-### EU und Indien unterzeichnen Freihandelsabkommen
+### EU öffnet letzte Verhandlungsblöcke mit Ukraine und Moldau
 
-Nach knapp 20 Jahren Verhandlungen haben die EU und Indien ihr Handelsabkommen unterzeichnet. Es öffnet der EU einen riesigen Markt; als Hauptgewinner gilt die Autoindustrie. Für das Inkrafttreten müssen noch weitere Hürden genommen werden.
+Die EU öffnet am Freitag die beiden letzten Kapitel in den Beitrittsgesprächen mit der Ukraine und Moldau. Beim Gipfel blieben Hilfszahlungen für Kiew und der EU-Budgetrahmen umstritten und wurden ins neue Jahr verschoben. Kanzler Stocker fehlte wegen einer Geburtstagsfeier in Niederösterreich.
 
-→ [ORF](https://orf.at/stories/3451238/) · [Der Standard](https://www.derstandard.at/story/3000000354625/handelsabkommen-zwischen-eu-und-indien-unterzeichnet?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41554666/eu-und-indien-unterzeichnen-handelsabkommen-mit-viel-licht-und-etwas-schatten)
+→ [Der Standard](https://www.derstandard.at/story/3000000354700/eu-will-beitrittsgespraeche-mit-ukraine-anschieben-kritik-an-reformmangel?ref=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/eu-oeffnet-letzte-verhandlungsbloecke-mit-ukraine-und-moldau-art-689979) · [Die Presse 🔒](https://www.diepresse.com/41557954/eu-chefs-schieben-ukrainehilfe-ins-neue-jahr)
 
-### Spanier Hernández de Cos wird neuer EZB-Präsident
+### 22. Sanktionspaket gegen Russland in Kraft
 
-Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum Nachfolger von Christine Lagarde ernannt. Er übernimmt im Februar; Lagarde tritt zum 7. Februar 2027 vorzeitig ab. Der 51-Jährige war lange Notenbanker.
+Das Paket sperrt russische Teams von Sportwettbewerben auf EU-Boden und sanktioniert weitere 115 Personen und Organisationen. Erstmals gilt auch ein Transaktionsverbot gegen Krypto-Plattformen in Kirgisistan.
 
-→ [ORF](https://orf.at/stories/3451262/) · [Die Presse](https://www.diepresse.com/41557697/spanier-hernandez-de-cos-wird-im-februar-neuer-ezb-praesident) · [Tagesschau](https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html)
-
-### EU-Gipfel: Ukraine-Beitritt soll vorankommen, Budget vertagt
-
-Die Staats- und Regierungschefs wollen die Beitrittsverhandlungen mit der Ukraine weiter voranbringen. Die Einigung über den EU-Budgetrahmen und Ukraine-Finanzierung wurde auf einen Gipfel am 21. Jänner 2027 verschoben.
-
-→ [ORF](https://orf.at/stories/3451267/) · [Tagesschau](https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html) · [Politico Europe](https://www.politico.eu/article/eu-summit-tough-stuff-next-year/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+→ [ORF](https://orf.at/stories/3451318/) · [SRF](https://www.srf.ch/sport/mehr-sport/allgemein/kallas-hoert-auf-zu-toeten-neue-eu-sanktionen-gegen-russland-in-kraft) · [heise online](https://www.heise.de/news/Russland-EU-verhaengt-neues-Sanktionspaket-nimmt-Krypto-Plattformen-ins-Visier-11564955.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
 
 ## Welt
 
-### Selenskyj wirft Trump Parteinahme für Russland vor
+### Burnham will House of Lords durch gewählten Senat ersetzen
 
-Nach dem G20-Gipfel in Miami sagte Trump, Putin wolle einen Deal, Selenskyj dagegen nicht, und forderte Neuwahlen in der Ukraine. Selenskyj entgegnete, Trump stehe auf der Seite Russlands. Zuvor hatte er seinen Rücktritt für ein Kriegsende angeboten.
+Der britische Premier Andy Burnham hat einen Zehnjahresplan vorgelegt, der auch einen nationalen Pflegedienst, günstigere Öffis und mehr Sozialwohnungen vorsieht. Besonders umstritten ist die Abschaffung des Oberhauses, wozu sich auch der Buckingham-Palast zu Wort meldete.
 
-→ [ORF](https://orf.at/stories/3451265/) · [Der Standard](https://www.derstandard.at/story/3000000354500/selenskyjs-ruecktrittsangebot-wird-ihm-angesichts-von-trumps-missgunst-keine-pluspunkte-bringen?ref=rss) · [Deutsche Welle](https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-all-1119-rdf)
+→ [ORF](https://orf.at/stories/3451327/) · [Der Standard](https://www.derstandard.at/story/3000000354814/britischer-premier-burnham-will-house-of-lords-abschaffen?ref=rss) · [The Guardian](https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace)
 
-### UNO droht Führungsvakuum bei Guterres-Nachfolge
+### Rumänien will russische Sabotageakte vereitelt haben
 
-Zwei Wochen vor dem regulären Amtsende von Generalsekretär Guterres einigte sich der Sicherheitsrat auch in der elften Abstimmung nicht auf einen Nachfolger. Eine Übergangslösung wird wahrscheinlicher.
+Das rumänische Verteidigungsministerium meldet mehrere verhinderte Sabotageversuche mit mutmaßlich russischem Hintergrund. Ziele waren unter anderem ein wichtiger Nato-Luftwaffenstützpunkt, Hersteller von Drohnen und Sprengstoff sowie Energieanlagen.
 
-→ [ORF](https://orf.at/stories/3451258/) · [Die Presse](https://www.diepresse.com/41557701/uneinigkeit-ueber-guterres-nachfolge-uno-koennte-interimistischen-generalsekretaer-bekommen) · [ZDFheute](https://www.zdfheute.de/politik/ausland/un-chef-guterres-nachfolge-abstimmung-uneinigkeit-100.html)
+→ [ORF](https://orf.at/stories/3451351/) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss)
 
 ## Wirtschaft
 
-### EZB dürfte Leitzins zum dritten Mal heuer anheben
+### EZB erhöht Leitzins auf 2,75 Prozent
 
-Die Märkte erwarten am Donnerstag wegen der hohen Inflation eine Anhebung der Leitzinsen von 2,5 auf 2,75 Prozent. Es wäre die dritte Erhöhung in diesem Jahr.
+Die Europäische Zentralbank hat den Leitzins heuer zum dritten Mal angehoben, von 2,5 auf 2,75 Prozent, und rechnet mit höherer Inflation und schwächerem Wachstum. Der Spanier Hernández de Cos wird Nachfolger von Christine Lagarde, die zum 7. Februar 2027 vorzeitig abtritt.
 
-→ [ORF](https://orf.at/stories/3451204/) · [Tagesschau](https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html)
+→ [ORF](https://orf.at/stories/3451322/) · [Der Standard](https://www.derstandard.at/story/3000000354685/ezb-erhoeht-zinsen-lagarde-macht-kredite-noch-einmal-teurer?ref=rss) · [SRF](https://www.srf.ch/news/wirtschaft/europaeische-zentralbank-spanier-hernandez-de-cos-wird-neuer-ezb-praesident)
 
-### Firmenpleiten in Österreich erstmals seit 2005 über 7.000
+### Wifo und IHS: Konjunktur erholt sich, Einkommen sinken
 
-Der KSV1870 rechnet für heuer mit einem Plus der Insolvenzanmeldungen von 2,9 Prozent gegenüber 2025, getrieben von einer Zunahme im vierten Quartal. Auch für das kommende Jahr dürfte die Lage angespannt bleiben.
+Trotz des Irankriegs entwickelt sich die heimische Wirtschaft laut Prognose robust, getragen auch vom KI-Boom in der Industrie. Die Einkommen der Haushalte sinken 2026 aber real um rund zwei Prozent, die Inflation liegt bei 3,1 Prozent.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354531/zahl-der-firmenpleiten-duerfte-heuer-erstmals-seit-2005-bei-ueber-7000-liegen?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41553484/die-zahl-der-insolvenzen-steigt-doch-das-groessere-problem-mit-den-firmenpleiten-ist-ein-anderes)
+→ [Der Standard](https://www.derstandard.at/story/3000000354725/einkommen-sinken-der-aufschwung-ist-da-kommt-aber-nicht-bei-den-haushalten-an?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41556393/neue-prognosen-wirtschaft-erholt-sich-aber-einkommen-sinken-um-zwei-prozent) · [Der Standard](https://www.derstandard.at/story/3000000354529/inflation-bei-31-prozent-teure-treibstoffe-bescheren-oelkonzernen-ueppige-gewinne?ref=rss)
 
 ## Klima
 
-### El Niño: Korallenriffen droht großflächige Bleiche
+### UN-Klimaschadensfonds zahlt erstmals aus
 
-Mehr als 90 Prozent der tropischen Korallenriffe vor Australien, in Asien und Afrika könnten in den nächsten sechs Monaten bleichen. Der Pazifik hat sich ungewöhnlich stark erwärmt; die Folgen könnten bis nach Europa reichen.
+Der Fonds für Klimaschäden gibt 84 Millionen Dollar an Armenien, die Elfenbeinküste, Jamaika, Somalia und Vanuatu frei, ausgewählt unter 119 Ländern. Das deckt laut Kampagnen weniger als drei Prozent des Bedarfs.
 
-→ [France 24](https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming) · [Der Standard](https://www.derstandard.at/story/3000000354600/wie-der-extreme-el-nino-europas-winter-beeinflussen-koennte?ref=rss)
+→ [ORF](https://orf.at/stories/3451315/) · [BBC](https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss)
 
 ## Tech/KI
 
-### Google zahlt eine Milliarde Dollar wegen KI an Schulen
+### EU verhängt Rekordstrafe von 1,91 Milliarden Euro gegen TikTok
 
-Google einigt sich mit der US-Handelsbehörde FTC auf einen Vergleich über eine Milliarde Dollar. Schulen dürfen die Google-Suche künftig auch ohne KI-Funktionen nutzen.
+Die EU-Kommission wirft TikTok vor, mit süchtig machendem Design Kinder und Jugendliche nicht ausreichend zu schützen. Endloses Scrollen muss abgeschaltet werden, wirksame Bildschirmzeit-Pausen sind nötig. TikTok will Berufung einlegen.
 
-→ [ORF](https://orf.at/stories/3451264/) · [The Guardian](https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools) · [Ars Technica](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/)
+→ [ORF](https://orf.at/stories/3451316/) · [Der Standard](https://www.derstandard.at/story/3000000354809/eu-verlangt-umbau-von-tiktok-und-verhaengt-19-milliarden-euro-strafe?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss)
 
-### Vier US-Bundesstaaten klagen große KI-Labore
+### Google zahlt eine Milliarde Dollar wegen KI-Suche an Schulen
 
-Die Generalstaatsanwälte verlangen verpflichtende Sicherheitsmaßnahmen und eine Haftung der Anbieter für Schäden ihrer Modelle. Die Klage richtet sich unter anderem gegen OpenAI, Anthropic, Meta und Google.
+Google hat in den USA eine Version seiner Suchmaschine mit KI-Funktionen für Schulen verpflichtend gemacht. Im Vergleich zahlt der Konzern eine Milliarde Dollar und darf Schulen nicht mehr dazu zwingen.
 
-→ [ORF](https://orf.at/stories/3451231/) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety) · [BBC](https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss)
+→ [Tagesschau](https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html) · [The Record](https://therecord.media/google-ai-overview-ftc)
 
 ## IT-Security
 
-### Staatsschutz Ziel KI-generierter Cyberangriffe
+### CISA meldet Angriffe auf 22 Lücken, u. a. Cisco ASA, FortiWeb, Veeam, SAP
 
-Laut Innenministerium traf eine internationale Angriffswelle Anfang Dezember auch einen Teil des Netzwerks der Direktion Staatsschutz. Im Fokus standen Sicherheitslücken in Microsoft-Technologien.
+Die US-Behörde CISA hat aktive Ausnutzung von 22 Schwachstellen bestätigt. Betroffen sind unter anderem Backup-Software, Firewalls und Webserver. Admins sollten die betroffenen Produkte umgehend patchen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354618/staatsschutz-wuki-generierten-angriffen-betroffen?ref=rss) · [ORF](https://orf.at/stories/3451234/) · [Die Presse](https://www.diepresse.com/41557550/oesterreichs-staatsschutz-von-ki-gestuetzten-cyberangriffen-betroffen)
+→ [heise online](https://www.heise.de/news/Angriffe-auf-22-Luecken-etwa-in-Cisco-ASA-FortiWeb-Veeam-und-SAP-11563882.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
 
-### Wurm „NemesIIS“ verbreitet sich auf anfälligen IIS-Servern
+### PHP schließt fünf kritische Lücken in allen unterstützten Versionen
 
-Eset hat einen Wurm entdeckt, der die Sicherheitslücke „NemesIIS“ in Microsofts IIS ausnutzt. Laut CISA setzen Ransomware-Gruppen die Lücke ein und installieren Schadsoftware teils binnen einer Minute nach dem Eindringen.
+Das PHP-Projekt hat Sicherheitsupdates für alle unterstützten Versionen veröffentlicht. Die kritischen Schwachstellen betreffen vor allem Nicht-Standard-Konfigurationen, die Entwickler drängen zu raschem Upgrade.
 
-→ [heise online](https://www.heise.de/news/NemesIIS-Wurm-befaellt-anfaellige-IIS-Server-11562528.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [The Record](https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS) · [CERT.at](https://www.cert.at/de/tagesberichte/2026/12/tagesberichte-16122026)
+→ [CERT.at](https://www.cert.at/de/aktuelles/2026/12/php-schwachstellen-dezember-2026) · [heise online](https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
 
-### Aktive Angriffe auf OnlyOffice, NetScaler und vCenter
+### Alberta: Cyberangriff auf Provinzregierung, Daten von über fünf Millionen Einwohnern
 
-Aktuell werden Sicherheitslücken in OnlyOffice, Citrix NetScaler und VMware vCenter ausgenutzt. Admins sollten verfügbare Updates rasch einspielen.
+Die kanadische Provinz Alberta warnte mehr als fünf Millionen Einwohner vor einem Cyberangriff, bei dem persönliche Daten abgeflossen sind.
 
-→ [heise online](https://www.heise.de/news/Angriffe-auf-Luecken-in-OnlyOffice-NetScaler-und-vCenter-11562407.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
+→ [The Record](https://therecord.media/canada-alberta-cyberattack-data)
 
 ## Wissenschaft
 
-### Nasa-Sonde entdeckt Struktur am Rand des Sonnensystems
+### Gravitationswellen zeigen Schwarze Löcher, die es nicht geben sollte
 
-Das „Filament“ könnte auf riesige Wirbel im Sonnenwind zurückgehen. Das deutet darauf hin, dass die Schutzblase um Sonne und Planeten gewellt ist und sich ständig umbaut.
+Ein neu entdecktes Paar mit 77 und 52 Sonnenmassen liegt in einem Massenbereich, den sterbende Sterne nach gängiger Theorie nicht erreichen sollten. Das stellt Modelle der Sternentwicklung infrage.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354350/nasa-sonde-entdeckt-unbekannte-struktur-am-rand-des-sonnensystems?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000354631/neue-gravitationswellen-offenbaren-schwarze-loecher-die-eigentlich-zu-schwer-sind?ref=rss)
+
+### Urtümliche Galaxie stellt Modelle der ersten Sterne infrage
+
+In der Galaxie UMP-DLA-1, 1,1 Milliarden Jahre nach dem Urknall, können auf herkömmlichem Weg keine Sterne entstehen. Für die Astronomie ist das ein Glücksfall, um Theorien zu testen.
+
+→ [heise online](https://www.heise.de/news/Urtuemlichste-Galaxie-bringt-Modelle-der-ersten-Sterne-ins-Wanken-11564452.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
 
 ## Nahost
 
-### Israelischer Beschuss tötet vier UN-Soldaten in Syrien
+### Vier UN-Blauhelme bei israelischem Beschuss in Syrien getötet
 
-Die israelische Armee traf nach eigenen Angaben „versehentlich“ eine UN-Einrichtung im Süden Syriens. Getötet wurden mindestens vier nepalesische Blauhelmsoldaten. Israels Ministerpräsident Eisenkot ordnete eine Untersuchung an.
+Israels Armee gibt an, versehentlich auf eine UN-Einrichtung gefeuert zu haben; vier Nepalesen starben. UN-Generalsekretär Guterres verurteilte die Tötung, Nepal verlangt Aufklärung. Der Sicherheitsrat verlängerte das UNDOF-Mandat und forderte Israels Abzug aus Südsyrien.
 
-→ [ORF](https://orf.at/stories/3451260/) · [Der Standard](https://www.derstandard.at/story/3000000354633/-medien-uno-soldaten-bei-israelischem-beschuss-in-syrien-get246tet?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss)
+→ [ORF](https://orf.at/stories/3451350/) · [SRF](https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-nepal-verlangt-aufklaerung-zum-tod-von-uno-friedenssoldaten) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss)
 
-### Israel genehmigt Tausende Wohnungen im Westjordanland
+### Iran-Krieg: Rekord an angegriffenen Öltankern bei Hormus
 
-Laut einer NGO gibt es auch unter der neuen Regierung von Gadi Eisenkot grünes Licht für den Bau Tausender Wohnungen in Siedlungen. Zudem erhielten drei Außenposten offiziellen Status.
+Iran hat binnen 24 Stunden mindestens acht Öltanker getroffen, so viele an einem Tag wie seit Beginn des US-israelischen Kriegs nicht. Die hohen Spritpreise bleiben ein Treiber der Inflation.
 
-→ [ORF](https://orf.at/stories/3451266/) · [Der Standard](https://www.derstandard.at/story/3000000354662/ngo-israel-genehmigt-bau-von-tausenden-wohnungen-im-westjordanland?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government)
+→ [Al Jazeera](https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss)
 
 ## USA
 
-### Trump legt Veto gegen Epstein-Gesetz ein
+### Kongress überstimmt Trumps Veto zu den Epstein-Akten
 
-Trump blockierte kurz vor Fristende ein Gesetz zur Herausgabe weiterer Epstein-Akten. Der Kongress kann das Veto wegen der großen Mehrheiten bei der Abstimmung voraussichtlich überstimmen.
+Repräsentantenhaus und Senat haben Trumps Veto gegen den Epstein Files Transparency Act II mit überwältigender Mehrheit gekippt, es gab insgesamt nur sechs Gegenstimmen. Das Gesetz ist damit auch ohne seine Unterschrift in Kraft, die Regierung muss weitere Akten veröffentlichen.
 
-→ [ORF](https://orf.at/stories/3451269/) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto)
+→ [Der Standard](https://www.derstandard.at/story/3000000354878/us-repraesentantenhaus-ueberstimmt-trumps-veto-zu-veroeffnetlichung-epstein-akten?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills)
 
-### Nvidia-Affäre: Nun ermittelt auch New York
+### Nvidia-Skandal: Lutnick kündigt Anklage gegen Alice Huang an
 
-Nach Kalifornien untersucht auch New Yorks Generalstaatsanwältin, was das Nvidia-Management über Konzernchef Huangs Affäre wusste. Berichten zufolge räumte Huang vor dem Kongress weitere Affären ein.
+Handelsminister Lutnick sagte im Senat, die Geliebte von Nvidia-Chef Huang werde „sehr bald“ angeklagt. Im Mittelpunkt steht, wie Nvidia-Chips nach China gelangten. Justizminister Blanche widersprach der Ankündigung, und Lutnick wurde parteiübergreifend scharf befragt.
 
-→ [ORF](https://orf.at/stories/3451254/) · [Der Standard](https://www.derstandard.at/story/3000000354657/nvidia-skandal-nach-kalifornien-ermittelt-auch-new-york?ref=rss) · [Die Presse](https://www.diepresse.com/41557653/nach-kalifornien-leitet-nun-auch-new-york-ermittlungen-im-fall-nvidia-ein)
+→ [Der Standard](https://www.derstandard.at/story/3000000354880/us-minister-anklage-gegen-chinesische-geliebte-von-nvidia-chef?ref=rss) · [Die Presse](https://www.diepresse.com/41560972/anklage-gegen-alice-huang-im-nvidia-skandal-fallen-sich-die-us-minister-gegenseitig-in-den-ruecken) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia)
