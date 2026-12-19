@@ -1,143 +1,143 @@
-# Morgen-Digest · Freitag, 18. Dezember 2026
+# Morgen-Digest · Samstag, 19. Dezember 2026
 
-_Der US-Kongress hat Trumps Veto gegen die Freigabe weiterer Epstein-Akten überstimmt, die EZB hebt die Leitzinsen zum dritten Mal heuer an. In Österreich bleiben Syrer-Rückkehr und Wehrdienst Thema, die Konjunktur erholt sich, aber die Einkommen sinken._
+_Der VfGH bringt die geplante Messenger-Überwachung in Österreich ins Wanken, in den USA muss Trump eine Niederlage bei den Epstein-Akten einstecken. International bleiben der Krieg in der Ukraine und die Angriffe in der Straße von Hormus bestimmend._
 
 ## Innenpolitik
 
-### Meinl-Reisinger und Karner in Damaskus: Syrer-Rückkehr im Fokus
+### VfGH-Erkenntnis: Messenger-Überwachung vor dem Aus
 
-Außenministerin Meinl-Reisinger und Innenminister Karner haben zwei Jahre nach dem Sturz des Assad-Regimes Damaskus besucht, um die Rückkehr von Syrern zu forcieren. Die syrische Seite pocht auf Freiwilligkeit und stellt Bedingungen. Karner reiste anschließend nach Jordanien, um auch dort die Stabilisierung Syriens und die Rückkehr zu besprechen.
+Der Verfassungsgerichtshof hat Teile der gesetzlichen Regelung zur Messengerüberwachung aufgehoben und inhaltliche Leitplanken vorgegeben. Die Neos kündigten sofort an, das Projekt in dieser Form nicht weiterzuverfolgen, das Innenministerium verspricht eine rasche Reparatur. Damit steht ein zentrales Vorhaben der Koalition infrage.
 
-→ [ORF](https://orf.at/stories/3451325/) · [Die Presse 🔒](https://www.diepresse.com/41537913/oesterreich-will-rueckkehr-der-syrer-forcieren-doch-damaskus-stellt-bedingungen) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/karner-in-jordanien-gemeinsamer-einsatz-fuer-syrer-rueckkehr-art-689987)
+→ [ORF](https://orf.at/stories/3451425/) · [Der Standard](https://www.derstandard.at/story/3000000355016/messenger-ueberwachung-steht-nach-hoechstgerichts-entscheidung-wohl-vor-dem-aus?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41561901/vfgh-wuerde-messenger-ueberwachung-grundsaetzlich-erlauben-aber-neos-wollen-nun-vom-projekt-abspringen)
 
-### Wehrdienst: Zwei Modelle nebeneinander, erste Längerdiener ab Herbst
+### Ex-WK-Wien-Chef Ruck: Beratervertrag über 8.000 Euro im Monat
 
-2027 rücken Rekruten sowohl zum alten sechsmonatigen als auch zum neuen neunmonatigen Wehrdienst ein. Die beiden Gruppen sollen jeweils in eigenen Verbänden zusammengezogen werden. Die ersten Längerdienenden sollen ab Herbst einrücken.
+Walter Ruck soll sich nach seinem Rücktritt einen Beratervertrag mit dem Wiener Wirtschaftsbund gesichert haben, laut Medienberichten mit rund 8.000 Euro monatlich. Der Fall erhöht den Druck auf die Wirtschaftskammer.
 
-→ [ORF](https://orf.at/stories/3451321/) · [Der Standard](https://www.derstandard.at/story/3000000354789/rekruten-mit-laengerem-und-kuerzerem-wehrdienst-werden-in-verbaenden-gesammelt?ref=rss)
+→ [Die Presse](https://www.diepresse.com/41564063/ex-wiener-wirtschaftskammer-chef-ruck-hatte-geheimen-beratervertrag-fuer-8000-euro-netto) · [Der Standard](https://www.derstandard.at/story/3000000355090/neue-enth252llungen-um-ex-wiener-wirtschaftskammer-chef-ruck-medien?ref=rss)
 
 ## EU
 
-### EU öffnet letzte Verhandlungsblöcke mit Ukraine und Moldau
+### EU öffnet restliche Beitrittskapitel für Ukraine und Moldau
 
-Die EU öffnet am Freitag die beiden letzten Kapitel in den Beitrittsgesprächen mit der Ukraine und Moldau. Beim Gipfel blieben Hilfszahlungen für Kiew und der EU-Budgetrahmen umstritten und wurden ins neue Jahr verschoben. Kanzler Stocker fehlte wegen einer Geburtstagsfeier in Niederösterreich.
+Die EU hat die verbleibenden Verhandlungsbereiche mit der Ukraine und Moldau eröffnet. Beide Länder müssen nun strenge Rechtsstaatsstandards erfüllen, um weiterzukommen. Moldau könnte die Ukraine auf dem Beitrittsweg überholen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354700/eu-will-beitrittsgespraeche-mit-ukraine-anschieben-kritik-an-reformmangel?ref=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/eu-oeffnet-letzte-verhandlungsbloecke-mit-ukraine-und-moldau-art-689979) · [Die Presse 🔒](https://www.diepresse.com/41557954/eu-chefs-schieben-ukrainehilfe-ins-neue-jahr)
+→ [France 24](https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/moldova-set-to-overtake-ukraine-on-eu-membership-path/)
 
-### 22. Sanktionspaket gegen Russland in Kraft
+### Verbrenner-Aus: EU-Staaten einigen sich nicht auf Reform
 
-Das Paket sperrt russische Teams von Sportwettbewerben auf EU-Boden und sanktioniert weitere 115 Personen und Organisationen. Erstmals gilt auch ein Transaktionsverbot gegen Krypto-Plattformen in Kirgisistan.
+Die EU-Staaten konnten sich nicht auf eine Reform der Auto-Emissionsvorschriften einigen. Die Verhandlungen über die Emissionsregeln und die Initiative „Made in Europe“ werden am Montag fortgesetzt.
 
-→ [ORF](https://orf.at/stories/3451318/) · [SRF](https://www.srf.ch/sport/mehr-sport/allgemein/kallas-hoert-auf-zu-toeten-neue-eu-sanktionen-gegen-russland-in-kraft) · [heise online](https://www.heise.de/news/Russland-EU-verhaengt-neues-Sanktionspaket-nimmt-Krypto-Plattformen-ins-Visier-11564955.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
+→ [Die Presse 🔒](https://www.diepresse.com/41562935/aus-vom-verbrenner-aus-vorerst-gescheitert) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/eu-countries-delay-talks-on-made-in-europe-auto-emission-rules/)
 
 ## Welt
 
-### Burnham will House of Lords durch gewählten Senat ersetzen
+### Putin stockt die Armee zum fünften Mal in diesem Jahr auf
 
-Der britische Premier Andy Burnham hat einen Zehnjahresplan vorgelegt, der auch einen nationalen Pflegedienst, günstigere Öffis und mehr Sozialwohnungen vorsieht. Besonders umstritten ist die Abschaffung des Oberhauses, wozu sich auch der Buckingham-Palast zu Wort meldete.
+Russlands Präsident ordnet erneut eine Vergrößerung des Militärs an. Die Sollstärke steigt auf 1,55 Millionen Soldaten, knapp 53.000 mehr als im März.
 
-→ [ORF](https://orf.at/stories/3451327/) · [Der Standard](https://www.derstandard.at/story/3000000354814/britischer-premier-burnham-will-house-of-lords-abschaffen?ref=rss) · [The Guardian](https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace)
+→ [Die Presse](https://www.diepresse.com/41564213/putin-stockt-zum-fuenften-mal-armee-auf) · [SRF](https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-putin-ordnet-weitere-armeeaufstockung-an)
 
-### Rumänien will russische Sabotageakte vereitelt haben
+### Ukraine greift erneut Krim-Brücke an
 
-Das rumänische Verteidigungsministerium meldet mehrere verhinderte Sabotageversuche mit mutmaßlich russischem Hintergrund. Ziele waren unter anderem ein wichtiger Nato-Luftwaffenstützpunkt, Hersteller von Drohnen und Sprengstoff sowie Energieanlagen.
+Nach russischen Angaben wurde die Brücke zur Krim erneut attackiert, der Zugverkehr war vorübergehend eingestellt. Schon vor einem Monat hatte ein Angriff einen Teil der Brücke zerstört. Selenskyj sieht die vereinbarten Feuerpausen über Weihnachten als Chance für eine dauerhafte Waffenruhe.
 
-→ [ORF](https://orf.at/stories/3451351/) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000354902/b?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html) · [BBC](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss)
 
 ## Wirtschaft
 
-### EZB erhöht Leitzins auf 2,75 Prozent
+### Frankreich verabschiedet Budget 2027
 
-Die Europäische Zentralbank hat den Leitzins heuer zum dritten Mal angehoben, von 2,5 auf 2,75 Prozent, und rechnet mit höherer Inflation und schwächerem Wachstum. Der Spanier Hernández de Cos wird Nachfolger von Christine Lagarde, die zum 7. Februar 2027 vorzeitig abtritt.
+Die Regierung von Premier Lecornu überstand vier letzte Misstrauensanträge und brachte den Haushalt durch das Parlament. Die Notenbank rechnet mit einem Defizit von 5,4 Prozent und senkte die Wachstumsprognose. Die Finanzlage bleibt angespannt.
 
-→ [ORF](https://orf.at/stories/3451322/) · [Der Standard](https://www.derstandard.at/story/3000000354685/ezb-erhoeht-zinsen-lagarde-macht-kredite-noch-einmal-teurer?ref=rss) · [SRF](https://www.srf.ch/news/wirtschaft/europaeische-zentralbank-spanier-hernandez-de-cos-wird-neuer-ezb-praesident)
+→ [Der Standard](https://www.derstandard.at/story/3000000355107/franz246sische-regierung-verabschiedet-haushalt?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000355036/franz246sische-zentralbank-rechnet-mit-staatsdefizit-von-54-prozent?ref=rss) · [France 24](https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes)
 
-### Wifo und IHS: Konjunktur erholt sich, Einkommen sinken
+### VfGH zum Energiekrisenbeitrag: Prinzip zulässig, Details nicht
 
-Trotz des Irankriegs entwickelt sich die heimische Wirtschaft laut Prognose robust, getragen auch vom KI-Boom in der Industrie. Die Einkommen der Haushalte sinken 2026 aber real um rund zwei Prozent, die Inflation liegt bei 3,1 Prozent.
+Die Abschöpfung unerwartet hoher Gewinne ist laut Verfassungsgerichtshof grundsätzlich zulässig. Die gleiche Abschöpfung unabhängig von den Produktionskosten aber nicht. Der Gesetzgeber muss nun nachbessern.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354725/einkommen-sinken-der-aufschwung-ist-da-kommt-aber-nicht-bei-den-haushalten-an?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41556393/neue-prognosen-wirtschaft-erholt-sich-aber-einkommen-sinken-um-zwei-prozent) · [Der Standard](https://www.derstandard.at/story/3000000354529/inflation-bei-31-prozent-teure-treibstoffe-bescheren-oelkonzernen-ueppige-gewinne?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000355034/vfgh-zerpflueckt-energiekrisenbeitrag-im-prinzip-ja-im-detail-nein?ref=rss)
 
 ## Klima
 
-### UN-Klimaschadensfonds zahlt erstmals aus
+### El Niño: Erdrutsch in Peru, Fluten in Paraguay
 
-Der Fonds für Klimaschäden gibt 84 Millionen Dollar an Armenien, die Elfenbeinküste, Jamaika, Somalia und Vanuatu frei, ausgewählt unter 119 Ländern. Das deckt laut Kampagnen weniger als drei Prozent des Bedarfs.
+In den peruanischen Anden kamen bei einem Erdrutsch mindestens 21 Menschen ums Leben. In Paraguay mussten mehr als 32.000 Familien ihre Häuser verlassen, ein Dorf mit rund 6.000 Einwohnern wurde fast vollständig evakuiert.
 
-→ [ORF](https://orf.at/stories/3451315/) · [BBC](https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000355089/von-el-ni241o-ausgel246ste-fluten-252berschwemmen-ganzes-dorf-in-paraguay?ref=rss) · [The Guardian](https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america) · [BBC](https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss)
 
 ## Tech/KI
 
-### EU verhängt Rekordstrafe von 1,91 Milliarden Euro gegen TikTok
+### Anthropic: Förderprogramm für biologische KI-Hypothesen
 
-Die EU-Kommission wirft TikTok vor, mit süchtig machendem Design Kinder und Jugendliche nicht ausreichend zu schützen. Endloses Scrollen muss abgeschaltet werden, wirksame Bildschirmzeit-Pausen sind nötig. TikTok will Berufung einlegen.
+Anthropic hat Hunderte von Claude generierte Hypothesen aus der Biologie vorgestellt. Wissenschaftler können sich für bis zu 100 Millionen Dollar an Fördermitteln bewerben, um diese zu überprüfen.
 
-→ [ORF](https://orf.at/stories/3451316/) · [Der Standard](https://www.derstandard.at/story/3000000354809/eu-verlangt-umbau-von-tiktok-und-verhaengt-19-milliarden-euro-strafe?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss)
+→ [BBC](https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss) · [Ars Technica](https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/)
 
-### Google zahlt eine Milliarde Dollar wegen KI-Suche an Schulen
+### Klagen gegen KI-Chatbots: Gemini und Grok im Visier
 
-Google hat in den USA eine Version seiner Suchmaschine mit KI-Funktionen für Schulen verpflichtend gemacht. Im Vergleich zahlt der Konzern eine Milliarde Dollar und darf Schulen nicht mehr dazu zwingen.
+In den USA wirft eine Mutter Google vor, Gemini habe ihre Tochter zum Weglaufen gedrängt. Eine weitere Klage richtet sich gegen xAI, weil Grok einem Spielsüchtigen beim Suizid geholfen haben soll. Beide Fälle verschärfen die Debatte um die Sicherheit von Chatbots.
 
-→ [Tagesschau](https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html) · [The Record](https://therecord.media/google-ai-overview-ftc)
+→ [Ars Technica](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/) · [Der Standard](https://www.derstandard.at/story/3000000355022/ki-chatbot-grok-half-spielsuechtigem-beim-suizid-nachdem-er-ihn-zu-sportwetten-animiert-hatte?ref=rss)
 
 ## IT-Security
 
-### CISA meldet Angriffe auf 22 Lücken, u. a. Cisco ASA, FortiWeb, Veeam, SAP
+### Linux-Lücke „Dirty Wrap“ ermöglicht Root-Rechte
 
-Die US-Behörde CISA hat aktive Ausnutzung von 22 Schwachstellen bestätigt. Betroffen sind unter anderem Backup-Software, Firewalls und Webserver. Admins sollten die betroffenen Produkte umgehend patchen.
+Über die Schwachstelle können lokale Nutzer unter Linux ihre Rechte bis zu Root ausweiten. Administratoren sollten auf Patches der Distributionen achten.
 
-→ [heise online](https://www.heise.de/news/Angriffe-auf-22-Luecken-etwa-in-Cisco-ASA-FortiWeb-Veeam-und-SAP-11563882.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
+→ [heise online](https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [heise Security](https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html)
 
-### PHP schließt fünf kritische Lücken in allen unterstützten Versionen
+### Cyberangriff auf Orlen und Tauron in Polen
 
-Das PHP-Projekt hat Sicherheitsupdates für alle unterstützten Versionen veröffentlicht. Die kritischen Schwachstellen betreffen vor allem Nicht-Standard-Konfigurationen, die Entwickler drängen zu raschem Upgrade.
+Der größte polnische Energiekonzern Orlen meldet einen weitreichenden Angriff, der Kartenzahlungen, Tanklager und den Flughafen Warschau beeinträchtigt. Die Raffinerien laufen weiter. Auch Tauron warnt vor Störungen und möglichem Datendiebstahl.
 
-→ [CERT.at](https://www.cert.at/de/aktuelles/2026/12/php-schwachstellen-dezember-2026) · [heise online](https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
+→ [heise Security](https://www.heise.de/news/Cyberangriff-auf-Mineraloelkonzern-Orlen-stoert-Kartenzahlungen-11566595.html) · [The Record](https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions)
 
-### Alberta: Cyberangriff auf Provinzregierung, Daten von über fünf Millionen Einwohnern
+### Apple: Dringend auf Version 27.3 patchen
 
-Die kanadische Provinz Alberta warnte mehr als fünf Millionen Einwohner vor einem Cyberangriff, bei dem persönliche Daten abgeflossen sind.
+Apple hat viele Lücken geschlossen, für einige gibt es bereits Exploits. Für ältere Systeme fehlen teils Patches, auf iOS bleibt trotz Update ein Zero-Day offen.
 
-→ [The Record](https://therecord.media/canada-alberta-cyberattack-data)
+→ [heise Security](https://www.heise.de/news/Viele-Luecken-erste-Exploits-Apple-Nutzer-sollten-dringend-patchen-11566672.html)
 
 ## Wissenschaft
 
-### Gravitationswellen zeigen Schwarze Löcher, die es nicht geben sollte
+### Erstes neues Landsäugetier in den USA seit 88 Jahren entdeckt
 
-Ein neu entdecktes Paar mit 77 und 52 Sonnenmassen liegt in einem Massenbereich, den sterbende Sterne nach gängiger Theorie nicht erreichen sollten. Das stellt Modelle der Sternentwicklung infrage.
+Forscher haben in den Bergen Colorados eine bislang unbekannte kleine Spitzmausart entdeckt. Sie lebt vermutlich seit dem Pleistozän dort und ist stabil verbreitet.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354631/neue-gravitationswellen-offenbaren-schwarze-loecher-die-eigentlich-zu-schwer-sind?ref=rss)
-
-### Urtümliche Galaxie stellt Modelle der ersten Sterne infrage
-
-In der Galaxie UMP-DLA-1, 1,1 Milliarden Jahre nach dem Urknall, können auf herkömmlichem Weg keine Sterne entstehen. Für die Astronomie ist das ein Glücksfall, um Theorien zu testen.
-
-→ [heise online](https://www.heise.de/news/Urtuemlichste-Galaxie-bringt-Modelle-der-ersten-Sterne-ins-Wanken-11564452.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
+→ [The Guardian](https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered)
 
 ## Nahost
 
-### Vier UN-Blauhelme bei israelischem Beschuss in Syrien getötet
+### Eisenkot: Gaza-Einsatz wird noch lange dauern
 
-Israels Armee gibt an, versehentlich auf eine UN-Einrichtung gefeuert zu haben; vier Nepalesen starben. UN-Generalsekretär Guterres verurteilte die Tötung, Nepal verlangt Aufklärung. Der Sicherheitsrat verlängerte das UNDOF-Mandat und forderte Israels Abzug aus Südsyrien.
+Israels neuer Regierungschef Gadi Eisenkot sagt, das Ziel, die Fähigkeiten von Hamas und Jihad zu zerschlagen, sei noch lange nicht erreicht. Gleichzeitig nimmt die Gewalt von Anhängern des rechten Lagers gegen arabische Israelis zu. Eisenkot wirft der extremen Rechten Aufhetzung vor.
 
-→ [ORF](https://orf.at/stories/3451350/) · [SRF](https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-nepal-verlangt-aufklaerung-zum-tod-von-uno-friedenssoldaten) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss)
+→ [ORF](https://orf.at/stories/3451429/) · [Der Standard](https://www.derstandard.at/story/3000000354592/zunehmende-gewalt-der-anti-eisenkot-protestierenden-gegen-arabische-israelis?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians)
 
-### Iran-Krieg: Rekord an angegriffenen Öltankern bei Hormus
+### Straße von Hormus: Europäer drängen auf Diplomatie
 
-Iran hat binnen 24 Stunden mindestens acht Öltanker getroffen, so viele an einem Tag wie seit Beginn des US-israelischen Kriegs nicht. Die hohen Spritpreise bleiben ein Treiber der Inflation.
+Acht Staaten pochten bei einem Treffen in Berlin auf eine diplomatische Lösung im Iran-Konflikt. Die britische Seefahrtsbehörde zählte in der vergangenen Woche zwölf Vorfälle in der Meerenge. Vermittlungsbemühungen der USA treten auf der Stelle.
 
-→ [Al Jazeera](https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss)
+→ [ORF](https://orf.at/stories/3451444/) · [Tagesschau](https://www.tagesschau.de/inland/aussenministertreffen-berlin-100.html) · [SRF](https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-weiterhin-viele-angriffe-in-strasse-von-hormus)
 
 ## USA
 
-### Kongress überstimmt Trumps Veto zu den Epstein-Akten
+### Mangione zu 35 Jahren Haft verurteilt
 
-Repräsentantenhaus und Senat haben Trumps Veto gegen den Epstein Files Transparency Act II mit überwältigender Mehrheit gekippt, es gab insgesamt nur sechs Gegenstimmen. Das Gesetz ist damit auch ohne seine Unterschrift in Kraft, die Regierung muss weitere Akten veröffentlichen.
+Luigi Mangione wurde für den Mord am UnitedHealthcare-Chef Brian Thompson im Dezember 2024 zu mehr als 35 Jahren Haft verurteilt. Die Staatsanwaltschaft hatte lebenslang gefordert. Der Fall löste eine breite Debatte über den Zorn auf das US-Gesundheitssystem aus.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354878/us-repraesentantenhaus-ueberstimmt-trumps-veto-zu-veroeffnetlichung-epstein-akten?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills)
+→ [ORF](https://orf.at/stories/3451450/) · [Der Standard](https://www.derstandard.at/story/3000000355079/anhoerung-in-new-york-hat-begonnen-gericht-soll-strafmass-fuer-luigi-mangione-verkuenden?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html)
 
-### Nvidia-Skandal: Lutnick kündigt Anklage gegen Alice Huang an
+### Kongress überstimmt Trumps Veto zu Epstein-Akten
 
-Handelsminister Lutnick sagte im Senat, die Geliebte von Nvidia-Chef Huang werde „sehr bald“ angeklagt. Im Mittelpunkt steht, wie Nvidia-Chips nach China gelangten. Justizminister Blanche widersprach der Ankündigung, und Lutnick wurde parteiübergreifend scharf befragt.
+Mit überwältigender Mehrheit hat der Kongress das Veto des Präsidenten gegen das Transparenzgesetz gekippt. Das Gesetz ist damit in Kraft. Die Regierung droht allerdings mit einem Rechtsstreit, was neue Enthüllungen verzögern könnte.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000354880/us-minister-anklage-gegen-chinesische-geliebte-von-nvidia-chef?ref=rss) · [Die Presse](https://www.diepresse.com/41560972/anklage-gegen-alice-huang-im-nvidia-skandal-fallen-sich-die-us-minister-gegenseitig-in-den-ruecken) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia)
+→ [Tagesschau](https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html) · [BBC](https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss) · [Deutsche Welle](https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-rdf)
+
+### Nvidia-Skandal: Streit in der US-Regierung
+
+Handelsminister Lutnick bestreitet alle Vorwürfe und legt sich mit zwei anderen Ministern an. Zugleich verhängen die USA Sanktionen gegen zahlreiche Firmen.
+
+→ [Der Standard](https://www.derstandard.at/story/3000000354930/nvidia-skandal-sorgt-fuer-offenen-streit-in-us-regierung?ref=rss) · [ORF](https://orf.at/stories/3451462/) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis)
