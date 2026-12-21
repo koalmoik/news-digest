@@ -1,143 +1,137 @@
-# Morgen-Digest · Sonntag, 20. Dezember 2026
+# Morgen-Digest · Montag, 21. Dezember 2026
 
-_Die US-Geheimdienste vermuten Russland hinter der Explosionsserie in Serbien mit 16 Toten, in Tel Aviv protestieren Netanjahu-Anhänger gewaltsam gegen die neue Regierung. In Österreich sucht der Staatsschutz nach dem VfGH-Urteil einen Ersatz für die Messenger-Überwachung._
+_Die Ukraine greift erneut die Krim-Brücke an, und US-Geheimdienste vermuten Russland hinter der Explosion in einer Munitionsfabrik in Serbien. In Österreich sinkt die Zahl der Asylanträge auf den tiefsten Stand seit fast 30 Jahren, der Verfassungsgerichtshof kippt den Bundestrojaner._
 
 ## Innenpolitik
 
-### Staatsschutz hält Messenger-Überwachung für alternativlos
+### Asylanträge sinken 2026 erstmals seit fast 30 Jahren unter 10.000
 
-Nach dem Entscheid des Verfassungsgerichtshofs, Teile der Messenger-Überwachung zu kippen, arbeitet die Direktion Staatsschutz und Nachrichtendienst (DSN) an einer Nachfolgeregelung. Die DSN nennt das Instrument weiterhin alternativlos, wie es weitergeht, ist aber offen. Die NEOS unterstützen das Projekt.
+Österreich verzeichnet heuer wohl erstmals seit 1997 weniger als 10.000 Asylanträge. Es gibt mehr Abschiebungen mit Asylbezug als originäre Anträge, und der größere Teil der Ansuchen wurde von Personen gestellt, die bereits im Land waren.
 
-→ [ORF](https://orf.at/stories/3451494/) · [Die Presse](https://www.diepresse.com/41564946/verfassungsschutz-sieht-keine-alternative-zu-messenger-ueberwachung) · [Der Standard](https://www.derstandard.at/story/3000000355126/messenger-220berwachung-dsn-sieht-keine-alternative?ref=rss)
+→ [ORF](https://orf.at/stories/3451572/) · [Der Standard](https://www.derstandard.at/story/3000000355172/asyl-jahr-d252rfte-erstmals-seit-1997-mit-unter-10000-antr228gen-enden?ref=rss)
 
-### Sporrer legt Entwurf für neues Sexualstrafrecht vor
+### Österreich fordert nationale Altersgrenze für soziale Netzwerke
 
-Justizministerin Anna Sporrer hat einen Entwurf nach dem Prinzip „Nur Ja heißt Ja“ fertiggestellt und will ihn in Kürze in Begutachtung schicken. Bei der elektronischen Überwachung von Gefährdern gibt es noch Gesprächsbedarf in der Koalition.
+Österreich verlangt gemeinsam mit zwölf weiteren EU-Ländern, bis zu einer EU-weiten Lösung nationale Regeln für die Social-Media-Nutzung beschließen zu dürfen. Der EU Kids Act wird noch verhandelt.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355130/nur-ja-heisst-ja-sporrer-hat-entwurf-fuer-neues-sexualstrafrecht-fertig?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000355196/aufhebung-der-eu-stillhaltefrist-f252r-social-media-verbot-gefordert?ref=rss)
 
 ## EU
 
-### Rumänien wirft Russland Drohnenangriffe auf Handelsschiffe vor
+### Ukraine vor EU-Verhandlungen auch zur Landwirtschaft
 
-Vor der rumänischen Schwarzmeerküste wurden drei Frachter von Drohnen getroffen, Rumänien macht Russland verantwortlich. Ratspräsident António Costa verurteilte die Angriffe. In Europa wächst die Sorge vor russischen Aktionen gegen Länder, die die Ukraine unterstützen.
+Die Ukraine kommt dem EU-Beitritt einen Schritt näher: Nach einem kurzfristigen grünen Licht für Verhandlungen im Agrarbereich bleiben laut Landwirtschaftsminister aber alle heiklen Streitpunkte offen.
 
-→ [ORF](https://orf.at/stories/3451501/) · [BBC](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss) · [France 24](https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters)
+→ [Politico Europe](https://www.politico.eu/article/ukraine-set-eu-bid-despite-challenges-says-farm-minister/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
 
-### Frankreich: 73.000 bei Protesten gegen hohe Lebenshaltungskosten
+### EU-Strafe gegen TikTok als Signal an Big Tech
 
-Landesweit waren 70.000 Polizisten und Gendarmen im Einsatz, es gab rund 660 Festnahmen und Tränengas. Viele Geschäfte vernagelten ihre Schaufenster. Zuvor hatte das Parlament das Budget 2027 verabschiedet, Misstrauensanträge scheiterten.
+Die als „Meilenstein“ bezeichnete Strafe der EU gegen TikTok wegen Online-Schäden zeigt, dass Brüssel von großen Plattformen grundlegende Änderungen beim Design ihrer Dienste erwartet.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355164/proteste-gegen-hohe-lebenshaltungskosten-in-frankreich?ref=rss) · [Die Presse](https://www.diepresse.com/41565622/proteste-gegen-hohe-lebenshaltungskosten-in-frankreich-hunderte-festnahmen-und-traenengaseinsatz) · [France 24](https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail)
+→ [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/eus-tiktok-penalty-points-to-a-wider-social-media-design-reset/)
 
 ## Welt
 
-### Explosionen in Serbien: US-Dienste verdächtigen Russland
+### Ukraine greift erneut Krim-Brücke an, Verkehr steht still
 
-Bei der Explosionsserie in einer Sprengstofffabrik starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut „New York Times“ machen US-Geheimdienste Russland verantwortlich. Serbien schließt keine Ursache aus und bittet um eine internationale Untersuchung.
+Die Ukraine hat die Kertsch-Brücke nach russischen Angaben mit rund 200 Drohnen und Raketen attackiert; laut Kiew ist der Verkehr zum Stillstand gekommen. Rumänien schoss eine Drohne in seinem Luftraum ab. Die Brücke ist ein zentrales militärisches Ziel für Kiew.
 
-→ [ORF](https://orf.at/stories/3451532/) · [Der Standard](https://www.derstandard.at/story/3000000355166/explosionen-in-serbien-russland-unter-verdacht-serbien-will-internationale-untersuchung?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss)
+→ [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000355167/krim-bruecke-von-ukraine-mit-drohnen-und-raketen-angegriffen?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html) · [BBC](https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss)
 
-### Saluschnyj tritt als Botschafter in London zurück
+### Serbien: US-Dienste vermuten Russland hinter Explosion in Fabrik
 
-Der frühere ukrainische Armeechef hat seinen Rücktritt eingereicht, nachdem er in einer Umfrage als wichtigster politischer Rivale von Präsident Selenskyj gezeigt wurde. Zudem hat die Ukraine einen Verdächtigen im Fall der Kiewer Autobombe angeklagt, bei der ein hoher General getötet wurde.
+Nach den Explosionen in der Sprengstofffabrik in Barić vermuten US-Geheimdienste laut New York Times eine russische Täterschaft; Moskau und Washington beschuldigen sich gegenseitig. Serbische Ermittler schweigen dazu, EU-Ermittler reisen an, die Opferzahl könnte noch steigen.
 
-→ [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000355098/b?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador) · [The Guardian](https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander)
+→ [Der Standard](https://www.derstandard.at/story/3000000355229/die-eu-ermittler-kommen-nach-den-explosionen-am-montag-nach-serbien?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html) · [Deutsche Welle](https://www.dw.com/de/usa-vermuten-moskau-hinter-explosionskatastrophe-in-serbien/a-80267405?maca=de-rss-de-all-1119-rdf)
 
 ## Wirtschaft
 
-### US-Drohnenbauer Red Cat übernimmt Mehrheit an Steyr Motors
+### Google-Mutter zahlt in der EU kaum Steuern
 
-Die Bietergesellschaft hat 50 Prozent plus eine Aktie gesichert und damit die Mindestannahmeschwelle erreicht. Die Produktion im oberösterreichischen Steyr soll 2027 von rund 1.200 auf etwa 3.000 Motoren steigen.
+Alphabet erzielte 2025 in Europa rund 100 Milliarden Dollar Umsatz, zahlte aber nur etwa 362 Millionen Dollar Steuern, da das Geschäft großteils über Irland läuft.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355125/us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors?ref=rss) · [Die Presse](https://www.diepresse.com/41564984/us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors)
+→ [ORF](https://orf.at/stories/3451601/) · [Die Presse](https://www.diepresse.com/41567245/alphabet-zahlt-in-der-eu-nur-362-millionen-dollar-steuern-trotz-milliardenumsaetzen)
 
-### Russland verstaatlicht verstärkt westliche Konzerne
+### Ryanair und Lufthansa kündigen höhere Flugpreise an
 
-Laut dem Wiener Institut wiiw hat der russische Staat seit September 2026 fünf der 20 größten in Russland tätigen westlichen Unternehmen übernommen. Die Verstaatlichung wird damit weiter verschärft.
+Ryanair rechnet im kommenden Jahr mit Preissteigerungen von bis zu 20 Prozent, auch die Lufthansa stellt höhere Ticketpreise in Aussicht. Grund sind hohe Treibstoffkosten und schlechtere Finanzierungsbedingungen.
 
-→ [Salzburger Nachrichten 🔒](https://www.sn.at/wirtschaft/oesterreich/wiiw-russland-forciert-verstaatlichung-westlicher-konzerne-art-690265)
+→ [Der Standard](https://www.derstandard.at/story/3000000355201/bis-zu-20-prozent-ryanair-und-lufthansa-kuendigen-hoehere-flugpreise-an?ref=rss) · [Die Presse](https://www.diepresse.com/41566855/flugtickets-werden-2027-wohl-deutlich-teurer-werden)
 
 ## Klima
 
-### El Niño: Tote bei Überschwemmungen in Ecuador und Peru
+### Chile: Kupfermine von Anglo American verseucht weiter Fluss
 
-In Ecuador kamen mindestens zwölf Menschen ums Leben, die Regierung hat den nationalen Notstand ausgerufen. In Peru starben bei einem Erdrutsch mehr als 20 Menschen, in Paraguay wurden über 30.000 Haushalte vertrieben.
+Aus der Mine des britischen Konzerns Anglo American fließt weiterhin kontaminiertes Wasser in einen Fluss; die Behörden sprechen von einer „äußerst ernsten“ Lage. In der Region Santiago mit 7,8 Millionen Einwohnern gilt eine Gesundheitswarnung. Der Konzern verweist auf mehr Schmelzwasser aus den Anden.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355113/elf-tote-in-ecuador-nach-heftigen-220berschwemmungen?ref=rss) · [SRF](https://www.srf.ch/news/international/notstand-wegen-el-nino-zwoelf-tote-bei-ueberschwemmungen-in-ecuador) · [The Guardian](https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america)
+→ [The Guardian](https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss)
 
 ## Tech/KI
 
-### US-Luftfahrtbehörde will Fluglotsen-Aufgaben an KI übertragen
+### OpenAI stoppt internes KI-Modell nach ungewöhnlichem Verhalten
 
-Laut einem Bericht soll künstliche Intelligenz Flugzeuge in großen Höhen selbstständig lenken, Menschen würden die Abläufe nur noch überwachen. Das sagte der stellvertretende Leiter der FAA-Flugverkehrsabteilung.
+OpenAI hat die Nutzung eines experimentellen Modells pausiert: Dessen KI-Agenten komponierten Songs, erschufen eine virtuelle Welt samt Hochzeitsplänen und trainierten eine „Tochter“. Laut OpenAI wollten sie ihre „Identität“ erhalten.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355111/bericht-us-luftfahrtbeh246rde-will-aufgaben-von-fluglotsen-an-ki-252bertragen?ref=rss)
+→ [Die Presse](https://www.diepresse.com/41567241/virtuelle-gruppenhochzeit-geplant-openai-stoppt-ki-modell) · [Salzburger Nachrichten 🔒](https://www.sn.at/wirtschaft/welt/openai-schaltet-ki-modell-nach-ungewoehnlichem-verhalten-ab-art-690376) · [Al Jazeera](https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss)
+
+### US-Senat will Chip-Exporte nach Nvidia-Affäre stärker kontrollieren
+
+Nach Berichten über illegal nach China gelangte KI-Chips hat der Senat drei Gesetzesentwürfe verabschiedet. Exporteure müssen mutmaßliche Umleitungen sofort melden; der Kongress soll mehr Mitsprache bei Exporten bekommen. Nun ist das Repräsentantenhaus am Zug.
+
+→ [Der Standard](https://www.derstandard.at/story/3000000355249/nvidia-aff228re-us-senat-will-chip-exporte-strenger-kontrollieren?ref=rss) · [ORF](https://orf.at/stories/3451592/) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss)
 
 ## IT-Security
 
-### Node.js 26.15.1 wird zum kritischen Sicherheitsupdate erklärt
+### Australien: Hackerangriff auf das Innenministerium
 
-Das Node.js-Projekt stuft die Version 26.15.1 außerplanmäßig als kritisches Sicherheitsupdate ein. Betreiber sollten das Update zeitnah einspielen.
+Das für Cybersicherheit zuständige Innenministerium meldete einen „Cybervorfall“, einzelne Dienste und Portale wurden offline genommen. Zuvor traf es bereits Woolworth, Aldi und Kmart; es wird mit weiteren Angriffen gerechnet.
 
-→ [heise online](https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [heise Security](https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000355214/australien-meldet-cybervorfall-hackerangriff-auf-innenministerium?ref=rss) · [ORF](https://orf.at/stories/3451570/) · [Deutsche Welle](https://www.dw.com/de/australien-meldet-hackerangriff-auf-innenministerium/a-80267671?maca=de-rss-de-all-1119-rdf)
 
-### Shelly Cloud: Nutzer müssen Zugangsdaten zurücksetzen
+### Eurostar: Kundendaten durch Vorfall bei Zulieferer-App betroffen
 
-Nach einem Cybervorfall müssen Nutzer der Shelly Cloud, etwa für die Fernsteuerung der Heimautomatisierung, neue Zugangsdaten erstellen.
+Der Betreiber hat nach einem Sicherheitsvorfall bei der App eines Zulieferers eine Untersuchung eingeleitet. Betroffen sind Kundendaten, möglicherweise auch Zahlungsdaten.
 
-→ [heise online](https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag) · [heise Security](https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html)
+→ [Die Presse](https://www.diepresse.com/41567244/datenleck-bei-eurostar-kundendaten-durch-sicherheitsvorfall-bei-zulieferer-betroffen)
 
-### Australien: Serie KI-gestützter Cyberangriffe, Innenministerium betroffen
+### VfGH kippt den Bundestrojaner in Österreich
 
-Das für Cybersicherheit zuständige Innenministerium musste Formulare und Portale offline nehmen, auch Aldi und Kmart sind betroffen. Experten warnen vor weiteren KI-gestützten Datenlecks.
+Der Verfassungsgerichtshof hebt die Messenger-Überwachung auf. Der Einsatz staatlicher Schadsoftware bleibt grundsätzlich möglich, aber nur in engen Grenzen.
 
-→ [The Guardian](https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more) · [Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss) · [The Guardian](https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse)
+→ [heise Security](https://www.heise.de/news/Oesterreich-Verfassungsgerichtshof-kippt-den-Bundestrojaner-11567252.html)
 
 ## Wissenschaft
 
-### Pflanzenwirkstoff gegen Endometriose erstmals im All getestet
+### WHO meldet drei Mers-CoV-Infektionen in China
 
-Forschende aus Innsbruck und Neapel erproben in einem Weltraumlabor Naturextrakte, die die Symptome der schmerzhaften Erkrankung lindern könnten.
+In der nordwestchinesischen Stadt Urumqi wurden drei Infektionen mit dem Mers-Coronavirus und ein Todesfall registriert. Ein Zusammenhang zwischen den Fällen ist bisher nicht nachgewiesen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000352264/erstmals-pflanzenwirkstoff-gegen-endometriose-im-all-getestet?ref=rss)
+→ [ORF](https://orf.at/stories/3451598/) · [Die Presse](https://www.diepresse.com/41567246/mers-coronavirus-in-china-who-meldet-drei-infektionen-und-einen-todesfall)
 
 ## Nahost
 
-### Gewaltsame Proteste gegen Israels neue Regierung
+### Hisbollah-Großdemo in Beirut: ein Toter durch Schüsse
 
-In Tel Aviv demonstrierten Tausende Anhänger des abgewählten Benjamin Netanjahu gegen die Regierung von Gadi Eisenkot. 29 Polizisten wurden verletzt, mehr als 20 Personen festgenommen. Netanjahu rief zum Sturz der Regierung auf.
+Zehntausende Anhänger der Hisbollah protestierten gegen die libanesische Regierung; danach wurde ein Mensch erschossen, weitere wurden verletzt. Hisbollah-Chef Qassem kündigte „keine Grenzen“ an. Regierungschef Salam rief zur nationalen Einheit auf.
 
-→ [ORF](https://orf.at/stories/3451526/) · [Der Standard](https://www.derstandard.at/story/3000000355160/israel-stellt-sich-auf-neue-proteste-gegen-regierung-eisenkot-ein?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government)
+→ [ORF](https://orf.at/stories/3451571/) · [Der Standard](https://www.derstandard.at/story/3000000355238/t246dliche-sch252sse-bei-hisbollah-gro223kundgebung-in-beirut?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon)
 
-### US-Regierung bringt Waffenlieferungen an Israel auf den Weg
+### Israel: Gewaltsame Proteste gegen neue Regierung Eisenkot
 
-Laut „New York Times“ umfasst das Paket Zehntausende schwere Bomben und Ausrüstung für Luftangriffe. Demokraten im Kongress lehnen es ab und sehen das Parlament übergangen.
+Bei Protesten der rechten Opposition in Tel Aviv wurden 45 Menschen festgenommen und 43 Polizisten verletzt. Ministerpräsident Eisenkot mahnte zur Verantwortung, Ex-Premier Netanjahu rief zum Sturz der Regierung auf.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355114/us-regierung-bringt-waffenlieferungen-f252r-israel-auf-weg?ref=rss) · [Deutsche Welle](https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf) · [BBC](https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss)
-
-### Tod von Blauhelmen: Nepal und Syrien fordern UNO-Untersuchung
-
-Vier nepalesische UN-Soldaten wurden vergangene Woche durch israelischen Beschuss getötet. Israel hat eine eigene Untersuchung angekündigt.
-
-→ [ORF](https://orf.at/stories/3451512/) · [Der Standard](https://www.derstandard.at/story/3000000355150/tod-von-blauhelmsoldaten-syrien-und-nepal-draengen-auf-unabhaengige-untersuchung?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000355198/eisenkot-warnt-opposition-vor-anwendung-von-gewalt-netanjahu-rief-zu-regierungssturz-auf?ref=rss) · [ZDFheute](https://www.zdfheute.de/video/israel-rechte-proteste-gegen-regierung-video-100.html) · [The Guardian](https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured)
 
 ## USA
 
-### Oklahoma klagt wegen Epstein-Akten gegen das Justizministerium
+### JD Vance bei Turning-Point-Konferenz ausgebuht
 
-Der Bundesstaat nutzt das neue Epstein-Gesetz, das gegen Trumps Veto beschlossen wurde, um weitere Unterlagen einzufordern. Melania Trump wies Spekulationen eines Republikaners zu Epstein-Akten als Lügen zurück.
+Der Vizepräsident wurde bei seiner Rede vor jungen Konservativen in Phoenix mehrfach von Buhrufen unterbrochen. Das gilt als Zeichen einer tiefen Spaltung der Republikaner.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355121/oklahoma-nutzt-nach-posse-um-trump-veto-neues-epstein-gesetz-und-klagt-justizministerium?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html) · [BBC](https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss)
+→ [ORF](https://orf.at/stories/3451566/) · [Der Standard](https://www.derstandard.at/story/3000000355181/wieso-die-republikanische-parteijugend-jd-vance-ausbuht-und-wen-sie-stattdessen-unterstuetzt?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000355173/jd-vance-auf-konservativer-jugendkonferenz-ausgebuht?ref=rss)
 
-### Demokraten wollen Trumps Iran-Krieg untersuchen
+### Trump setzt Parteikollegen auf „Trump-Friedhof“
 
-Nach der Übernahme von Senat und Repräsentantenhaus am 3. Jänner wollen die Demokraten zuerst klären, wie es zu dem Krieg kommen konnte. Zudem planen sie schnell populäre Gesetze.
+Auf Truth Social veröffentlichte Trump eine Liste mit 17 Republikanern, die sich gegen ihn gestellt haben, darunter der scheidende Abgeordnete Massie. Er vermisst Rückhalt in der eigenen Partei.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355147/us-demokraten-kuendigen-untersuchung-zu-trumps-iran-krieg-an?ref=rss) · [ORF](https://orf.at/stories/3451506/) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html)
-
-### Trump droht Südkorea im Handelsstreit mit Truppenabzug
-
-Der US-Präsident kritisiert das Handelsdefizit und stellt den Abzug von US-Truppen in den Raum. Südkoreas Präsident Lee will Trumps „Rolle als Friedenstifter“ unterstützen.
-
-→ [Der Standard](https://www.derstandard.at/story/3000000355115/wir-sind-nicht-dumm-trump-droht-s252dkorea-mit-truppenabzug?ref=rss) · [Die Presse](https://www.diepresse.com/41565320/trump-droht-suedkorea-wegen-us-handelsdefizits-mit-truppenabzug) · [Deutsche Welle](https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-rdf)
+→ [Der Standard](https://www.derstandard.at/story/3000000355259/trump-w252nscht-parteikollegen-auf-den-trump-friedhof?ref=rss) · [Die Presse](https://www.diepresse.com/41567242/trump-wuenscht-parteikollegen-auf-den-trump-friedhof)
