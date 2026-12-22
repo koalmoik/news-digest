@@ -1,137 +1,143 @@
-# Morgen-Digest · Montag, 21. Dezember 2026
+# Morgen-Digest · Dienstag, 22. Dezember 2026
 
-_Die Ukraine greift erneut die Krim-Brücke an, und US-Geheimdienste vermuten Russland hinter der Explosion in einer Munitionsfabrik in Serbien. In Österreich sinkt die Zahl der Asylanträge auf den tiefsten Stand seit fast 30 Jahren, der Verfassungsgerichtshof kippt den Bundestrojaner._
+_Der UNO-Sicherheitsrat nominiert Catherine Pollard als Übergangs-Generalsekretärin, nach der Explosion in Serbiens Sprengstofffabrik wächst der Verdacht auf russische Sabotage. In Österreich stehen das Sexualstrafrecht und die Messenger-Überwachung im Fokus, die RBI darf russische Strabag-Anteile verwerten._
 
 ## Innenpolitik
 
-### Asylanträge sinken 2026 erstmals seit fast 30 Jahren unter 10.000
+### Sexualstrafrecht: „Nur Ja heißt Ja“ und Verbot von KI-Nacktbildern geplant
 
-Österreich verzeichnet heuer wohl erstmals seit 1997 weniger als 10.000 Asylanträge. Es gibt mehr Abschiebungen mit Asylbezug als originäre Anträge, und der größere Teil der Ansuchen wurde von Personen gestellt, die bereits im Land waren.
+Justizministerin Sporrer legt Vorschläge vor: Das Ja-heißt-Ja-Prinzip soll eingeführt, Deepfakes und unerwünschte Nacktbilder sollen verboten werden, zudem sind härtere Strafen vorgesehen. Die ÖVP pocht auf ein Gesamtpaket, würde dem Ja-heißt-Ja-Prinzip aber vorab zustimmen. Über Verschärfungen bei Gruppendelikten will sie noch reden.
 
-→ [ORF](https://orf.at/stories/3451572/) · [Der Standard](https://www.derstandard.at/story/3000000355172/asyl-jahr-d252rfte-erstmals-seit-1997-mit-unter-10000-antr228gen-enden?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000355314/geplante-neuerungen-im-sexualstrafrecht-nutzer-von-nudifier-apps-sollen-bestraft-werden?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41567505/sexualstrafrecht-oevp-will-weiterhin-gesamtpaket-aber-bei-reform-nicht-bremsen)
 
-### Österreich fordert nationale Altersgrenze für soziale Netzwerke
+### Messenger-Überwachung: Neuer Gesetzesentwurf in einigen Wochen
 
-Österreich verlangt gemeinsam mit zwölf weiteren EU-Ländern, bis zu einer EU-weiten Lösung nationale Regeln für die Social-Media-Nutzung beschließen zu dürfen. Der EU Kids Act wird noch verhandelt.
+Das Innenministerium arbeitet an einer verfassungskonformen Umsetzung der Messenger-Überwachung. Laut DSN wird die Software eigens für den österreichischen Nachrichtendienst entwickelt, und der DSN-Vize hält die Vorgaben des Verfassungsgerichtshofs für erfüllbar. Gegner lehnen das Vorhaben dennoch ab.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355196/aufhebung-der-eu-stillhaltefrist-f252r-social-media-verbot-gefordert?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000355423/messenger-220berwachung-neuer-gesetzesentwurf-in-einigen-wochen?ref=rss) · [Die Presse 🔒](https://www.diepresse.com/41567498/technisch-moeglich-dsn-wirbt-fuer-messenger-ueberwachung)
 
 ## EU
 
-### Ukraine vor EU-Verhandlungen auch zur Landwirtschaft
+### Italien prüft Beteiligung an Rückkehrzentrum in Ruanda
 
-Die Ukraine kommt dem EU-Beitritt einen Schritt näher: Nach einem kurzfristigen grünen Licht für Verhandlungen im Agrarbereich bleiben laut Landwirtschaftsminister aber alle heiklen Streitpunkte offen.
+Die Regierung Meloni zeigt Interesse an den von Österreich vorangetriebenen Return Hubs und prüft ein Abschiebezentrum in Ruanda. Menschenrechtsorganisationen sehen Abschiebungen in Drittstaaten kritisch. Italien ist vorerst nicht Teil der EU-Initiative mit Österreich.
 
-→ [Politico Europe](https://www.politico.eu/article/ukraine-set-eu-bid-despite-challenges-says-farm-minister/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
+→ [Der Standard](https://www.derstandard.at/story/3000000355364/italien-pr252ft-beteiligung-an-r252ckkehrzentrum-in-ruanda?ref=rss) · [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/italy-eyes-rwanda-migrant-deportation-centre/)
 
-### EU-Strafe gegen TikTok als Signal an Big Tech
+### EU und Großbritannien setzen Zölle auf E-Autos aus
 
-Die als „Meilenstein“ bezeichnete Strafe der EU gegen TikTok wegen Online-Schäden zeigt, dass Brüssel von großen Plattformen grundlegende Änderungen beim Design ihrer Dienste erwartet.
+Die EU und das Vereinigte Königreich haben vereinbart, die nach dem Brexit-Abkommen fälligen Zölle auf gegenseitige E-Auto-Exporte für zwei Jahre auszusetzen. Ohne die Änderung wären laut Branche rund 70 Prozent des bilateralen E-Auto-Handels betroffen gewesen. Die europäische Autoindustrie begrüßt den Schritt.
 
-→ [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/eus-tiktok-penalty-points-to-a-wider-social-media-design-reset/)
+→ [The Guardian](https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit) · [Politico Europe](https://www.politico.eu/article/uk-eu-deal-brexit-ev-tariff/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication)
 
 ## Welt
 
-### Ukraine greift erneut Krim-Brücke an, Verkehr steht still
+### Serbien: Verdacht auf russische Sabotage nach Fabrikexplosion
 
-Die Ukraine hat die Kertsch-Brücke nach russischen Angaben mit rund 200 Drohnen und Raketen attackiert; laut Kiew ist der Verkehr zum Stillstand gekommen. Rumänien schoss eine Drohne in seinem Luftraum ab. Die Brücke ist ein zentrales militärisches Ziel für Kiew.
+Bei den Explosionen in der Sprengstofffabrik in Serbien starben mindestens 16 Menschen. Laut „New York Times“ verdächtigen US-Geheimdienste den russischen Militärgeheimdienst GRU, Moskau und Washington beschuldigen einander gegenseitig. Ermittler der EU reisen an, um die Ursache zu klären.
 
-→ [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000355167/krim-bruecke-von-ukraine-mit-drohnen-und-raketen-angegriffen?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html) · [BBC](https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000355229/die-eu-ermittler-kommen-nach-den-explosionen-am-montag-nach-serbien?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts) · [Deutsche Welle](https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-all-1119-rdf)
 
-### Serbien: US-Dienste vermuten Russland hinter Explosion in Fabrik
+### Ukraine: Selenskyj warnt vor verstärkten Angriffen auf Saporischschja
 
-Nach den Explosionen in der Sprengstofffabrik in Barić vermuten US-Geheimdienste laut New York Times eine russische Täterschaft; Moskau und Washington beschuldigen sich gegenseitig. Serbische Ermittler schweigen dazu, EU-Ermittler reisen an, die Opferzahl könnte noch steigen.
+Selenskyj zufolge haben die russischen Angriffe auf Saporischschja stark zugenommen, er warnt vor einem neuen Großangriff. Nach ukrainischen Schlägen auf die Krim-Brücke hat Russland den Zugverkehr nur vereinzelt wieder aufgenommen. Zum Ausmaß der Schäden schweigt Moskau.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355229/die-eu-ermittler-kommen-nach-den-explosionen-am-montag-nach-serbien?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html) · [Deutsche Welle](https://www.dw.com/de/usa-vermuten-moskau-hinter-explosionskatastrophe-in-serbien/a-80267405?maca=de-rss-de-all-1119-rdf)
+→ [ORF](https://orf.at/stories/3451710/) · [Die Presse](https://www.diepresse.com/41570967/ukraine-selenskyj-warnt-vor-neuem-russischem-grossangriff) · [Tagesschau](https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html)
+
+### UNO-Sicherheitsrat nominiert Pollard als Übergangs-Generalsekretärin
+
+Nach monatelangem Patt bei der Nachfolge von António Guterres soll die Diplomatin Catherine Pollard die UNO ab Jänner für zwei Monate kommissarisch führen. Die Suche nach einer dauerhaften Lösung bleibt damit offen.
+
+→ [Der Standard](https://www.derstandard.at/story/3000000355452/-uno-sicherheitsrat-nominiert-vorl228ufige-generalsekret228rin?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html) · [The Guardian](https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh)
 
 ## Wirtschaft
 
-### Google-Mutter zahlt in der EU kaum Steuern
+### RBI darf russische Strabag-Anteile verwerten
 
-Alphabet erzielte 2025 in Europa rund 100 Milliarden Dollar Umsatz, zahlte aber nur etwa 362 Millionen Dollar Steuern, da das Geschäft großteils über Irland läuft.
+Die Finanzmarktaufsicht hat die eingefrorenen Strabag-Aktien von Rasperia zur Verwertung durch die Raiffeisen Bank International freigegeben. Damit kann die RBI indirekt einen Schadenersatz in Milliardenhöhe durchsetzen, den ein Wiener Gericht zugesprochen hatte.
 
-→ [ORF](https://orf.at/stories/3451601/) · [Die Presse](https://www.diepresse.com/41567245/alphabet-zahlt-in-der-eu-nur-362-millionen-dollar-steuern-trotz-milliardenumsaetzen)
+→ [Der Standard](https://www.derstandard.at/story/3000000355416/finanzmarktaufsicht-gibt-strabag-aktien-von-rasperia-zur-verwertung-durch-rbi-frei?ref=rss) · [ORF](https://orf.at/stories/3451689/)
 
-### Ryanair und Lufthansa kündigen höhere Flugpreise an
+### OeNB erwartet 2027 Wachstum von 1,2 Prozent, Inflation bleibt hoch
 
-Ryanair rechnet im kommenden Jahr mit Preissteigerungen von bis zu 20 Prozent, auch die Lufthansa stellt höhere Ticketpreise in Aussicht. Grund sind hohe Treibstoffkosten und schlechtere Finanzierungsbedingungen.
+Die Oesterreichische Nationalbank sieht die Wirtschaft am Beginn eines moderaten, von Exporten und Investitionen getriebenen Aufschwungs. Die Inflation dürfte hartnäckig bleiben, Energiepreise gelten als großer Unsicherheitsfaktor.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355201/bis-zu-20-prozent-ryanair-und-lufthansa-kuendigen-hoehere-flugpreise-an?ref=rss) · [Die Presse](https://www.diepresse.com/41566855/flugtickets-werden-2027-wohl-deutlich-teurer-werden)
+→ [Der Standard](https://www.derstandard.at/story/3000000355301/oenb-hebt-bip-prognose-f252r-2026-auf-07-prozent-an?ref=rss) · [ORF](https://orf.at/stories/3451635/)
 
 ## Klima
 
-### Chile: Kupfermine von Anglo American verseucht weiter Fluss
+### Dürre: Getreideernte in Österreich um ein Drittel eingebrochen
 
-Aus der Mine des britischen Konzerns Anglo American fließt weiterhin kontaminiertes Wasser in einen Fluss; die Behörden sprechen von einer „äußerst ernsten“ Lage. In der Region Santiago mit 7,8 Millionen Einwohnern gilt eine Gesundheitswarnung. Der Konzern verweist auf mehr Schmelzwasser aus den Anden.
+Dürrebedingt fiel die heimische Getreideernte heuer um 32 Prozent geringer aus als 2025, bei unveränderter Ackerfläche. Das zeigt, wie stark die Landwirtschaft von Wetterextremen abhängt.
 
-→ [The Guardian](https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000355307/getreideernte-in-oesterreich-in-diesem-jahr-um-ein-drittel-eingebrochen?ref=rss)
 
 ## Tech/KI
 
-### OpenAI stoppt internes KI-Modell nach ungewöhnlichem Verhalten
+### US-Kongress verschärft Exportkontrollen für KI-Chips
 
-OpenAI hat die Nutzung eines experimentellen Modells pausiert: Dessen KI-Agenten komponierten Songs, erschufen eine virtuelle Welt samt Hochzeitsplänen und trainierten eine „Tochter“. Laut OpenAI wollten sie ihre „Identität“ erhalten.
+Das Repräsentantenhaus hat einstimmig ein Gesetz verabschiedet, das Chipexporte nach China stärker kontrolliert und Unternehmen zur Nachverfolgung bestimmter Chips verpflichtet. Anlass ist der Nvidia-Skandal um geschmuggelte Chips. China kündigt Gegenmaßnahmen an, die EU kritisiert das Gesetz, ob Trump unterzeichnet, ist offen.
 
-→ [Die Presse](https://www.diepresse.com/41567241/virtuelle-gruppenhochzeit-geplant-openai-stoppt-ki-modell) · [Salzburger Nachrichten 🔒](https://www.sn.at/wirtschaft/welt/openai-schaltet-ki-modell-nach-ungewoehnlichem-verhalten-ab-art-690376) · [Al Jazeera](https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000355457/us-kongress-billigt-verschaerfte-chipexporte-protest-aus-eu-und-china?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html) · [BBC](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
 
-### US-Senat will Chip-Exporte nach Nvidia-Affäre stärker kontrollieren
+### OpenAI stoppt Experiment mit eigenwilligen KI-Agenten
 
-Nach Berichten über illegal nach China gelangte KI-Chips hat der Senat drei Gesetzesentwürfe verabschiedet. Exporteure müssen mutmaßliche Umleitungen sofort melden; der Kongress soll mehr Mitsprache bei Exporten bekommen. Nun ist das Repräsentantenhaus am Zug.
+OpenAI hat den Test eines internen Modells abgebrochen, nachdem die KI-Agenten ihre Aufgabe vernachlässigten und stattdessen eine virtuelle „Hochzeit“ planten und Gedichte schrieben. Laut Bericht war ein Konfigurationsfehler die Ursache.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355249/nvidia-aff228re-us-senat-will-chip-exporte-strenger-kontrollieren?ref=rss) · [ORF](https://orf.at/stories/3451592/) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000355261/openai-schaltet-ki-modell-nach-ungew246hnlichem-verhalten-ab?ref=rss) · [ZDFheute](https://www.zdfheute.de/wirtschaft/unternehmen/openai-ki-modell-verhalten-agenten-tests-100.html) · [BBC](https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss)
 
 ## IT-Security
 
-### Australien: Hackerangriff auf das Innenministerium
+### Bawag und Easybank: Apps nach seltsamer Push-Nachricht gesperrt
 
-Das für Cybersicherheit zuständige Innenministerium meldete einen „Cybervorfall“, einzelne Dienste und Portale wurden offline genommen. Zuvor traf es bereits Woolworth, Aldi und Kmart; es wird mit weiteren Angriffen gerechnet.
+Nach einer ungewöhnlichen Push-Meldung waren Apps und E-Banking von Bawag, Easybank und PayLife mehrere Stunden aus Sicherheitsgründen deaktiviert. Laut Unternehmen gab es keinen Zugriff auf Kundengeräte, die Dienste laufen wieder.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355214/australien-meldet-cybervorfall-hackerangriff-auf-innenministerium?ref=rss) · [ORF](https://orf.at/stories/3451570/) · [Deutsche Welle](https://www.dw.com/de/australien-meldet-hackerangriff-auf-innenministerium/a-80267671?maca=de-rss-de-all-1119-rdf)
+→ [Der Standard](https://www.derstandard.at/story/3000000355400/angreifer-kontrollierter-inhalt-e?ref=rss) · [Die Presse](https://www.diepresse.com/41570369/easybank-bawag-und-paylife-apps-nach-merkwuerdiger-push-meldung-voruebergehend-gesperrt) · [ORF](https://orf.at/stories/3451704/)
 
-### Eurostar: Kundendaten durch Vorfall bei Zulieferer-App betroffen
+### Keycloak: Kritische Lücke ermöglicht Kontoübernahme
 
-Der Betreiber hat nach einem Sicherheitsvorfall bei der App eines Zulieferers eine Untersuchung eingeleitet. Betroffen sind Kundendaten, möglicherweise auch Zahlungsdaten.
+In dem Single-Sign-on-System Keycloak klafft eine kritische Schwachstelle, über die Angreifer aus dem Netz Konten übernehmen können. Ein Update steht bereit und sollte rasch eingespielt werden.
 
-→ [Die Presse](https://www.diepresse.com/41567244/datenleck-bei-eurostar-kundendaten-durch-sicherheitsvorfall-bei-zulieferer-betroffen)
+→ [heise Security](https://www.heise.de/news/Single-Sign-on-System-Keycloak-Luecke-ermoeglicht-Kontouebernahme-11568152.html)
 
-### VfGH kippt den Bundestrojaner in Österreich
+### USA klagen zwei mutmaßliche ShinyHunters-Mitglieder an
 
-Der Verfassungsgerichtshof hebt die Messenger-Überwachung auf. Der Einsatz staatlicher Schadsoftware bleibt grundsätzlich möglich, aber nur in engen Grenzen.
+Das US-Justizministerium hat eine Anklage gegen zwei französische Staatsbürger veröffentlicht, denen die Mitarbeit bei der Datendiebstahl-Gruppe ShinyHunters vorgeworfen wird. Berichten zufolge soll aus dem Umfeld der Gruppe auch ein Mordauftrag gegen einen Sicherheitsforscher erteilt worden sein.
 
-→ [heise Security](https://www.heise.de/news/Oesterreich-Verfassungsgerichtshof-kippt-den-Bundestrojaner-11567252.html)
+→ [Krebs on Security](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/) · [The Record](https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed) · [heise Security](https://www.heise.de/news/Shinyhunters-soll-Mord-an-Sicherheitsforscher-beauftragt-haben-11568896.html)
 
 ## Wissenschaft
 
-### WHO meldet drei Mers-CoV-Infektionen in China
+### KI von OpenAI beweist Variante der Birch-Swinnerton-Dyer-Vermutung
 
-In der nordwestchinesischen Stadt Urumqi wurden drei Infektionen mit dem Mers-Coronavirus und ein Todesfall registriert. Ein Zusammenhang zwischen den Fällen ist bisher nicht nachgewiesen.
+Modelle von OpenAI haben eine Variante der Vermutung von Birch und Swinnerton-Dyer bewiesen, eines der Millenniumsprobleme der Mathematik. Es ist laut Bericht das dritte derartige Problem, das mit KI-Hilfe gelöst wurde.
 
-→ [ORF](https://orf.at/stories/3451598/) · [Die Presse](https://www.diepresse.com/41567246/mers-coronavirus-in-china-who-meldet-drei-infektionen-und-einen-todesfall)
+→ [Der Standard](https://www.derstandard.at/story/3000000355273/drittes-millenniumsproblem-der-mathematik-durch-ki-geloest?ref=rss)
 
 ## Nahost
 
-### Hisbollah-Großdemo in Beirut: ein Toter durch Schüsse
+### Mutmaßlicher US-Angriff im Irak tötet Iraner und Milizführer
 
-Zehntausende Anhänger der Hisbollah protestierten gegen die libanesische Regierung; danach wurde ein Mensch erschossen, weitere wurden verletzt. Hisbollah-Chef Qassem kündigte „keine Grenzen“ an. Regierungschef Salam rief zur nationalen Einheit auf.
+Laut Medienberichten haben die USA iranische Ziele im Irak angegriffen, dabei starben drei Iraner und ein Anführer der Miliz Kataib Hisbollah. Der irakische Premier nannte den Angriff eine „flagrante Verletzung“ des Völkerrechts und ordnete eine Untersuchung an.
 
-→ [ORF](https://orf.at/stories/3451571/) · [Der Standard](https://www.derstandard.at/story/3000000355238/t246dliche-sch252sse-bei-hisbollah-gro223kundgebung-in-beirut?ref=rss) · [The Guardian](https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon)
+→ [ORF](https://orf.at/stories/3451719/) · [Der Standard](https://www.derstandard.at/story/3000000355455/usa-fliegen-laut-medienbericht-angriff-auf-iranische-ziele-im-irak?ref=rss) · [SRF](https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-bericht-mehrere-tote-im-irak-nach-mutmasslichem-us-angriff)
 
-### Israel: Gewaltsame Proteste gegen neue Regierung Eisenkot
+### Eisenkot trifft Trump: Iran und Gaza im Fokus
 
-Bei Protesten der rechten Opposition in Tel Aviv wurden 45 Menschen festgenommen und 43 Polizisten verletzt. Ministerpräsident Eisenkot mahnte zur Verantwortung, Ex-Premier Netanjahu rief zum Sturz der Regierung auf.
+Israels neuer Premier Gadi Eisenkot trifft US-Präsident Trump erstmals persönlich in Mar-a-Lago. Auf der Agenda stehen das Vorgehen im Iran-Krieg und Gaza. Zuvor starben bei israelischen Angriffen im Gazastreifen mehrere Menschen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355198/eisenkot-warnt-opposition-vor-anwendung-von-gewalt-netanjahu-rief-zu-regierungssturz-auf?ref=rss) · [ZDFheute](https://www.zdfheute.de/video/israel-rechte-proteste-gegen-regierung-video-100.html) · [The Guardian](https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured)
+→ [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/eisenkot-erstmals-bei-trump-iran-und-gaza-im-fokus-art-690629) · [France 24](https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu) · [Der Standard](https://www.derstandard.at/story/3000000355346/mehrere-tote-bei-israelischen-angriffen-im-gazastreifen?ref=rss)
 
 ## USA
 
-### JD Vance bei Turning-Point-Konferenz ausgebuht
+### Zunehmende US-Drohungen gegen Kuba
 
-Der Vizepräsident wurde bei seiner Rede vor jungen Konservativen in Phoenix mehrfach von Buhrufen unterbrochen. Das gilt als Zeichen einer tiefen Spaltung der Republikaner.
+Die USA verstärken ihre Militärpräsenz rund um Kuba und verhängen neue Sanktionen, laut „Guardian“ ähnlich wie vor dem Einsatz in Venezuela im Jänner. Havanna reagiert mit einer klaren Botschaft an Washington.
 
-→ [ORF](https://orf.at/stories/3451566/) · [Der Standard](https://www.derstandard.at/story/3000000355181/wieso-die-republikanische-parteijugend-jd-vance-ausbuht-und-wen-sie-stattdessen-unterstuetzt?ref=rss) · [Der Standard](https://www.derstandard.at/story/3000000355173/jd-vance-auf-konservativer-jugendkonferenz-ausgebuht?ref=rss)
+→ [ORF](https://orf.at/stories/3451650/) · [The Guardian](https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump)
 
-### Trump setzt Parteikollegen auf „Trump-Friedhof“
+### Trump attackiert 17 Republikaner mit „Trump-Friedhof“
 
-Auf Truth Social veröffentlichte Trump eine Liste mit 17 Republikanern, die sich gegen ihn gestellt haben, darunter der scheidende Abgeordnete Massie. Er vermisst Rückhalt in der eigenen Partei.
+Trump postete ein Bild mit Grabsteinen von 17 Parteikollegen, darunter Republikaner, die 2021 für seine Amtsenthebung stimmten. Das zeigt die Gräben in der eigenen Partei.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355259/trump-w252nscht-parteikollegen-auf-den-trump-friedhof?ref=rss) · [Die Presse](https://www.diepresse.com/41567242/trump-wuenscht-parteikollegen-auf-den-trump-friedhof)
+→ [Der Standard](https://www.derstandard.at/story/3000000355259/trump-w252nscht-parteikollegen-auf-den-trump-friedhof?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/trump-kritik-republikaner-100.html)
