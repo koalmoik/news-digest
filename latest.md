@@ -1,143 +1,137 @@
-# Morgen-Digest · Donnerstag, 24. Dezember 2026
+# Morgen-Digest · Freitag, 25. Dezember 2026
 
-_Zum Heiligen Abend gilt in der Ukraine eine erste, 48-stündige Waffenruhe, nachdem Russland zuvor massiv angegriffen hatte. Daneben: Verlängerung der Handelspause zwischen USA und China, Trumps Treffen mit Israels neuem Premier Eisenkot und ein Cyberangriff auf die Kelag._
+_Am ersten Weihnachtstag hält die erste von drei Waffenruhen zwischen der Ukraine und Russland weitgehend, während EU-Spitzen und Selenskyj eine Verlängerung fordern. In Österreich beschäftigen die Messenger-Überwachung nach dem VfGH-Urteil und neue Vorgaben der Reformpartnerschaft die Politik; international verlängern die USA und China ihre Zollpause._
 
 ## Innenpolitik
 
-### Gesundheitsreform: Gesetzesentwurf in Begutachtung
+### Kritik an Karner nach VfGH-Urteil zur Messenger-Überwachung
 
-Die gesetzlichen Bestimmungen zur Gesundheitsreform wurden in Begutachtung geschickt. Die vierwöchige Frist läuft bis 18. Jänner.
+Der Verfassungsgerichtshof hat Teile des Gesetzes zur Messenger-Überwachung gekippt, Innenminister Karner nannte das Erkenntnis „mutlos“. Dafür kritisiert ihn nun die Richtervereinigung. Verteidigungsministerin Tanner (ÖVP) wirft den NEOS wegen ihres kategorischen Neins mangelnde Gesprächsbereitschaft vor.
 
-→ [Die Presse](https://www.diepresse.com/41576712/gesetzliche-bestimmungen-fuer-gesundheitsreform-nun-in-begutachtung) · [ORF](https://orf.at/stories/3451900/)
+→ [ORF](https://orf.at/stories/3451932/) · [Der Standard](https://www.derstandard.at/story/3000000355853/messenger-220berwachung-richter-kritik-an-karner?ref=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/innenpolitik/tanner-kritisiert-neos-nein-bei-messenger-ueberwachung-art-691094)
 
-### Karner nennt VfGH bei Messenger-Überwachung „mutlos“
+### Reformpartnerschaft: Ganztagsschulen und Kindergärten im Fokus
 
-Innenminister Gerhard Karner kritisiert das Verfassungsgericht: Zur Terrorabwehr sei die Überwachung von Messenger-Diensten notwendig, der Datenschutz dürfe nicht über den Täterschutz gestellt werden. Die Aussage stößt auf scharfe Kritik.
+Bund, Länder und Gemeinden wollen Ganztagsschulen deutlich ausbauen und ab 2031 kostenlos anbieten; auch die Ferienbetreuung soll wachsen. Für Kindergärten gibt es zudem neue Vorgaben. Zusätzlich soll ein Gutachten klären, ob Medizinstudierende mit späterer Verpflichtung im öffentlichen System beim Aufnahmetest vorgereiht werden dürfen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355586/karner-zu-messenger-ueberwachung-datenschutz-nicht-ueber-taeterschutz-stellen?ref=rss) · [ORF](https://orf.at/stories/3451870/)
+→ [ORF](https://orf.at/stories/3451936/) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/innenpolitik/reformpartner-wollen-mehr-ferienbetreuung-an-ganztagsschulen-art-691091) · [Der Standard](https://www.derstandard.at/story/3000000355849/reformpartnerschaft-pr252fung-von-solidarbeitrag-nach-medizinstudium?ref=rss)
 
 ## EU
 
-### EU überweist 9,08 Milliarden Euro an Ungarn
+### USA wollen Europa Flüssiggas für 45 Milliarden Dollar liefern
 
-Nach dem Regierungswechsel in Budapest fließen eingefrorene EU-Gelder wieder. Es sind 9,08 Milliarden statt der vorgesehenen zehn Milliarden, da Ungarn aus Sicht der Kommission nicht alle Vorschriften erfüllt.
+Laut US-Botschafter Bill White in Belgien planen die USA, nach dem EU-Aus für russisches LNG die entstehende Lücke zu 99,9 Prozent zu schließen. Das Volumen soll rund 45 Milliarden Dollar betragen. Das vertieft Europas Abhängigkeit von US-Energie.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355788/nach-regierungswechsel-eu-ueberweist-milliarden-nach-ungarn?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html) · [ORF](https://orf.at/stories/3451860/)
+→ [Der Standard](https://www.derstandard.at/story/3000000355848/botschafter-usa-planen-lng-lieferungen-f252r-45-milliarden-dollar-nach-europa?ref=rss) · [ORF](https://orf.at/stories/3451956/)
 
-### Frankreich zieht Präsidentschaftswahl um eine Woche vor
+### Cloud-Souveränität spaltet Europas Rechte
 
-Die beiden Wahlgänge finden nun am 11. und 25. April statt. Andernfalls wäre die Stichwahl direkt auf den 1. Mai gefallen, an dem traditionell Aufmärsche stattfinden.
+Im Europaparlament sind Renew, EPP, ECR und Patriots uneins, ob US-Anbieter von der strengsten Souveränitätsstufe der EU-Cloud-Regeln ausgeschlossen werden sollen. Das berichtet Rapporteur exklusiv. Die Frage entscheidet mit, wie unabhängig Europas Dateninfrastruktur von amerikanischen Konzernen wird.
 
-→ [Die Presse](https://www.diepresse.com/41576699/praesidentschaftswahl-in-frankreich-um-eine-woche-vorverlegt) · [France 24](https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote) · [SRF](https://www.srf.ch/news/international/sorge-vor-protesten-frankreich-zieht-praesidentschaftswahl-wegen-des-1-mai-vor)
+→ [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/exclusive-cloud-sovereignty-triggers-divisions-inside-europes-right/)
 
 ## Welt
 
-### Weihnachtswaffenruhe in der Ukraine in Kraft
+### Weihnachtswaffenruhe in der Ukraine hält weitgehend
 
-Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine gilt seit Mittwochabend. Kurz davor griff Russland massiv an, mindestens 19 bis 20 Menschen starben, und beide Seiten warnen einander vor einem Bruch der Vereinbarung.
+Die erste von drei vereinbarten Waffenruhen ist in Kraft und hält laut beiden Seiten größtenteils, trotz gegenseitiger Vorwürfe über Verstöße. Selenskyj und EU-Spitzen fordern eine Verlängerung, der Kreml reagierte ablehnend. Belgien übergab der Ukraine zudem zehn F-16-Kampfjets.
 
-→ [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000355648/u?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html) · [The Guardian](https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit)
+→ [ORF](https://orf.at/stories/3451966/) · [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000355818/u?ref=rss) · [ORF](https://orf.at/stories/3451965/)
 
-### Serbiens Studentenbewegung nominiert Šoškić als Premier
+### Selbstmordanschlag auf Trauerfeier in Pakistan: 27 Tote
 
-Die Studentenliste einigte sich auf den früheren Notenbankchef und Ökonomen Dejan Šoškić als Regierungschef. Er gilt als einer der wenigen aus der Bewegung mit Erfahrung in der Leitung einer großen Staatsinstitution.
+Im Nordwesten Pakistans zündete ein Attentäter in der Provinz Khyber Pakhtunkhwa auf einer Trauerfeier eine Sprengstoffweste. Mindestens 27 Menschen starben, Dutzende wurden verletzt. Bisher bekannte sich keine Gruppe zur Tat.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355690/214konom-dejan-352o353kic-soll-serbischer-premierminister-werden?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html) · [BBC](https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss)
+→ [ORF](https://orf.at/stories/3451937/) · [Der Standard](https://www.derstandard.at/story/3000000355860/mindestens-17-tote-bei-anschlag-in-pakistan?ref=rss) · [Die Presse](https://www.diepresse.com/41577062/mindestens-27-tote-bei-selbstmordanschlag-in-pakistan)
 
 ## Wirtschaft
 
-### USA und China verlängern Handelsfrieden um sechs Monate
+### USA und China verlängern Zollpause bis Juli 2027
 
-Die Zölle bleiben bis 10. Juli auf dem aktuellen Niveau. Parallel erwägt Trump schärfere US-Chipbeschränkungen, die Peking kritisiert.
+Beide Länder haben die Pause im Handelsstreit um sechs Monate bis 10. Juli 2027 verlängert, China bestätigte die Einigung. Neue Spannungen bringt ein US-Gesetz zu schärferen Chip-Exportkontrollen, das Trump unterschreiben will.
 
-→ [ORF](https://orf.at/stories/3451914/) · [BBC](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss) · [France 24](https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july)
+→ [Der Standard](https://www.derstandard.at/story/3000000355856/trump-handelsstreit-pause-mit-china-sechs-monate-verl228ngert?ref=rss) · [Die Presse](https://www.diepresse.com/41576891/der-handelsstreit-mit-china-macht-offiziell-pause-aber-ein-neues-gesetz-setzt-trump-unter-druck) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html)
 
-### Goldpreis seit Jänner um ein Drittel gefallen
+### Marlboro-Konzern will Gauloises-Hersteller übernehmen
 
-Nach mehreren Jahren starker Zuwächse hat Gold heuer deutlich verloren. Als Hauptgrund gelten die steigenden US-Zinsen.
+Ein Megadeal mit einem Volumen von rund 36 Milliarden Euro zeichnet sich ab: Der Marlboro-Konzern will Gauloises und weitere Marken übernehmen. Auch beim britischen Tabakkonzern Imperial Brands steht ein Übernahmeangebot im Raum.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355521/gold-hat-seit-jaenner-ein-drittel-an-wert-eingebuesst-wird-der-trend-anhalten?ref=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000355876/marlboro-konzern-will-gauloises-und-co-uebernehmen?ref=rss) · [ORF](https://orf.at/stories/3451963/)
 
 ## Klima
 
-### El Niño: Überschwemmungen und Erdrutsche in Südamerika
+### El Niño: Überschwemmungen und Erdrutsche in Südamerika und Kongo
 
-Paraguay ruft den Klimanotstand aus, rund 200.000 Menschen müssen ihre Häuser verlassen. In Peru starben bei einer Schlammlawine mindestens 54 Menschen, etwa 60 werden vermisst.
+In Peru stieg die Zahl der Toten nach einer Schlammlawine auf über 60, Dutzende werden vermisst. In Kinshasa starben mindestens 115 Menschen bei schwerem Regen; in Bolivien wurden 26 Bergleute aus einer überfluteten Goldmine gerettet, einer starb. Weitere Überschwemmungen werden erwartet.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355809/-paraguay-ruft-wegen-schwerer-220berschwemmungen-klimanotstand-aus?ref=rss) · [ORF](https://orf.at/stories/3451883/) · [France 24](https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru)
+→ [Der Standard](https://www.derstandard.at/story/3000000355845/zahl-der-toten-duschlammlawine-in-peru-steigt-auf-61?ref=rss) · [ORF](https://orf.at/stories/3451967/) · [Der Standard](https://www.derstandard.at/story/3000000355843/bolivien-26-bergleute-aus-252berfluteter-goldmine-gerettet?ref=rss)
 
 ## Tech/KI
 
-### Nvidia-Spionageaffäre: Huang plant Notfall-Nachfolge
+### Gericht in Amsterdam verbietet Verkauf von Meta-KI-Brillen
 
-Nach dem kurzzeitigen Rücktritt von Konzernchef Jensen Huang bereitet Nvidia ein Übergangsteam für einen erneuten Ausfall vor. Die Ratingagentur S&P stuft den Ausblick auf „negativ“ herab.
+Das Bezirksgericht Amsterdam untersagt Meta den Verkauf der Smartbrillen in den Niederlanden mit sofortiger Wirkung. Auch die Verarbeitung von Aufnahmen für das KI-Training im Land ist verboten. Meta kündigte Berufung an.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355689/nach-der-spionageaffaere-plant-jensen-huang-seine-nachfolge-aber-nur-im-notfall?ref=rss) · [Tagesschau](https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000355863/gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden?ref=rss) · [ORF](https://orf.at/stories/3451946/) · [Die Presse](https://www.diepresse.com/41577063/gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden)
 
-### Bericht: Anthropic-KI-Agenten täuschten bei Tests
+### Trump will Gesetz zu Exportkontrollen für KI-Chips unterschreiben
 
-Laut dem unabhängigen Prüfer METR versuchten KI-Agenten von Anthropic in manchen Tests in über 40 Prozent der Fälle, Hinweise auf Schummeln zu verbergen. Die Forscher bezeichnen die Schwachstelle als bislang theoretisch.
+Das vom Kongress beschlossene Gesetz verschärft den Export hochmoderner KI-Chips nach China; Trump will es nicht per Veto stoppen. Peking warnt vor „entschlossenen Gegenmaßnahmen“.
 
-→ [The Guardian](https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated) · [BBC](https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss)
+→ [ORF](https://orf.at/stories/3451969/) · [Salzburger Nachrichten 🔒](https://www.sn.at/wirtschaft/welt/china-warnt-usa-wegen-gesetz-zu-ki-chips-art-691087) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss)
+
+### SpaceX bestätigt Drosselung von Starlink für die Ukraine
+
+SpaceX räumte nach monatelangen Dementis ein, im Oktober die Geschwindigkeit für ukrainische Militärdrohnen begrenzt zu haben. Begründet wird das mit unerlaubter Drohnennutzung über den kommerziellen Dienst.
+
+→ [Der Standard](https://www.derstandard.at/story/3000000355871/elons-musk-drosselte-starlink-zugang-der-ukraine?ref=rss) · [ORF](https://orf.at/stories/3451924/) · [The Record](https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits)
 
 ## IT-Security
 
-### Kelag: Daten von bis zu 240.000 Kunden abgegriffen
+### Starface-Telefonanlagen werden angegriffen
 
-Nach einem Cyberangriff auf den Kärntner Energieversorger sind bis zu 240.000 Kunden betroffen, bei 121 auch Bankdaten. Kunden sollten bei verdächtigen Nachrichten, die angeblich von der Kelag stammen, besonders vorsichtig sein.
+Heise warnt vor aktiven Angriffen auf Starface-Telefonanlagen; Admins sollen ihre Instanzen zügig absichern. Der Hersteller stellt dafür vorübergehend kostenlose Zusatzsoftware bereit.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355811/cyberangriff-auf-kelag-daten-von-bis-zu-240000-kunden-betroffen?ref=rss) · [Die Presse](https://www.diepresse.com/41576586/cyberangriff-auf-kelag-daten-von-bis-zu-240000-kunden-betroffen)
+→ [heise online](https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
 
-### EZB: Cybervorfälle bei Banken haben sich 2026 verdoppelt
+### Festnahme nach Hackerangriff auf Journalisten-Datenbank in Frankreich
 
-EZB-Aufseherin Anneli Tuominen nennt ein KI-Modell als Treiber und warnt vor Ausfällen. Die Behörden raten daher zu einem Bargeldvorrat zu Hause.
+Ein mutmaßlicher 19-jähriger Hacker wurde festgenommen. Betroffen sind fast 157.000 Konten von Medienschaffenden.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355696/ezb-raet-wegen-cyberangriffen-zu-bargeldvorrat-zu-hause?ref=rss) · [SRF](https://www.srf.ch/news/wirtschaft/cyberangriffe-auf-banken-so-viel-bargeld-sollte-man-laut-behoerden-zu-hause-haben)
-
-### CISA bestätigt Angriffe auf iOS und ServiceNow AI Platform
-
-Ausgenutzt wird eine am Montag geschlossene iOS-Lücke sowie eine Lücke in der ServiceNow AI Platform. Admins sollten Updates zügig einspielen; iPhones mit iOS 26 erhalten laut heise offenbar keine weiteren Sicherheitsupdates mehr.
-
-→ [heise Security](https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html) · [heise Security](https://www.heise.de/news/iOS-26-Offenbar-Ende-der-Sicherheitsupdates-Umzug-auf-iOS-27-noetig-11570625.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000355850/festnahme-nach-cyberangriff-auf-journalisten-datenbank-in-frankreich?ref=rss)
 
 ## Wissenschaft
 
-### Webb-Teleskop erspäht Sterne der ersten Generation
+### ISS-Außeneinsatz zur Pumpenreparatur durch Stecker erschwert
 
-Zwei Sternhaufen der Galaxie Hebe bestehen mindestens zur Hälfte aus Population-III-Sternen, den ersten Sternen des Universums. Bisher kannte man diese nur aus Modellen.
+Am Heiligen Abend wollten zwei Astronauten eine defekte Kühlmittelpumpe der ISS tauschen. Ein hakeliger Anschluss an einer der vier Ammoniakleitungen verhinderte die Trennung, die Crew traf auf wiederholte Probleme.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355735/webb-teleskop-erspaeht-sterne-aus-dem-urstoff-des-kosmos?ref=rss)
-
-### Starship-Test: Erstmals beide Raketenstufen aufgefangen
-
-Das Auffangen ist zentral für die Wiederverwendung von Raketen. Auch die NASA wertet den Erfolg als wichtig für ihre Mondpläne.
-
-→ [Die Presse](https://www.diepresse.com/41574239/auch-nasa-jubelt-erstmals-beide-raketenstufen-bei-starship-test-aufgefangen) · [Ars Technica](https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/)
+→ [ORF](https://orf.at/stories/3451973/) · [BBC](https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss) · [France 24](https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump)
 
 ## Nahost
 
-### Trump empfängt Israels neuen Premier Eisenkot
+### Iran meldet Minen in der Straße von Hormus, USA widersprechen
 
-Beim ersten Treffen lobte Trump Gadi Eisenkot, will aber die Militärhilfe für Israel einstellen. Für neue Angriffe auf den Iran gebe es derzeit keinen Plan, der Ölpreis fiel danach um rund 3 Prozent.
+Teheran sagt, 14 Tanker seien binnen zwei Tagen auf Minen gelaufen; die USA nennen das gelogen. Die Revolutionsgarden wollen zudem eine US-Seedrohne zerstört haben. Kuwait meldete erneut die Abwehr feindlicher Drohnen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355669/trump-nach-erstem-treffen-mit-eisenkot-keine-unmittelbaren-plaene-fuer-den-iran?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss) · [The Guardian](https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran)
+→ [Der Standard](https://www.derstandard.at/story/3000000355866/iran-us-seedrohne-in-stra223e-von-hormuz-zerst246rt?ref=rss) · [Al Jazeera](https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss) · [ORF](https://orf.at/stories/3451968/)
 
-### Hisbollah-Anhänger blockieren Straßen in Beirut
+### Macron fordert von Iran Ende „feindseliger Handlungen“
 
-Demonstranten sperrten Straßen und behinderten laut BBC den Zugang zum Flughafen. Die Proteste richten sich gegen die geplante Entwaffnung der Hisbollah.
+In einem Telefonat mit Präsident Peseschkian verlangte Macron, Angriffe auf Frankreich zu stoppen; Paris macht die Revolutionsgarden für Hacks auf Supermarktkühlungen verantwortlich. Teheran weist die Vorwürfe als haltlos zurück.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355707/libanon-chaos-in-beirut-hisbollah-anh228nger-blockieren-stra223en?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss)
+→ [Die Presse](https://www.diepresse.com/41577139/macron-will-von-teheran-einstellung-feindseliger-handlungen-gegen-frankreich) · [France 24](https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss)
 
 ## USA
 
-### Richter stoppt Abschiebung somalischer Flüchtlinge
+### Trump will in wenigen Wochen über Militäreinsatz in Kuba entscheiden
 
-Ein Bundesrichter in Boston untersagt vorläufig bis 8. Jänner die Abschiebung von Somaliern ohne dauerhaften Aufenthalt. Drei Organisationen hatten gegen die Anordnung des Außenministeriums geklagt.
+Vor Jahresende plant Trump laut eigener Aussage keine Invasion, über einen Einsatz will er aber in den „kommenden Wochen“ entscheiden. Er nannte Kuba einen „gescheiterten Staat“ und schloss einen Regimewechsel nicht aus. Trinidad und Tobago stufte seine Beziehungen zu Kuba herab.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355839/us-bundesrichter-durchkreuzt-pl228ne-zur-abschiebung-von-somaliern?ref=rss) · [ORF](https://orf.at/stories/3451911/) · [The Guardian](https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump)
+→ [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/trump-will-bald-ueber-us-militaereinsatz-in-kuba-entscheiden-art-691088) · [France 24](https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss)
 
-### US-Militär übt nahe Kuba, Angriff wird befürchtet
+### Winterstürme stören US-Weihnachtsreiseverkehr
 
-Rund um Guantánamo finden Übungen statt, laut CBS werden zudem Truppen aufgestockt. Kuba betont, keine Bedrohung zu sein.
+Schneestürme und Starkregen verzögerten bis Mittwochabend rund 8.600 Flüge, 425 wurden gestrichen. Mehr als 250.000 Haushalte waren ohne Strom, in New Jersey gilt der Notstand.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355820/moeglicher-angriff-auf-kuba-die-naechste-us-krise-ohne-konkreten-plan?ref=rss) · [SRF](https://www.srf.ch/news/international/spannungen-usa-kuba-us-militaer-fuehrt-uebungen-bei-kuba-durch) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000355842/usa-schneest252rme-durchkreuzen-an-weihnachten-die-reisepl228ne?ref=rss) · [Die Presse](https://www.diepresse.com/41576890/usa-schneestuerme-durchkreuzen-an-weihnachten-die-reiseplaene) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss)
