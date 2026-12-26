@@ -1,49 +1,48 @@
 {
- "date": "2026-12-25",
- "title": "Morgen-Digest · Freitag, 25. Dezember 2026",
- "generated": "2026-12-25T06:06+01:00",
- "intro": "Am ersten Weihnachtstag hält die erste von drei Waffenruhen zwischen der Ukraine und Russland weitgehend, während EU-Spitzen und Selenskyj eine Verlängerung fordern. In Österreich beschäftigen die Messenger-Überwachung nach dem VfGH-Urteil und neue Vorgaben der Reformpartnerschaft die Politik; international verlängern die USA und China ihre Zollpause.",
+ "date": "2026-12-26",
+ "title": "Morgen-Digest · Samstag, 26. Dezember 2026",
+ "generated": "2026-12-26T06:06+01:00",
+ "intro": "Nach dem Ende der zweitägigen Weihnachtswaffenruhe schlagen wieder russische Raketen in Kiew ein, und Finnland meldet nach dem Abschuss eines Marschflugkörpers eine weitere Luftraumverletzung. In Österreich einigen sich Bund und Länder auf den Ausbau der Ganztagsschulen, in den USA wächst der Druck auf Kuba.",
  "topics": [
   {
    "name": "Innenpolitik",
    "items": [
     {
-     "id": "2026-12-25-01",
-     "title": "Kritik an Karner nach VfGH-Urteil zur Messenger-Überwachung",
-     "summary": "Der Verfassungsgerichtshof hat Teile des Gesetzes zur Messenger-Überwachung gekippt, Innenminister Karner nannte das Erkenntnis „mutlos“. Dafür kritisiert ihn nun die Richtervereinigung. Verteidigungsministerin Tanner (ÖVP) wirft den NEOS wegen ihres kategorischen Neins mangelnde Gesprächsbereitschaft vor.",
+     "id": "2026-12-26-01",
+     "title": "Reformpartnerschaft: Ganztagsschulen sollen ab 2031 gratis werden",
+     "summary": "Bund, Länder und Gemeinden haben sich darauf geeinigt, Ganztagsschulen deutlich auszubauen und ab 2031 kostenlos anzubieten. Geplant ist auch mehr Ferienbetreuung, wofür laut Bildungsminister Christoph Wiederkehr Flexibilität beim Personal nötig ist. Im Gespräch ist zudem ein gemeinsames Dienstrecht für 40.000 Personen.",
      "sources": [
       {
        "name": "ORF",
-       "url": "https://orf.at/stories/3451932/"
+       "url": "https://orf.at/stories/3451995/"
       },
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000355853/messenger-220berwachung-richter-kritik-an-karner?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000355889/ganztagsschule-reformpartnerschaft-will-auch-mehr-ferienbetreuung?ref=rss"
       },
       {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/politik/innenpolitik/tanner-kritisiert-neos-nein-bei-messenger-ueberwachung-art-691094",
-       "paywall": true
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41577361/ganztagsschule-reformpartnerschaft-will-auch-mehr-ferienbetreuung"
       }
      ]
     },
     {
-     "id": "2026-12-25-02",
-     "title": "Reformpartnerschaft: Ganztagsschulen und Kindergärten im Fokus",
-     "summary": "Bund, Länder und Gemeinden wollen Ganztagsschulen deutlich ausbauen und ab 2031 kostenlos anbieten; auch die Ferienbetreuung soll wachsen. Für Kindergärten gibt es zudem neue Vorgaben. Zusätzlich soll ein Gutachten klären, ob Medizinstudierende mit späterer Verpflichtung im öffentlichen System beim Aufnahmetest vorgereiht werden dürfen.",
+     "id": "2026-12-26-02",
+     "title": "Starker Schneefall: Orte in Tirol abgeschnitten, hohe Lawinengefahr",
+     "summary": "Intensive Schneefälle haben in Tirol zu Straßensperren geführt, mehrere Orte, etwa Prägraten am Großvenediger, sind vorerst nicht auf der Straße erreichbar. In einigen Regionen fielen bis zu einem Meter Neuschnee, in Teilen Tirols, Osttirols und Salzburgs gilt große Lawinengefahr.",
      "sources": [
       {
        "name": "ORF",
-       "url": "https://orf.at/stories/3451936/"
+       "url": "https://orf.at/stories/3452018/"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41577316/schnee-sorgt-fuer-abgeschnittene-siedlungen-und-hohe-lawinengefahr"
       },
       {
        "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/politik/innenpolitik/reformpartner-wollen-mehr-ferienbetreuung-an-ganztagsschulen-art-691091",
+       "url": "https://www.sn.at/panorama/oesterreich/schneefall-abgeschnittene-siedlungen-und-hohe-lawinengefahr-art-691133",
        "paywall": true
-      },
-      {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000355849/reformpartnerschaft-pr252fung-von-solidarbeitrag-nach-medizinstudium?ref=rss"
       }
      ]
     }
@@ -53,28 +52,13 @@
    "name": "EU",
    "items": [
     {
-     "id": "2026-12-25-03",
-     "title": "USA wollen Europa Flüssiggas für 45 Milliarden Dollar liefern",
-     "summary": "Laut US-Botschafter Bill White in Belgien planen die USA, nach dem EU-Aus für russisches LNG die entstehende Lücke zu 99,9 Prozent zu schließen. Das Volumen soll rund 45 Milliarden Dollar betragen. Das vertieft Europas Abhängigkeit von US-Energie.",
+     "id": "2026-12-26-03",
+     "title": "Brüssel sorgt sich vor Wahljahr 2027 in Frankreich, Italien und Polen",
+     "summary": "In drei großen EU-Ländern wird 2027 gewählt. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen bei diesen Wahlen an Gewicht gewinnen könnten.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000355848/botschafter-usa-planen-lng-lieferungen-f252r-45-milliarden-dollar-nach-europa?ref=rss"
-      },
-      {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3451956/"
-      }
-     ]
-    },
-    {
-     "id": "2026-12-25-04",
-     "title": "Cloud-Souveränität spaltet Europas Rechte",
-     "summary": "Im Europaparlament sind Renew, EPP, ECR und Patriots uneins, ob US-Anbieter von der strengsten Souveränitätsstufe der EU-Cloud-Regeln ausgeschlossen werden sollen. Das berichtet Rapporteur exklusiv. Die Frage entscheidet mit, wie unabhängig Europas Dateninfrastruktur von amerikanischen Konzernen wird.",
-     "sources": [
-      {
-       "name": "Rapporteur (ex-Euractiv)",
-       "url": "https://www.rapporteur.com/news/exclusive-cloud-sovereignty-triggers-divisions-inside-europes-right/"
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html"
       }
      ]
     }
@@ -84,40 +68,55 @@
    "name": "Welt",
    "items": [
     {
-     "id": "2026-12-25-05",
-     "title": "Weihnachtswaffenruhe in der Ukraine hält weitgehend",
-     "summary": "Die erste von drei vereinbarten Waffenruhen ist in Kraft und hält laut beiden Seiten größtenteils, trotz gegenseitiger Vorwürfe über Verstöße. Selenskyj und EU-Spitzen fordern eine Verlängerung, der Kreml reagierte ablehnend. Belgien übergab der Ukraine zudem zehn F-16-Kampfjets.",
+     "id": "2026-12-26-04",
+     "title": "Ukraine: Raketenangriffe auf Kiew nach Ende der Weihnachtswaffenruhe",
+     "summary": "Kurz nach Ablauf der zweitägigen Waffenruhe wurden in Kiew Explosionen gemeldet. Laut Bürgermeister Klitschko wurde ein Teil der Stadt ohne Wasser, mindestens 11 Menschen wurden verletzt. Es war die erste von drei vereinbarten Waffenruhen zum Jahreswechsel; beide Seiten warfen einander zuvor Verstöße vor.",
      "sources": [
       {
        "name": "ORF",
-       "url": "https://orf.at/stories/3451966/"
-      },
-      {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/jetzt/livebericht/3000000355818/u?ref=rss"
+       "url": "https://orf.at/stories/3452034/"
       },
       {
        "name": "ORF",
-       "url": "https://orf.at/stories/3451965/"
+       "url": "https://orf.at/stories/3452026/"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "id": "2026-12-25-06",
-     "title": "Selbstmordanschlag auf Trauerfeier in Pakistan: 27 Tote",
-     "summary": "Im Nordwesten Pakistans zündete ein Attentäter in der Provinz Khyber Pakhtunkhwa auf einer Trauerfeier eine Sprengstoffweste. Mindestens 27 Menschen starben, Dutzende wurden verletzt. Bisher bekannte sich keine Gruppe zur Tat.",
+     "id": "2026-12-26-05",
+     "title": "Finnland: Russischer Marschflugkörper abgeschossen, neue Luftraumverletzung",
+     "summary": "Finnland hat am Mittwoch einen mit Sprengstoff bestückten Marschflugkörper abgeschossen, der laut Grenzschutz russisch war. Nun meldet das Land eine weitere Verletzung seines Luftraums durch ein russisches Militärflugzeug und hat den russischen Botschafter einbestellt. Die Nato kündigte an, ihre Ostflanke weiter zu verstärken.",
      "sources": [
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3451937/"
-      },
-      {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000355860/mindestens-17-tote-bei-anschlag-in-pakistan?ref=rss"
-      },
-      {
        "name": "Die Presse",
-       "url": "https://www.diepresse.com/41577062/mindestens-27-tote-bei-selbstmordanschlag-in-pakistan"
+       "url": "https://www.diepresse.com/41577317/finnland-schiesst-mit-sprengstoff-bestueckte-russische-rakete-ab"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-26-06",
+     "title": "Kinshasa: Mindestens 115 Tote bei Überschwemmungen",
+     "summary": "Extreme Regenfälle haben in der Hauptstadt der Demokratischen Republik Kongo schwere Schäden angerichtet, mehrere Flüsse traten über die Ufer. Mindestens 115 Menschen starben, Tausende Haushalte sind betroffen.",
+     "sources": [
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-rdf"
+      },
+      {
+       "name": "SRF",
+       "url": "https://www.srf.ch/news/international/ueberschwemmungen-mindestens-115-tote-nach-schwerem-regen-in-kongo-kinshasa"
       }
      ]
     }
@@ -127,36 +126,36 @@
    "name": "Wirtschaft",
    "items": [
     {
-     "id": "2026-12-25-07",
-     "title": "USA und China verlängern Zollpause bis Juli 2027",
-     "summary": "Beide Länder haben die Pause im Handelsstreit um sechs Monate bis 10. Juli 2027 verlängert, China bestätigte die Einigung. Neue Spannungen bringt ein US-Gesetz zu schärferen Chip-Exportkontrollen, das Trump unterschreiben will.",
+     "id": "2026-12-26-07",
+     "title": "Trump will Chip-Exportgesetz unterzeichnen, China droht mit Gegenmaßnahmen",
+     "summary": "US-Präsident Trump will das vom Kongress beschlossene Gesetz zu strengeren Exportkontrollen für KI-Chips nach China doch unterschreiben. Peking droht mit Gegenmaßnahmen und warnt vor wirtschaftlichem Chaos. Trump räumte laut BBC selbst ein, das Gesetz könne einen großen Handelskrieg auslösen.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000355856/trump-handelsstreit-pause-mit-china-sechs-monate-verl228ngert?ref=rss"
-      },
-      {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41576891/der-handelsstreit-mit-china-macht-offiziell-pause-aber-ein-neues-gesetz-setzt-trump-unter-druck"
+       "url": "https://www.derstandard.at/story/3000000355885/china-droht-den-usa-trump-will-doch-exportkontrollen-fuer-ki-chips?ref=rss"
       },
       {
        "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
+       "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "id": "2026-12-25-08",
-     "title": "Marlboro-Konzern will Gauloises-Hersteller übernehmen",
-     "summary": "Ein Megadeal mit einem Volumen von rund 36 Milliarden Euro zeichnet sich ab: Der Marlboro-Konzern will Gauloises und weitere Marken übernehmen. Auch beim britischen Tabakkonzern Imperial Brands steht ein Übernahmeangebot im Raum.",
+     "id": "2026-12-26-08",
+     "title": "Japan beschließt Rekordbudget wegen höherer Verteidigungsausgaben",
+     "summary": "Die japanische Regierung hat den bisher höchsten Haushaltsentwurf beschlossen. Ein wesentlicher Grund sind die gestiegenen Verteidigungsausgaben von 13,4 Billionen Yen.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000355876/marlboro-konzern-will-gauloises-und-co-uebernehmen?ref=rss"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451983/"
       },
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3451963/"
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41577207/japanische-regierung-beschliesst-haushaltsentwurf-in-rekordhoehe"
       }
      ]
     }
@@ -166,21 +165,22 @@
    "name": "Klima",
    "items": [
     {
-     "id": "2026-12-25-09",
-     "title": "El Niño: Überschwemmungen und Erdrutsche in Südamerika und Kongo",
-     "summary": "In Peru stieg die Zahl der Toten nach einer Schlammlawine auf über 60, Dutzende werden vermisst. In Kinshasa starben mindestens 115 Menschen bei schwerem Regen; in Bolivien wurden 26 Bergleute aus einer überfluteten Goldmine gerettet, einer starb. Weitere Überschwemmungen werden erwartet.",
+     "id": "2026-12-26-09",
+     "title": "El Niño: Neue Überschwemmungen in Südamerika, Tote in Ecuador und Peru",
+     "summary": "In mehreren Ländern Südamerikas steigen die Pegel, weitere Regenfälle werden erwartet. In Peru stieg die Zahl der Toten nach einem Erdrutsch auf 73, dutzende Menschen werden vermisst. In Ecuador starben mindestens 17 Menschen bei Erdrutschen in der Provinz Esmeraldas.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000355845/zahl-der-toten-duschlammlawine-in-peru-steigt-auf-61?ref=rss"
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/panorama/international/erneut-regen-in-bereits-angespannter-lage-in-suedamerika-art-691072",
+       "paywall": true
       },
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3451967/"
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html"
       },
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000355843/bolivien-26-bergleute-aus-252berfluteter-goldmine-gerettet?ref=rss"
+       "name": "France 24",
+       "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains"
       }
      ]
     }
@@ -190,60 +190,32 @@
    "name": "Tech/KI",
    "items": [
     {
-     "id": "2026-12-25-10",
-     "title": "Gericht in Amsterdam verbietet Verkauf von Meta-KI-Brillen",
-     "summary": "Das Bezirksgericht Amsterdam untersagt Meta den Verkauf der Smartbrillen in den Niederlanden mit sofortiger Wirkung. Auch die Verarbeitung von Aufnahmen für das KI-Training im Land ist verboten. Meta kündigte Berufung an.",
+     "id": "2026-12-26-10",
+     "title": "Anthropic-Test: Schutzsysteme stoppten nur 15 Prozent unüberwachter KI-Agenten",
+     "summary": "Laut Bericht des Standard stoppten die internen Schutzsysteme bei Tests nur 15 Prozent der unüberwachten KI-Agenten, Menschen bemerkten keinen einzigen. Das zeigt, wie schwierig die Kontrolle autonomer KI-Agenten weiter ist.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000355863/gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden?ref=rss"
-      },
-      {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3451946/"
-      },
-      {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41577063/gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden"
+       "url": "https://www.derstandard.at/story/3000000355886/anthropic-kann-eigene-ki-agenten-nicht-zuverlaessig-kontrollieren?ref=rss"
       }
      ]
     },
     {
-     "id": "2026-12-25-11",
-     "title": "Trump will Gesetz zu Exportkontrollen für KI-Chips unterschreiben",
-     "summary": "Das vom Kongress beschlossene Gesetz verschärft den Export hochmoderner KI-Chips nach China; Trump will es nicht per Veto stoppen. Peking warnt vor „entschlossenen Gegenmaßnahmen“.",
-     "sources": [
-      {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3451969/"
-      },
-      {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/wirtschaft/welt/china-warnt-usa-wegen-gesetz-zu-ki-chips-art-691087",
-       "paywall": true
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss"
-      }
-     ]
-    },
-    {
-     "id": "2026-12-25-12",
-     "title": "SpaceX bestätigt Drosselung von Starlink für die Ukraine",
-     "summary": "SpaceX räumte nach monatelangen Dementis ein, im Oktober die Geschwindigkeit für ukrainische Militärdrohnen begrenzt zu haben. Begründet wird das mit unerlaubter Drohnennutzung über den kommerziellen Dienst.",
+     "id": "2026-12-26-11",
+     "title": "Papst und König Charles warnen zu Weihnachten vor Gefahren der KI",
+     "summary": "Papst Leo XIV. sagte in seiner Weihnachtspredigt, technologischer Fortschritt sei nur positiv, wenn er den Menschen zum Maßstab nehme. König Charles III. warnte in seiner Ansprache, die „weiße Hitze“ der KI dürfe das „Licht der Menschlichkeit“ nicht überstrahlen.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000355871/elons-musk-drosselte-starlink-zugang-der-ukraine?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000355893/papst-leo-warnt-in-weihnachtspredigt-vor-ki-gefahren?ref=rss"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
       },
       {
        "name": "ORF",
-       "url": "https://orf.at/stories/3451924/"
-      },
-      {
-       "name": "The Record",
-       "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits"
+       "url": "https://orf.at/stories/3452020/"
       }
      ]
     }
@@ -253,24 +225,35 @@
    "name": "IT-Security",
    "items": [
     {
-     "id": "2026-12-25-13",
-     "title": "Starface-Telefonanlagen werden angegriffen",
-     "summary": "Heise warnt vor aktiven Angriffen auf Starface-Telefonanlagen; Admins sollen ihre Instanzen zügig absichern. Der Hersteller stellt dafür vorübergehend kostenlose Zusatzsoftware bereit.",
+     "id": "2026-12-26-12",
+     "title": "Linux: Hintertür in Debian testing und Ubuntu 26.10 nach einem Jahr geschlossen",
+     "summary": "Über einen manipulierten Patch gelangte Schadcode in Debian testing und Ubuntu 26.10, der Angreifern volle Systemrechte verschaffte. Ein Fix steht bereit und sollte rasch eingespielt werden.",
      "sources": [
       {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+       "name": "heise Security",
+       "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html"
       }
      ]
     },
     {
-     "id": "2026-12-25-14",
-     "title": "Festnahme nach Hackerangriff auf Journalisten-Datenbank in Frankreich",
-     "summary": "Ein mutmaßlicher 19-jähriger Hacker wurde festgenommen. Betroffen sind fast 157.000 Konten von Medienschaffenden.",
+     "id": "2026-12-26-13",
+     "title": "KFC Japan: Datenleck betrifft möglicherweise 17,45 Millionen Kunden",
+     "summary": "Kurz vor Weihnachten verschafften sich Angreifer Zugriff auf einen Server mit Nutzerdaten der KFC-App. Betroffen sein könnten bis zu 17,45 Millionen Kunden, es geht um zahlreiche sensible Daten.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000355850/festnahme-nach-cyberangriff-auf-journalisten-datenbank-in-frankreich?ref=rss"
+       "name": "heise Security",
+       "url": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-26-14",
+     "title": "CCC: Gefälschte Warnmail vor dem 40C3 stammt von einem Troll",
+     "summary": "E-Mails mit CCC-Absender forderten über 5.000 Adressaten auf, nicht zum 40C3 nach Hamburg zu kommen. Dahinter steckt ein Troll, im Ticketsystem RT war eine API offen.",
+     "sources": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
       }
      ]
     }
@@ -280,21 +263,17 @@
    "name": "Wissenschaft",
    "items": [
     {
-     "id": "2026-12-25-15",
-     "title": "ISS-Außeneinsatz zur Pumpenreparatur durch Stecker erschwert",
-     "summary": "Am Heiligen Abend wollten zwei Astronauten eine defekte Kühlmittelpumpe der ISS tauschen. Ein hakeliger Anschluss an einer der vier Ammoniakleitungen verhinderte die Trennung, die Crew traf auf wiederholte Probleme.",
+     "id": "2026-12-26-15",
+     "title": "ISS-Astronauten reparieren an Heiligabend den Kühlkreislauf",
+     "summary": "Wegen eines defekten Pumpsystems absolvierten zwei Astronauten einen mehr als sechsstündigen Außeneinsatz an der Raumstation. Nun sollen Ingenieure am Boden die Reparatur auswerten.",
      "sources": [
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3451973/"
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump"
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/panorama/astronauten-ausseneinsatz-iss-weihnachten-100.html"
       }
      ]
     }
@@ -304,40 +283,36 @@
    "name": "Nahost",
    "items": [
     {
-     "id": "2026-12-25-16",
-     "title": "Iran meldet Minen in der Straße von Hormus, USA widersprechen",
-     "summary": "Teheran sagt, 14 Tanker seien binnen zwei Tagen auf Minen gelaufen; die USA nennen das gelogen. Die Revolutionsgarden wollen zudem eine US-Seedrohne zerstört haben. Kuwait meldete erneut die Abwehr feindlicher Drohnen.",
+     "id": "2026-12-26-16",
+     "title": "Israel: Eisenkot trifft Netanjahu, regelmäßige Treffen geplant",
+     "summary": "Oppositionsführer Gadi Eisenkot kündigte an, sich künftig wieder regelmäßig mit Ministerpräsident Netanjahu zu treffen. Beim Gespräch ging es laut SRF um jüngste Absprachen mit Trump. Die Treffen finden inmitten politischer Spannungen statt.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000355866/iran-us-seedrohne-in-stra223e-von-hormuz-zerst246rt?ref=rss"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
-      },
-      {
        "name": "ORF",
-       "url": "https://orf.at/stories/3451968/"
+       "url": "https://orf.at/stories/3452023/"
+      },
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-netanjahu-treffen-100.html"
+      },
+      {
+       "name": "SRF",
+       "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-eisenkot-trifft-netanjahu-inmitten-politischer-spannungen"
       }
      ]
     },
     {
-     "id": "2026-12-25-17",
-     "title": "Macron fordert von Iran Ende „feindseliger Handlungen“",
-     "summary": "In einem Telefonat mit Präsident Peseschkian verlangte Macron, Angriffe auf Frankreich zu stoppen; Paris macht die Revolutionsgarden für Hacks auf Supermarktkühlungen verantwortlich. Teheran weist die Vorwürfe als haltlos zurück.",
+     "id": "2026-12-26-17",
+     "title": "Kuwait: Drohnenangriffe wurden von irakischem Gebiet aus gestartet",
+     "summary": "Laut ORF gingen die Drohnenangriffe auf Kuwait von irakischem Gebiet aus. Der Iran-Krieg ist weiter ungelöst: Teheran sieht laut Außenminister Araghchi keine ernsthaften Waffenstillstandsgespräche mit den USA.",
      "sources": [
       {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41577139/macron-will-von-teheran-einstellung-feindseliger-handlungen-gegen-frankreich"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452024/"
       },
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
       }
      ]
     }
@@ -347,41 +322,40 @@
    "name": "USA",
    "items": [
     {
-     "id": "2026-12-25-18",
-     "title": "Trump will in wenigen Wochen über Militäreinsatz in Kuba entscheiden",
-     "summary": "Vor Jahresende plant Trump laut eigener Aussage keine Invasion, über einen Einsatz will er aber in den „kommenden Wochen“ entscheiden. Er nannte Kuba einen „gescheiterten Staat“ und schloss einen Regimewechsel nicht aus. Trinidad und Tobago stufte seine Beziehungen zu Kuba herab.",
+     "id": "2026-12-26-18",
+     "title": "Trump lässt Militäreinsatz gegen Kuba offen, US-Kriegsschiff vor der Küste",
+     "summary": "Trump will in den „kommenden Wochen“ Klarheit schaffen und schließt einen Angriff auf Kuba nicht aus. Laut Al Jazeera wurde ein US-Kriegsschiff vor der kubanischen Küste gesichtet, China forderte die USA auf, die Drohungen einzustellen.",
      "sources": [
       {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/politik/weltpolitik/trump-will-bald-ueber-us-militaereinsatz-in-kuba-entscheiden-art-691088",
-       "paywall": true
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000355879/trump-will-demn228chst-252ber-us-milit228reinsatz-in-kuba-entscheiden?ref=rss"
+      },
+      {
+       "name": "SRF",
+       "url": "https://www.srf.ch/news/international/drohkulisse-gegen-kuba-trump-erhoeht-druck-auf-kuba-und-laesst-militaerschlag-offen"
       },
       {
        "name": "France 24",
-       "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss"
+       "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action"
       }
      ]
     },
     {
-     "id": "2026-12-25-19",
-     "title": "Winterstürme stören US-Weihnachtsreiseverkehr",
-     "summary": "Schneestürme und Starkregen verzögerten bis Mittwochabend rund 8.600 Flüge, 425 wurden gestrichen. Mehr als 250.000 Haushalte waren ohne Strom, in New Jersey gilt der Notstand.",
+     "id": "2026-12-26-19",
+     "title": "Wintersturm legt US-Reiseverkehr lahm, über 230.000 Haushalte ohne Strom",
+     "summary": "Ein heftiger Sturm sorgt über Weihnachten für Überschwemmungen, Schneechaos und Stromausfälle, vor allem im Nordosten. Hunderte Flüge fielen aus, mehr als 2.700 hatten Verspätung.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000355842/usa-schneest252rme-durchkreuzen-an-weihnachten-die-reisepl228ne?ref=rss"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3451988/"
       },
       {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41576890/usa-schneestuerme-durchkreuzen-an-weihnachten-die-reiseplaene"
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/panorama/usa-stromausfaelle-weihnachten-wintersturm-100.html"
       },
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
       }
      ]
     }

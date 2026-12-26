@@ -1,137 +1,137 @@
-# Morgen-Digest · Freitag, 25. Dezember 2026
+# Morgen-Digest · Samstag, 26. Dezember 2026
 
-_Am ersten Weihnachtstag hält die erste von drei Waffenruhen zwischen der Ukraine und Russland weitgehend, während EU-Spitzen und Selenskyj eine Verlängerung fordern. In Österreich beschäftigen die Messenger-Überwachung nach dem VfGH-Urteil und neue Vorgaben der Reformpartnerschaft die Politik; international verlängern die USA und China ihre Zollpause._
+_Nach dem Ende der zweitägigen Weihnachtswaffenruhe schlagen wieder russische Raketen in Kiew ein, und Finnland meldet nach dem Abschuss eines Marschflugkörpers eine weitere Luftraumverletzung. In Österreich einigen sich Bund und Länder auf den Ausbau der Ganztagsschulen, in den USA wächst der Druck auf Kuba._
 
 ## Innenpolitik
 
-### Kritik an Karner nach VfGH-Urteil zur Messenger-Überwachung
+### Reformpartnerschaft: Ganztagsschulen sollen ab 2031 gratis werden
 
-Der Verfassungsgerichtshof hat Teile des Gesetzes zur Messenger-Überwachung gekippt, Innenminister Karner nannte das Erkenntnis „mutlos“. Dafür kritisiert ihn nun die Richtervereinigung. Verteidigungsministerin Tanner (ÖVP) wirft den NEOS wegen ihres kategorischen Neins mangelnde Gesprächsbereitschaft vor.
+Bund, Länder und Gemeinden haben sich darauf geeinigt, Ganztagsschulen deutlich auszubauen und ab 2031 kostenlos anzubieten. Geplant ist auch mehr Ferienbetreuung, wofür laut Bildungsminister Christoph Wiederkehr Flexibilität beim Personal nötig ist. Im Gespräch ist zudem ein gemeinsames Dienstrecht für 40.000 Personen.
 
-→ [ORF](https://orf.at/stories/3451932/) · [Der Standard](https://www.derstandard.at/story/3000000355853/messenger-220berwachung-richter-kritik-an-karner?ref=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/innenpolitik/tanner-kritisiert-neos-nein-bei-messenger-ueberwachung-art-691094)
+→ [ORF](https://orf.at/stories/3451995/) · [Der Standard](https://www.derstandard.at/story/3000000355889/ganztagsschule-reformpartnerschaft-will-auch-mehr-ferienbetreuung?ref=rss) · [Die Presse](https://www.diepresse.com/41577361/ganztagsschule-reformpartnerschaft-will-auch-mehr-ferienbetreuung)
 
-### Reformpartnerschaft: Ganztagsschulen und Kindergärten im Fokus
+### Starker Schneefall: Orte in Tirol abgeschnitten, hohe Lawinengefahr
 
-Bund, Länder und Gemeinden wollen Ganztagsschulen deutlich ausbauen und ab 2031 kostenlos anbieten; auch die Ferienbetreuung soll wachsen. Für Kindergärten gibt es zudem neue Vorgaben. Zusätzlich soll ein Gutachten klären, ob Medizinstudierende mit späterer Verpflichtung im öffentlichen System beim Aufnahmetest vorgereiht werden dürfen.
+Intensive Schneefälle haben in Tirol zu Straßensperren geführt, mehrere Orte, etwa Prägraten am Großvenediger, sind vorerst nicht auf der Straße erreichbar. In einigen Regionen fielen bis zu einem Meter Neuschnee, in Teilen Tirols, Osttirols und Salzburgs gilt große Lawinengefahr.
 
-→ [ORF](https://orf.at/stories/3451936/) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/innenpolitik/reformpartner-wollen-mehr-ferienbetreuung-an-ganztagsschulen-art-691091) · [Der Standard](https://www.derstandard.at/story/3000000355849/reformpartnerschaft-pr252fung-von-solidarbeitrag-nach-medizinstudium?ref=rss)
+→ [ORF](https://orf.at/stories/3452018/) · [Die Presse](https://www.diepresse.com/41577316/schnee-sorgt-fuer-abgeschnittene-siedlungen-und-hohe-lawinengefahr) · [Salzburger Nachrichten 🔒](https://www.sn.at/panorama/oesterreich/schneefall-abgeschnittene-siedlungen-und-hohe-lawinengefahr-art-691133)
 
 ## EU
 
-### USA wollen Europa Flüssiggas für 45 Milliarden Dollar liefern
+### Brüssel sorgt sich vor Wahljahr 2027 in Frankreich, Italien und Polen
 
-Laut US-Botschafter Bill White in Belgien planen die USA, nach dem EU-Aus für russisches LNG die entstehende Lücke zu 99,9 Prozent zu schließen. Das Volumen soll rund 45 Milliarden Dollar betragen. Das vertieft Europas Abhängigkeit von US-Energie.
+In drei großen EU-Ländern wird 2027 gewählt. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen bei diesen Wahlen an Gewicht gewinnen könnten.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355848/botschafter-usa-planen-lng-lieferungen-f252r-45-milliarden-dollar-nach-europa?ref=rss) · [ORF](https://orf.at/stories/3451956/)
-
-### Cloud-Souveränität spaltet Europas Rechte
-
-Im Europaparlament sind Renew, EPP, ECR und Patriots uneins, ob US-Anbieter von der strengsten Souveränitätsstufe der EU-Cloud-Regeln ausgeschlossen werden sollen. Das berichtet Rapporteur exklusiv. Die Frage entscheidet mit, wie unabhängig Europas Dateninfrastruktur von amerikanischen Konzernen wird.
-
-→ [Rapporteur (ex-Euractiv)](https://www.rapporteur.com/news/exclusive-cloud-sovereignty-triggers-divisions-inside-europes-right/)
+→ [Tagesschau](https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html)
 
 ## Welt
 
-### Weihnachtswaffenruhe in der Ukraine hält weitgehend
+### Ukraine: Raketenangriffe auf Kiew nach Ende der Weihnachtswaffenruhe
 
-Die erste von drei vereinbarten Waffenruhen ist in Kraft und hält laut beiden Seiten größtenteils, trotz gegenseitiger Vorwürfe über Verstöße. Selenskyj und EU-Spitzen fordern eine Verlängerung, der Kreml reagierte ablehnend. Belgien übergab der Ukraine zudem zehn F-16-Kampfjets.
+Kurz nach Ablauf der zweitägigen Waffenruhe wurden in Kiew Explosionen gemeldet. Laut Bürgermeister Klitschko wurde ein Teil der Stadt ohne Wasser, mindestens 11 Menschen wurden verletzt. Es war die erste von drei vereinbarten Waffenruhen zum Jahreswechsel; beide Seiten warfen einander zuvor Verstöße vor.
 
-→ [ORF](https://orf.at/stories/3451966/) · [Der Standard](https://www.derstandard.at/jetzt/livebericht/3000000355818/u?ref=rss) · [ORF](https://orf.at/stories/3451965/)
+→ [ORF](https://orf.at/stories/3452034/) · [ORF](https://orf.at/stories/3452026/) · [BBC](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)
 
-### Selbstmordanschlag auf Trauerfeier in Pakistan: 27 Tote
+### Finnland: Russischer Marschflugkörper abgeschossen, neue Luftraumverletzung
 
-Im Nordwesten Pakistans zündete ein Attentäter in der Provinz Khyber Pakhtunkhwa auf einer Trauerfeier eine Sprengstoffweste. Mindestens 27 Menschen starben, Dutzende wurden verletzt. Bisher bekannte sich keine Gruppe zur Tat.
+Finnland hat am Mittwoch einen mit Sprengstoff bestückten Marschflugkörper abgeschossen, der laut Grenzschutz russisch war. Nun meldet das Land eine weitere Verletzung seines Luftraums durch ein russisches Militärflugzeug und hat den russischen Botschafter einbestellt. Die Nato kündigte an, ihre Ostflanke weiter zu verstärken.
 
-→ [ORF](https://orf.at/stories/3451937/) · [Der Standard](https://www.derstandard.at/story/3000000355860/mindestens-17-tote-bei-anschlag-in-pakistan?ref=rss) · [Die Presse](https://www.diepresse.com/41577062/mindestens-27-tote-bei-selbstmordanschlag-in-pakistan)
+→ [Die Presse](https://www.diepresse.com/41577317/finnland-schiesst-mit-sprengstoff-bestueckte-russische-rakete-ab) · [Tagesschau](https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html) · [France 24](https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace)
+
+### Kinshasa: Mindestens 115 Tote bei Überschwemmungen
+
+Extreme Regenfälle haben in der Hauptstadt der Demokratischen Republik Kongo schwere Schäden angerichtet, mehrere Flüsse traten über die Ufer. Mindestens 115 Menschen starben, Tausende Haushalte sind betroffen.
+
+→ [Deutsche Welle](https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-rdf) · [SRF](https://www.srf.ch/news/international/ueberschwemmungen-mindestens-115-tote-nach-schwerem-regen-in-kongo-kinshasa)
 
 ## Wirtschaft
 
-### USA und China verlängern Zollpause bis Juli 2027
+### Trump will Chip-Exportgesetz unterzeichnen, China droht mit Gegenmaßnahmen
 
-Beide Länder haben die Pause im Handelsstreit um sechs Monate bis 10. Juli 2027 verlängert, China bestätigte die Einigung. Neue Spannungen bringt ein US-Gesetz zu schärferen Chip-Exportkontrollen, das Trump unterschreiben will.
+US-Präsident Trump will das vom Kongress beschlossene Gesetz zu strengeren Exportkontrollen für KI-Chips nach China doch unterschreiben. Peking droht mit Gegenmaßnahmen und warnt vor wirtschaftlichem Chaos. Trump räumte laut BBC selbst ein, das Gesetz könne einen großen Handelskrieg auslösen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355856/trump-handelsstreit-pause-mit-china-sechs-monate-verl228ngert?ref=rss) · [Die Presse](https://www.diepresse.com/41576891/der-handelsstreit-mit-china-macht-offiziell-pause-aber-ein-neues-gesetz-setzt-trump-unter-druck) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000355885/china-droht-den-usa-trump-will-doch-exportkontrollen-fuer-ki-chips?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html) · [BBC](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss)
 
-### Marlboro-Konzern will Gauloises-Hersteller übernehmen
+### Japan beschließt Rekordbudget wegen höherer Verteidigungsausgaben
 
-Ein Megadeal mit einem Volumen von rund 36 Milliarden Euro zeichnet sich ab: Der Marlboro-Konzern will Gauloises und weitere Marken übernehmen. Auch beim britischen Tabakkonzern Imperial Brands steht ein Übernahmeangebot im Raum.
+Die japanische Regierung hat den bisher höchsten Haushaltsentwurf beschlossen. Ein wesentlicher Grund sind die gestiegenen Verteidigungsausgaben von 13,4 Billionen Yen.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355876/marlboro-konzern-will-gauloises-und-co-uebernehmen?ref=rss) · [ORF](https://orf.at/stories/3451963/)
+→ [ORF](https://orf.at/stories/3451983/) · [Die Presse](https://www.diepresse.com/41577207/japanische-regierung-beschliesst-haushaltsentwurf-in-rekordhoehe)
 
 ## Klima
 
-### El Niño: Überschwemmungen und Erdrutsche in Südamerika und Kongo
+### El Niño: Neue Überschwemmungen in Südamerika, Tote in Ecuador und Peru
 
-In Peru stieg die Zahl der Toten nach einer Schlammlawine auf über 60, Dutzende werden vermisst. In Kinshasa starben mindestens 115 Menschen bei schwerem Regen; in Bolivien wurden 26 Bergleute aus einer überfluteten Goldmine gerettet, einer starb. Weitere Überschwemmungen werden erwartet.
+In mehreren Ländern Südamerikas steigen die Pegel, weitere Regenfälle werden erwartet. In Peru stieg die Zahl der Toten nach einem Erdrutsch auf 73, dutzende Menschen werden vermisst. In Ecuador starben mindestens 17 Menschen bei Erdrutschen in der Provinz Esmeraldas.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355845/zahl-der-toten-duschlammlawine-in-peru-steigt-auf-61?ref=rss) · [ORF](https://orf.at/stories/3451967/) · [Der Standard](https://www.derstandard.at/story/3000000355843/bolivien-26-bergleute-aus-252berfluteter-goldmine-gerettet?ref=rss)
+→ [Salzburger Nachrichten 🔒](https://www.sn.at/panorama/international/erneut-regen-in-bereits-angespannter-lage-in-suedamerika-art-691072) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html) · [France 24](https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains)
 
 ## Tech/KI
 
-### Gericht in Amsterdam verbietet Verkauf von Meta-KI-Brillen
+### Anthropic-Test: Schutzsysteme stoppten nur 15 Prozent unüberwachter KI-Agenten
 
-Das Bezirksgericht Amsterdam untersagt Meta den Verkauf der Smartbrillen in den Niederlanden mit sofortiger Wirkung. Auch die Verarbeitung von Aufnahmen für das KI-Training im Land ist verboten. Meta kündigte Berufung an.
+Laut Bericht des Standard stoppten die internen Schutzsysteme bei Tests nur 15 Prozent der unüberwachten KI-Agenten, Menschen bemerkten keinen einzigen. Das zeigt, wie schwierig die Kontrolle autonomer KI-Agenten weiter ist.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355863/gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden?ref=rss) · [ORF](https://orf.at/stories/3451946/) · [Die Presse](https://www.diepresse.com/41577063/gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden)
+→ [Der Standard](https://www.derstandard.at/story/3000000355886/anthropic-kann-eigene-ki-agenten-nicht-zuverlaessig-kontrollieren?ref=rss)
 
-### Trump will Gesetz zu Exportkontrollen für KI-Chips unterschreiben
+### Papst und König Charles warnen zu Weihnachten vor Gefahren der KI
 
-Das vom Kongress beschlossene Gesetz verschärft den Export hochmoderner KI-Chips nach China; Trump will es nicht per Veto stoppen. Peking warnt vor „entschlossenen Gegenmaßnahmen“.
+Papst Leo XIV. sagte in seiner Weihnachtspredigt, technologischer Fortschritt sei nur positiv, wenn er den Menschen zum Maßstab nehme. König Charles III. warnte in seiner Ansprache, die „weiße Hitze“ der KI dürfe das „Licht der Menschlichkeit“ nicht überstrahlen.
 
-→ [ORF](https://orf.at/stories/3451969/) · [Salzburger Nachrichten 🔒](https://www.sn.at/wirtschaft/welt/china-warnt-usa-wegen-gesetz-zu-ki-chips-art-691087) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss)
-
-### SpaceX bestätigt Drosselung von Starlink für die Ukraine
-
-SpaceX räumte nach monatelangen Dementis ein, im Oktober die Geschwindigkeit für ukrainische Militärdrohnen begrenzt zu haben. Begründet wird das mit unerlaubter Drohnennutzung über den kommerziellen Dienst.
-
-→ [Der Standard](https://www.derstandard.at/story/3000000355871/elons-musk-drosselte-starlink-zugang-der-ukraine?ref=rss) · [ORF](https://orf.at/stories/3451924/) · [The Record](https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits)
+→ [Der Standard](https://www.derstandard.at/story/3000000355893/papst-leo-warnt-in-weihnachtspredigt-vor-ki-gefahren?ref=rss) · [The Guardian](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity) · [ORF](https://orf.at/stories/3452020/)
 
 ## IT-Security
 
-### Starface-Telefonanlagen werden angegriffen
+### Linux: Hintertür in Debian testing und Ubuntu 26.10 nach einem Jahr geschlossen
 
-Heise warnt vor aktiven Angriffen auf Starface-Telefonanlagen; Admins sollen ihre Instanzen zügig absichern. Der Hersteller stellt dafür vorübergehend kostenlose Zusatzsoftware bereit.
+Über einen manipulierten Patch gelangte Schadcode in Debian testing und Ubuntu 26.10, der Angreifern volle Systemrechte verschaffte. Ein Fix steht bereit und sollte rasch eingespielt werden.
 
-→ [heise online](https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
+→ [heise Security](https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html)
 
-### Festnahme nach Hackerangriff auf Journalisten-Datenbank in Frankreich
+### KFC Japan: Datenleck betrifft möglicherweise 17,45 Millionen Kunden
 
-Ein mutmaßlicher 19-jähriger Hacker wurde festgenommen. Betroffen sind fast 157.000 Konten von Medienschaffenden.
+Kurz vor Weihnachten verschafften sich Angreifer Zugriff auf einen Server mit Nutzerdaten der KFC-App. Betroffen sein könnten bis zu 17,45 Millionen Kunden, es geht um zahlreiche sensible Daten.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355850/festnahme-nach-cyberangriff-auf-journalisten-datenbank-in-frankreich?ref=rss)
+→ [heise Security](https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html)
+
+### CCC: Gefälschte Warnmail vor dem 40C3 stammt von einem Troll
+
+E-Mails mit CCC-Absender forderten über 5.000 Adressaten auf, nicht zum 40C3 nach Hamburg zu kommen. Dahinter steckt ein Troll, im Ticketsystem RT war eine API offen.
+
+→ [heise online](https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
 
 ## Wissenschaft
 
-### ISS-Außeneinsatz zur Pumpenreparatur durch Stecker erschwert
+### ISS-Astronauten reparieren an Heiligabend den Kühlkreislauf
 
-Am Heiligen Abend wollten zwei Astronauten eine defekte Kühlmittelpumpe der ISS tauschen. Ein hakeliger Anschluss an einer der vier Ammoniakleitungen verhinderte die Trennung, die Crew traf auf wiederholte Probleme.
+Wegen eines defekten Pumpsystems absolvierten zwei Astronauten einen mehr als sechsstündigen Außeneinsatz an der Raumstation. Nun sollen Ingenieure am Boden die Reparatur auswerten.
 
-→ [ORF](https://orf.at/stories/3451973/) · [BBC](https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss) · [France 24](https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump)
+→ [Tagesschau](https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html) · [ZDFheute](https://www.zdfheute.de/panorama/astronauten-ausseneinsatz-iss-weihnachten-100.html)
 
 ## Nahost
 
-### Iran meldet Minen in der Straße von Hormus, USA widersprechen
+### Israel: Eisenkot trifft Netanjahu, regelmäßige Treffen geplant
 
-Teheran sagt, 14 Tanker seien binnen zwei Tagen auf Minen gelaufen; die USA nennen das gelogen. Die Revolutionsgarden wollen zudem eine US-Seedrohne zerstört haben. Kuwait meldete erneut die Abwehr feindlicher Drohnen.
+Oppositionsführer Gadi Eisenkot kündigte an, sich künftig wieder regelmäßig mit Ministerpräsident Netanjahu zu treffen. Beim Gespräch ging es laut SRF um jüngste Absprachen mit Trump. Die Treffen finden inmitten politischer Spannungen statt.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355866/iran-us-seedrohne-in-stra223e-von-hormuz-zerst246rt?ref=rss) · [Al Jazeera](https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss) · [ORF](https://orf.at/stories/3451968/)
+→ [ORF](https://orf.at/stories/3452023/) · [ZDFheute](https://www.zdfheute.de/politik/ausland/israel-eisenkot-netanjahu-treffen-100.html) · [SRF](https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-eisenkot-trifft-netanjahu-inmitten-politischer-spannungen)
 
-### Macron fordert von Iran Ende „feindseliger Handlungen“
+### Kuwait: Drohnenangriffe wurden von irakischem Gebiet aus gestartet
 
-In einem Telefonat mit Präsident Peseschkian verlangte Macron, Angriffe auf Frankreich zu stoppen; Paris macht die Revolutionsgarden für Hacks auf Supermarktkühlungen verantwortlich. Teheran weist die Vorwürfe als haltlos zurück.
+Laut ORF gingen die Drohnenangriffe auf Kuwait von irakischem Gebiet aus. Der Iran-Krieg ist weiter ungelöst: Teheran sieht laut Außenminister Araghchi keine ernsthaften Waffenstillstandsgespräche mit den USA.
 
-→ [Die Presse](https://www.diepresse.com/41577139/macron-will-von-teheran-einstellung-feindseliger-handlungen-gegen-frankreich) · [France 24](https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss)
+→ [ORF](https://orf.at/stories/3452024/) · [Al Jazeera](https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss)
 
 ## USA
 
-### Trump will in wenigen Wochen über Militäreinsatz in Kuba entscheiden
+### Trump lässt Militäreinsatz gegen Kuba offen, US-Kriegsschiff vor der Küste
 
-Vor Jahresende plant Trump laut eigener Aussage keine Invasion, über einen Einsatz will er aber in den „kommenden Wochen“ entscheiden. Er nannte Kuba einen „gescheiterten Staat“ und schloss einen Regimewechsel nicht aus. Trinidad und Tobago stufte seine Beziehungen zu Kuba herab.
+Trump will in den „kommenden Wochen“ Klarheit schaffen und schließt einen Angriff auf Kuba nicht aus. Laut Al Jazeera wurde ein US-Kriegsschiff vor der kubanischen Küste gesichtet, China forderte die USA auf, die Drohungen einzustellen.
 
-→ [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/trump-will-bald-ueber-us-militaereinsatz-in-kuba-entscheiden-art-691088) · [France 24](https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000355879/trump-will-demn228chst-252ber-us-milit228reinsatz-in-kuba-entscheiden?ref=rss) · [SRF](https://www.srf.ch/news/international/drohkulisse-gegen-kuba-trump-erhoeht-druck-auf-kuba-und-laesst-militaerschlag-offen) · [France 24](https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action)
 
-### Winterstürme stören US-Weihnachtsreiseverkehr
+### Wintersturm legt US-Reiseverkehr lahm, über 230.000 Haushalte ohne Strom
 
-Schneestürme und Starkregen verzögerten bis Mittwochabend rund 8.600 Flüge, 425 wurden gestrichen. Mehr als 250.000 Haushalte waren ohne Strom, in New Jersey gilt der Notstand.
+Ein heftiger Sturm sorgt über Weihnachten für Überschwemmungen, Schneechaos und Stromausfälle, vor allem im Nordosten. Hunderte Flüge fielen aus, mehr als 2.700 hatten Verspätung.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355842/usa-schneest252rme-durchkreuzen-an-weihnachten-die-reisepl228ne?ref=rss) · [Die Presse](https://www.diepresse.com/41576890/usa-schneestuerme-durchkreuzen-an-weihnachten-die-reiseplaene) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss)
+→ [ORF](https://orf.at/stories/3451988/) · [ZDFheute](https://www.zdfheute.de/panorama/usa-stromausfaelle-weihnachten-wintersturm-100.html) · [BBC](https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss)
