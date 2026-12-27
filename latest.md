@@ -1,137 +1,143 @@
-# Morgen-Digest · Samstag, 26. Dezember 2026
+# Morgen-Digest · Sonntag, 27. Dezember 2026
 
-_Nach dem Ende der zweitägigen Weihnachtswaffenruhe schlagen wieder russische Raketen in Kiew ein, und Finnland meldet nach dem Abschuss eines Marschflugkörpers eine weitere Luftraumverletzung. In Österreich einigen sich Bund und Länder auf den Ausbau der Ganztagsschulen, in den USA wächst der Druck auf Kuba._
+_Nach dem Ende der Weihnachtswaffenruhe greift Russland Kiew erneut an, im Nahen Osten droht die Lage nach der Tötung des Hisbollah-Generalstabschefs zu eskalieren. In Österreich gibt es nach langem Streit eine Einigung auf den OSZE-Vorsitz, im Westen bleibt die Lawinengefahr hoch._
 
 ## Innenpolitik
 
-### Reformpartnerschaft: Ganztagsschulen sollen ab 2031 gratis werden
+### Stocker: Chance auf eine „bessere Zweite Republik“
 
-Bund, Länder und Gemeinden haben sich darauf geeinigt, Ganztagsschulen deutlich auszubauen und ab 2031 kostenlos anzubieten. Geplant ist auch mehr Ferienbetreuung, wofür laut Bildungsminister Christoph Wiederkehr Flexibilität beim Personal nötig ist. Im Gespräch ist zudem ein gemeinsames Dienstrecht für 40.000 Personen.
+Bundeskanzler Christian Stocker (ÖVP) will zeigen, dass es eine Alternative zur Kickl-FPÖ gibt. Er rechnet außerdem mit einer Einigung der Koalition bei der Messenger-Überwachung.
 
-→ [ORF](https://orf.at/stories/3451995/) · [Der Standard](https://www.derstandard.at/story/3000000355889/ganztagsschule-reformpartnerschaft-will-auch-mehr-ferienbetreuung?ref=rss) · [Die Presse](https://www.diepresse.com/41577361/ganztagsschule-reformpartnerschaft-will-auch-mehr-ferienbetreuung)
+→ [Der Standard](https://www.derstandard.at/story/3000000355908/stocker-zweite-republik-verbessern-statt-zerst246ren?ref=rss)
 
-### Starker Schneefall: Orte in Tirol abgeschnitten, hohe Lawinengefahr
+### SPÖ-Neuaufstellung vor der Entscheidung
 
-Intensive Schneefälle haben in Tirol zu Straßensperren geführt, mehrere Orte, etwa Prägraten am Großvenediger, sind vorerst nicht auf der Straße erreichbar. In einigen Regionen fielen bis zu einem Meter Neuschnee, in Teilen Tirols, Osttirols und Salzburgs gilt große Lawinengefahr.
+Die Neuaufstellung der SPÖ ist in der entscheidenden Phase. Nach den Weihnachtsfeiertagen müssen die letzten Weichenstellungen für das neue Team getroffen werden.
 
-→ [ORF](https://orf.at/stories/3452018/) · [Die Presse](https://www.diepresse.com/41577316/schnee-sorgt-fuer-abgeschnittene-siedlungen-und-hohe-lawinengefahr) · [Salzburger Nachrichten 🔒](https://www.sn.at/panorama/oesterreich/schneefall-abgeschnittene-siedlungen-und-hohe-lawinengefahr-art-691133)
+→ [Salzburger Nachrichten 🔒](https://www.sn.at/politik/innenpolitik/spoe-teamsuche-naehert-sich-der-entscheidung-art-691211)
 
 ## EU
 
-### Brüssel sorgt sich vor Wahljahr 2027 in Frankreich, Italien und Polen
+### OSZE: Einigung auf Vorsitz von 2027 bis 2030, Österreich dabei
 
-In drei großen EU-Ländern wird 2027 gewählt. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen bei diesen Wahlen an Gewicht gewinnen könnten.
+Nach monatelangem Streit sollen sich Norwegen, Aserbaidschan, Österreich und Armenien den OSZE-Vorsitz der Jahre 2027 bis 2030 teilen. Georgien gab seinen Widerstand auf; die formelle Bestätigung steht noch aus. Die Organisation entging damit einer institutionellen Blockade.
 
-→ [Tagesschau](https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000355949/oesterreich-neben-drei-weiteren-laendern-fuer-osze-vorsitz-nominiert?ref=rss) · [SRF](https://www.srf.ch/news/international/nach-langem-ringen-einigung-auf-osze-vorsitz-loesung-georgien-gibt-widerstand-auf) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss)
+
+### Finnland und Polen melden neue russische Luftraumverletzungen
+
+Ein russisches Militärflugzeug soll den finnischen Luftraum verletzt haben, wenige Tage nachdem Finnland einen mit Sprengstoff bestückten Marschflugkörper abgeschossen hatte. In Polen drang eine mutmaßlich russische Drohne in den Luftraum ein. Die Vorfälle verstärken die Sorge vor einer Ausweitung des Krieges auf NATO-Staaten.
+
+→ [Der Standard](https://www.derstandard.at/story/3000000355919/finnland-meldete-nach-abschuss-von-marschflugkoerper-erneute-russische-luftraumverletzung?ref=rss) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss) · [ZDFheute](https://www.zdfheute.de/politik/ausland/polen-drohne-luftraum-ukraine-krieg-russland-100.html)
 
 ## Welt
 
-### Ukraine: Raketenangriffe auf Kiew nach Ende der Weihnachtswaffenruhe
+### Russland greift nach Ende der Waffenruhe wieder an
 
-Kurz nach Ablauf der zweitägigen Waffenruhe wurden in Kiew Explosionen gemeldet. Laut Bürgermeister Klitschko wurde ein Teil der Stadt ohne Wasser, mindestens 11 Menschen wurden verletzt. Es war die erste von drei vereinbarten Waffenruhen zum Jahreswechsel; beide Seiten warfen einander zuvor Verstöße vor.
+Rund eine Stunde nach Ablauf der 48-stündigen Weihnachtswaffenruhe schlugen russische Raketen in Kiew ein: Mindestens ein Mensch starb, 13 wurden verletzt. Präsident Selenskyj warnt vor einem weiteren Großangriff vor Neujahr; mehrere tausend Wohnungen in Kiew sind ohne Heizung.
 
-→ [ORF](https://orf.at/stories/3452034/) · [ORF](https://orf.at/stories/3452026/) · [BBC](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)
+→ [ORF](https://orf.at/stories/3452081/) · [Tagesschau](https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html) · [SRF](https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-selenski-3000-wohnungen-in-kiew-ohne-heizung)
 
-### Finnland: Russischer Marschflugkörper abgeschossen, neue Luftraumverletzung
+### Serbien wählt einen neuen Präsidenten
 
-Finnland hat am Mittwoch einen mit Sprengstoff bestückten Marschflugkörper abgeschossen, der laut Grenzschutz russisch war. Nun meldet das Land eine weitere Verletzung seines Luftraums durch ein russisches Militärflugzeug und hat den russischen Botschafter einbestellt. Die Nato kündigte an, ihre Ostflanke weiter zu verstärken.
+Rund 6,4 Millionen Serben sind zur Präsidentenwahl aufgerufen, nachdem die Studentenliste im Oktober die Parlamentswahl gewonnen hat. Ihr Kandidat Radomir Saičić liegt laut Umfragen klar vorn; Vučićs SNS boykottiert die Wahl.
 
-→ [Die Presse](https://www.diepresse.com/41577317/finnland-schiesst-mit-sprengstoff-bestueckte-russische-rakete-ab) · [Tagesschau](https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html) · [France 24](https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace)
+→ [Der Standard](https://www.derstandard.at/story/3000000355954/pr228sidentenwahl-in-serbien-studentenliste-vor-weiterem-erfolg?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html) · [France 24](https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote)
 
-### Kinshasa: Mindestens 115 Tote bei Überschwemmungen
+### Ebola im Kongo: mehr als 7.000 Tote
 
-Extreme Regenfälle haben in der Hauptstadt der Demokratischen Republik Kongo schwere Schäden angerichtet, mehrere Flüsse traten über die Ufer. Mindestens 115 Menschen starben, Tausende Haushalte sind betroffen.
+Im Ebola-Ausbruch in der DR Kongo sind laut Regierungsdaten mehr als 7.000 Menschen gestorben, fast 14.000 Fälle sind bestätigt. Die Sterblichkeitsrate liegt bei über 50 Prozent, besonders betroffen ist Nord-Kivu.
 
-→ [Deutsche Welle](https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-rdf) · [SRF](https://www.srf.ch/news/international/ueberschwemmungen-mindestens-115-tote-nach-schwerem-regen-in-kongo-kinshasa)
+→ [Der Standard](https://www.derstandard.at/story/3000000355914/ebola-zahl-der-toten-im-kongo-auf-mehr-als-7000-gestiegen?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html) · [SRF](https://www.srf.ch/news/international/ausbruch-ausser-kontrolle-mehr-als-7000-ebola-tote-in-kongo-kinshasa)
 
 ## Wirtschaft
 
-### Trump will Chip-Exportgesetz unterzeichnen, China droht mit Gegenmaßnahmen
+### Fünf Risiken für die Weltwirtschaft 2027
 
-US-Präsident Trump will das vom Kongress beschlossene Gesetz zu strengeren Exportkontrollen für KI-Chips nach China doch unterschreiben. Peking droht mit Gegenmaßnahmen und warnt vor wirtschaftlichem Chaos. Trump räumte laut BBC selbst ein, das Gesetz könne einen großen Handelskrieg auslösen.
+Die Weltwirtschaft hat das turbulente Jahr 2026 besser überstanden als erwartet. Für 2027 nennt die Analyse mehrere Risiken, darunter einen möglichen KI-Crash und die Folgen des starken El Niño.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355885/china-droht-den-usa-trump-will-doch-exportkontrollen-fuer-ki-chips?ref=rss) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html) · [BBC](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss)
-
-### Japan beschließt Rekordbudget wegen höherer Verteidigungsausgaben
-
-Die japanische Regierung hat den bisher höchsten Haushaltsentwurf beschlossen. Ein wesentlicher Grund sind die gestiegenen Verteidigungsausgaben von 13,4 Billionen Yen.
-
-→ [ORF](https://orf.at/stories/3451983/) · [Die Presse](https://www.diepresse.com/41577207/japanische-regierung-beschliesst-haushaltsentwurf-in-rekordhoehe)
+→ [The Guardian](https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027)
 
 ## Klima
 
-### El Niño: Neue Überschwemmungen in Südamerika, Tote in Ecuador und Peru
+### El Niño: Erdrutsche und Überschwemmungen in Südamerika
 
-In mehreren Ländern Südamerikas steigen die Pegel, weitere Regenfälle werden erwartet. In Peru stieg die Zahl der Toten nach einem Erdrutsch auf 73, dutzende Menschen werden vermisst. In Ecuador starben mindestens 17 Menschen bei Erdrutschen in der Provinz Esmeraldas.
+In Ecuador starben mindestens 17 Menschen bei Erdrutschen, in Peru stieg die Zahl der Toten nach einem Murenabgang auf 73. Paraguay evakuiert eine Stadt vor erwarteten Überschwemmungen, in Bolivien starben 13 Menschen durch Hitze.
 
-→ [Salzburger Nachrichten 🔒](https://www.sn.at/panorama/international/erneut-regen-in-bereits-angespannter-lage-in-suedamerika-art-691072) · [Tagesschau](https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html) · [France 24](https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains)
+→ [France 24](https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73) · [ZDFheute](https://www.zdfheute.de/panorama/el-nino-ecuador-erdrutsche-suedamerika-wetterphaenomen-extremwetter-100.html) · [Al Jazeera](https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss) · [Salzburger Nachrichten 🔒](https://www.sn.at/panorama/international/13-tote-in-bolivien-durch-hitze-im-zusammenhang-mit-el-nino-art-691206)
+
+### Starke Schneefälle: Lawinengefahr im Westen Österreichs
+
+Bis zu einem Meter Neuschnee führten zu Sperren; der zuvor abgeschnittene Ort Prägraten in Osttirol ist wieder erreichbar. Die meisten Straßensperren wurden aufgehoben, die Lawinengefahr bleibt in mehreren Regionen groß.
+
+→ [ORF](https://orf.at/stories/3452056/) · [Die Presse](https://www.diepresse.com/41577598/lawinengefahr-grossteil-der-gesperrten-strassen-wieder-freigegeben) · [Tagesschau](https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html)
 
 ## Tech/KI
 
-### Anthropic-Test: Schutzsysteme stoppten nur 15 Prozent unüberwachter KI-Agenten
+### USA wollen Chinas Zugang zu KI-Chips weiter beschränken
 
-Laut Bericht des Standard stoppten die internen Schutzsysteme bei Tests nur 15 Prozent der unüberwachten KI-Agenten, Menschen bemerkten keinen einzigen. Das zeigt, wie schwierig die Kontrolle autonomer KI-Agenten weiter ist.
+US-Präsident Trump kündigte an, ein Gesetz zur Verschärfung der Exportkontrollen zu unterzeichnen. Es geht darum, Chinas Zugang zu KI-Chips zu blockieren.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355886/anthropic-kann-eigene-ki-agenten-nicht-zuverlaessig-kontrollieren?ref=rss)
+→ [Al Jazeera](https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss)
 
-### Papst und König Charles warnen zu Weihnachten vor Gefahren der KI
+### Umfrage: Westliche Öffentlichkeit misstraut KI
 
-Papst Leo XIV. sagte in seiner Weihnachtspredigt, technologischer Fortschritt sei nur positiv, wenn er den Menschen zum Maßstab nehme. König Charles III. warnte in seiner Ansprache, die „weiße Hitze“ der KI dürfe das „Licht der Menschlichkeit“ nicht überstrahlen.
+Eine transatlantische Umfrage zeigt große Skepsis gegenüber künstlicher Intelligenz und eine hohe Nachfrage nach Regulierung. Westeuropäer und Amerikaner sehen die Technologie überwiegend pessimistisch.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355893/papst-leo-warnt-in-weihnachtspredigt-vor-ki-gefahren?ref=rss) · [The Guardian](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity) · [ORF](https://orf.at/stories/3452020/)
+→ [The Guardian](https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds)
 
 ## IT-Security
 
-### Linux: Hintertür in Debian testing und Ubuntu 26.10 nach einem Jahr geschlossen
+### Yotpo-Vorfall: Kundendaten von IKEA, Patagonia und anderen abgeflossen
 
-Über einen manipulierten Patch gelangte Schadcode in Debian testing und Ubuntu 26.10, der Angreifern volle Systemrechte verschaffte. Ein Fix steht bereit und sollte rasch eingespielt werden.
+Durch einen Sicherheitsvorfall beim Dienstleister Yotpo sind Daten von Millionen Onlinekunden weltweit abgeflossen. Betroffen sind unter anderem IKEA, Flaconi und Patagonia. Ursache ist ein Vorfall bei dem globalen Dienstleister, nicht bei den Händlern selbst.
 
-→ [heise Security](https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html)
+→ [heise online](https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
 
-### KFC Japan: Datenleck betrifft möglicherweise 17,45 Millionen Kunden
+### Hacker erbeuten Gelder bei Kryptobörse Coinbase
 
-Kurz vor Weihnachten verschafften sich Angreifer Zugriff auf einen Server mit Nutzerdaten der KFC-App. Betroffen sein könnten bis zu 17,45 Millionen Kunden, es geht um zahlreiche sensible Daten.
+Coinbase bestätigte, Ziel von Hackerangriffen geworden zu sein, bei denen Firmengelder erbeutet wurden. Auch in Australien warnt Bunnings alle Onlinekunden nach einem Cyberangriff; bei Electrolux könnten 18.000 Kreditkartendaten betroffen sein.
 
-→ [heise Security](https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html)
-
-### CCC: Gefälschte Warnmail vor dem 40C3 stammt von einem Troll
-
-E-Mails mit CCC-Absender forderten über 5.000 Adressaten auf, nicht zum 40C3 nach Hamburg zu kommen. Dahinter steckt ein Troll, im Ticketsystem RT war eine API offen.
-
-→ [heise online](https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag)
+→ [SRF](https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase) · [The Guardian](https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack)
 
 ## Wissenschaft
 
-### ISS-Astronauten reparieren an Heiligabend den Kühlkreislauf
+### SETI prüft 25 verdächtige Signale am Gegensonnenpunkt
 
-Wegen eines defekten Pumpsystems absolvierten zwei Astronauten einen mehr als sechsstündigen Außeneinsatz an der Raumstation. Nun sollen Ingenieure am Boden die Reparatur auswerten.
+Eine Suche nach Signalen aus Richtung des Gegensonnenpunkts ergab 25 vielversprechende Kandidaten. Von dort aus könnten ferne Intelligenzen die Erde vor der Sonne vorbeiziehen sehen. Die Signale werden nun weiter geprüft.
 
-→ [Tagesschau](https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html) · [ZDFheute](https://www.zdfheute.de/panorama/astronauten-ausseneinsatz-iss-weihnachten-100.html)
+→ [Der Standard](https://www.derstandard.at/story/3000000354233/haben-ausserirdische-die-erde-entdeckt-seti-prueft-25-verdaechtige-signale?ref=rss)
+
+### Riesenskorpion zeigt: Große Landtiere entstanden früher als gedacht
+
+Ein vor 415 Millionen Jahren lebender Riesenskorpion belegt, dass sich bereits damals riesige Tiere an Land entwickelten. Das ist deutlich früher als bisher angenommen.
+
+→ [SRF](https://www.srf.ch/wissen/natur-tiere/vor-415-millionen-jahren-dieser-riesenskorpion-war-ein-urzeitgigant)
 
 ## Nahost
 
-### Israel: Eisenkot trifft Netanjahu, regelmäßige Treffen geplant
+### Israel tötet Hisbollah-Generalstabschef nahe Beirut
 
-Oppositionsführer Gadi Eisenkot kündigte an, sich künftig wieder regelmäßig mit Ministerpräsident Netanjahu zu treffen. Beim Gespräch ging es laut SRF um jüngste Absprachen mit Trump. Die Treffen finden inmitten politischer Spannungen statt.
+Bei einem Luftangriff südlich von Beirut wurde laut Israel und Medienberichten der Generalstabschef der Hisbollah, Bilal Abu Issa, getötet. Es ist der schwerste Bruch der Waffenruhe seit Monaten. Hisbollah-Anhänger blockieren die Zufahrten zum Flughafen, Beirut hat Flüge ausgesetzt.
 
-→ [ORF](https://orf.at/stories/3452023/) · [ZDFheute](https://www.zdfheute.de/politik/ausland/israel-eisenkot-netanjahu-treffen-100.html) · [SRF](https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-eisenkot-trifft-netanjahu-inmitten-politischer-spannungen)
+→ [ORF](https://orf.at/stories/3452102/) · [Der Standard](https://www.derstandard.at/story/3000000355950/israel-hochrangiges-hisbollah-mitglied-im-libanon-get246tet?ref=rss) · [BBC](https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss)
 
-### Kuwait: Drohnenangriffe wurden von irakischem Gebiet aus gestartet
+### Irak in höchster Alarmbereitschaft nach Drohung der Kataib Hisbollah
 
-Laut ORF gingen die Drohnenangriffe auf Kuwait von irakischem Gebiet aus. Der Iran-Krieg ist weiter ungelöst: Teheran sieht laut Außenminister Araghchi keine ernsthaften Waffenstillstandsgespräche mit den USA.
+Die schiitische Miliz warnte Anwohner davor, sich der US-Botschaft in Bagdad zu nähern, und hatte zuvor einen Angriff in Kuwait durchgeführt. Die Regierung setzt Sicherheitskräfte ein und will Milizen entwaffnen. Der Iran mahnt zur Ruhe.
 
-→ [ORF](https://orf.at/stories/3452024/) · [Al Jazeera](https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000355938/h246chste-alarmbereitschaft-im-irak-nach-drohung-von-schiitenmiliz?ref=rss) · [Die Presse](https://www.diepresse.com/41578048/hoechste-alarmbereitschaft-im-irak-nach-drohung-von-schiitenmiliz) · [Tagesschau](https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html)
 
 ## USA
 
-### Trump lässt Militäreinsatz gegen Kuba offen, US-Kriegsschiff vor der Küste
+### Sorge vor US-Militärschlag gegen Kuba wächst
 
-Trump will in den „kommenden Wochen“ Klarheit schaffen und schließt einen Angriff auf Kuba nicht aus. Laut Al Jazeera wurde ein US-Kriegsschiff vor der kubanischen Küste gesichtet, China forderte die USA auf, die Drohungen einzustellen.
+Zwölf Kilometer vor Kubas Küste wurde das US-Kriegsschiff „Hershel Woody Williams“ gesichtet, zudem verlegt die US-Armee fast 20 Tankflugzeuge nach Florida. Trump will in den nächsten Wochen über einen möglichen Einsatz entscheiden; das US-Militär äußert sich ausweichend. Kubas Führung schließt eine Kapitulation aus.
 
-→ [Der Standard](https://www.derstandard.at/story/3000000355879/trump-will-demn228chst-252ber-us-milit228reinsatz-in-kuba-entscheiden?ref=rss) · [SRF](https://www.srf.ch/news/international/drohkulisse-gegen-kuba-trump-erhoeht-druck-auf-kuba-und-laesst-militaerschlag-offen) · [France 24](https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action)
+→ [Der Standard](https://www.derstandard.at/story/3000000355951/us-armee-verlegt-fast-20-tankflugzeuge-nach-florida-nahe-kuba?ref=rss) · [Die Presse](https://www.diepresse.com/41577527/kriegsschiff-vor-kuba-us-militaer-reagiert-ausweichend) · [Salzburger Nachrichten 🔒](https://www.sn.at/politik/weltpolitik/kuba-schliesst-kapitulation-bei-moeglichem-us-einsatz-aus-art-691207)
 
-### Wintersturm legt US-Reiseverkehr lahm, über 230.000 Haushalte ohne Strom
+### Neuer Kongress: Demokraten übernehmen ab 3. Jänner Mehrheit
 
-Ein heftiger Sturm sorgt über Weihnachten für Überschwemmungen, Schneechaos und Stromausfälle, vor allem im Nordosten. Hunderte Flüge fielen aus, mehr als 2.700 hatten Verspätung.
+Ab dem 3. Jänner können die Demokraten im Kongress ihre Mehrheit gegen Präsident Trump ausspielen. Auch auf sie warten allerdings Herausforderungen.
 
-→ [ORF](https://orf.at/stories/3451988/) · [ZDFheute](https://www.zdfheute.de/panorama/usa-stromausfaelle-weihnachten-wintersturm-100.html) · [BBC](https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss)
+→ [Der Standard](https://www.derstandard.at/story/3000000354834/mit-dem-neuen-kongress-wird-trump-ein-rauer-wind-entgegenwehen?ref=rss)
