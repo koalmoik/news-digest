@@ -1,46 +1,43 @@
 {
- "date": "2026-12-29",
- "title": "Morgen-Digest · Dienstag, 29. Dezember 2026",
- "generated": "2026-12-29T06:06+01:00",
- "intro": "Der US-Militärschlag gegen Kuba bestimmt weiter die Nachrichtenlage: Havanna brach die Beziehungen ab, der UNO-Sicherheitsrat tagt am Dienstag. In Österreich sorgen die Neuaufstellung der SPÖ in der Regierung und die verfehlten Einsparungen bei der Teilpension für Diskussion.",
+ "date": "2026-12-30",
+ "title": "Morgen-Digest · Mittwoch, 30. Dezember 2026",
+ "generated": "2026-12-30T06:06+01:00",
+ "intro": "Der US-Militärschlag auf Kuba beschäftigt am Mittwoch Weltpolitik und UN-Sicherheitsrat, während Russland vor der Neujahrs-Waffenruhe erneut Kiew angreift. In Österreich stehen das Pandur-Geschäft mit Portugal und eine kürzere Mangelberufsliste im Fokus; in der IT-Security sorgen Google, Citrix und eine Debian-Backdoor für Meldungen.",
  "topics": [
   {
    "name": "Innenpolitik",
    "items": [
     {
-     "id": "2026-12-29-01",
-     "title": "SPÖ-Umbau: Marterbauer wird designierter Vizekanzler",
-     "summary": "Finanzminister Markus Marterbauer soll laut SN Vizekanzler werden und will das Klimathema in der SPÖ stärker besetzen. ÖGB-Präsident Katzian stellt sich hinter die ablösegefährdete Sozialministerin Korinna Schumann. Oberösterreichs SPÖ-Chef Winkler rechnet im „Presse“-Interview damit, dass Andreas Babler aus der Regierung ausscheidet.",
+     "id": "2026-12-30-01",
+     "title": "Österreich paktiert Pandur-Geschäft mit Portugal",
+     "summary": "Laut Verteidigungsressort beläuft sich das Auftragsvolumen für den Panzerverkauf an Portugal auf 1,1 Milliarden Euro. Wien will dafür ein Bundesgesetz zur Beschaffungskooperation vorlegen.",
      "sources": [
       {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/politik/innenpolitik/marterbauer-will-mit-spoe-kuenftig-mehr-auf-klimathema-setzen-art-691513",
-       "paywall": true
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452338/"
       },
       {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/politik/innenpolitik/katzian-gibt-schumann-rueckendeckung-art-691514",
-       "paywall": true
-      },
-      {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41581128/andreas-babler-wird-aus-der-regierung-ausscheiden",
-       "paywall": true
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356307/214sterreich-paktiert-pandur-gesch228ft-mit-portugal?ref=rss"
       }
      ]
     },
     {
-     "id": "2026-12-29-02",
-     "title": "Teilpension bringt kaum die erwarteten Einsparungen",
-     "summary": "Die zu Jahresbeginn eingeführte Teilpension stößt auf überschaubares Interesse. Die Regierung hat das Einsparungspotenzial laut ORF gründlich falsch eingeschätzt, im Budget fehlt das Geld nun.",
+     "id": "2026-12-30-02",
+     "title": "Liste der Mangelberufe wird 2027 kürzer",
+     "summary": "Nach der neuen Fachkräfteverordnung stehen 2027 nur noch 51 Berufe auf der bundesweiten Mangelberufsliste, heuer waren es 64. Als Mangelberuf gilt, wenn weniger als 1,5 Arbeitsuchende auf eine offene Stelle kommen.",
      "sources": [
       {
        "name": "ORF",
-       "url": "https://orf.at/stories/3452205/"
+       "url": "https://orf.at/stories/3452339/"
       },
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356122/teilpension-st246223t-weiterhin-auf-kaum-interesse?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000356306/liste-der-mangelberufe-wird-2027-k252rzer?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41584942/liste-der-mangelberufe-wird-2027-kuerzer"
       }
      ]
     }
@@ -50,22 +47,32 @@
    "name": "EU",
    "items": [
     {
-     "id": "2026-12-29-03",
-     "title": "Fico trifft Putin in Moskau und kritisiert EU-Sanktionen",
-     "summary": "Der slowakische Regierungschef Robert Fico ist zu einem unangekündigten Besuch nach Moskau gereist und hat bei den Gesprächen mit Putin die EU-Sanktionen angegriffen. In der Slowakei ist die Reise stark umstritten, selbst der Präsident ging auf Distanz.",
+     "id": "2026-12-30-03",
+     "title": "Spanien: Vox macht Weg für Premier Feijóo frei",
+     "summary": "Nach dem Wahldebakel der Sozialisten ebnet die rechte Vox dem Konservativen Alberto Núñez Feijóo den Weg zur Macht. König Felipe VI. hat den PP-Chef mit der Regierungsbildung beauftragt.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/jetzt/livebericht/3000000356010/sieben-tote-bei-russischen-drohnenangriffen-in-der-ukraine?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000356275/spanien-rechte-vox-macht-weg-f252r-feij243o-frei?ref=rss"
       },
       {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41582160/unglaubliche-politische-blindheit-ficos-heimliche-reise-nach-moskau-sorgt-fuer-empoerung-in-der-slowakei",
-       "paywall": true
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452317/"
       },
       {
-       "name": "Rapporteur (ex-Euractiv)",
-       "url": "https://www.rapporteur.com/news/slovak-pm-fico-slams-eu-sanctions-in-talks-with-putin/"
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-30-04",
+     "title": "Rückführungszentrum in Ruanda: Österreich und vier EU-Staaten",
+     "summary": "Österreich und vier weitere EU-Staaten wollen in Ruanda ein Zentrum für die Rückführung abgelehnter Asylbewerber einrichten. Es wäre eine Zwischenstation für Menschen, die zuletzt aus Libyen aufgenommen wurden.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000355530/ruanda-als-zwischenstation-fuer-abgelehnte-asylbewerber?ref=rss"
       }
      ]
     }
@@ -75,59 +82,40 @@
    "name": "Welt",
    "items": [
     {
-     "id": "2026-12-29-04",
-     "title": "Putin räumt russischen Marschflugkörper über Finnland ein",
-     "summary": "Putin sprach gegenüber Finnlands Präsident Stubb von einem technischen Fehler und übernahm laut France 24 die Verantwortung. Die finnische Luftwaffe hatte den Marschflugkörper vergangene Woche abgeschossen.",
+     "id": "2026-12-30-05",
+     "title": "Ukraine: Angriffe auf Kiew vor der Neujahrs-Waffenruhe",
+     "summary": "Wenige Stunden vor Beginn einer 48-stündigen Waffenruhe hat Russland laut ukrainischen Angaben Kiew erneut aus der Luft angegriffen. Zugleich haben beide Seiten einen weiteren Gefangenenaustausch mit je 1.400 Soldaten bis Neujahr vereinbart.",
      "sources": [
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3452249/"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/jetzt/livebericht/3000000356170/ukraine-stromausfaelle-in-neun-regionen-nach-russischen-angriffen?ref=rss"
       },
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/jetzt/livebericht/3000000356010/sieben-tote-bei-russischen-drohnenangriffen-in-der-ukraine?ref=rss"
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html"
       },
       {
        "name": "France 24",
-       "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
+       "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
       }
      ]
     },
     {
-     "id": "2026-12-29-05",
-     "title": "Russische Angriffe auf die Ukraine, Gefangenenaustausch geplant",
-     "summary": "Bei russischen Angriffen in der Nacht auf Montag starben mindestens vier Menschen, in Kiew fiel der Strom aus. Selenskyj warnt vor einem russischen Großangriff. Vor Jahresende sollen beide Seiten je 700 Kriegsgefangene austauschen.",
+     "id": "2026-12-30-06",
+     "title": "Putin entschuldigt sich bei Finnland, Polen wirft Moskau Spaltung vor",
+     "summary": "Putin hat sich für eine russische Rakete im finnischen Luftraum entschuldigt und von einer technischen Panne gesprochen, eine Verletzung des polnischen Luftraums bestreitet er. Polens Premier Tusk wirft Moskau vor, mit diesem unterschiedlichen Vorgehen die NATO spalten zu wollen.",
      "sources": [
-      {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3452268/"
-      },
-      {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3452261/"
-      },
       {
        "name": "Die Presse",
-       "url": "https://www.diepresse.com/41582512/ukraine-krieg-neuer-gefangenenaustausch-noch-vor-jahresende"
-      }
-     ]
-    },
-    {
-     "id": "2026-12-29-06",
-     "title": "Serbien: Studentenkandidat Saičić gewinnt Präsidentenwahl",
-     "summary": "Der Chemieprofessor Radomir Saičić kam laut vorläufigen Daten auf 83,7 Prozent. Die Wahl, die Vučićs Partei boykottierte, beendet die Ära des bisherigen Präsidenten; Saičić gilt als rechtsnationaler Politiker und alles andere als proeuropäisch.",
-     "sources": [
-      {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356149/radomir-saicic-ein-verfassungstreuer-nationalist-wird-serbiens-praesident?ref=rss"
+       "url": "https://www.diepresse.com/41584784/polen-wirft-russland-spaltungsversuche-innerhalb-der-nato-vor"
       },
       {
        "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-radomir-saicic-100.html"
+       "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-putin-stubb-ukraine-krieg-100.html"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations"
       }
      ]
     }
@@ -137,37 +125,32 @@
    "name": "Wirtschaft",
    "items": [
     {
-     "id": "2026-12-29-07",
-     "title": "Österreichs Start-ups sammeln 566 Millionen Euro ein",
-     "summary": "Das Finanzierungsvolumen heimischer Start-ups hat sich nach einem schwachen Jahr 2025 mehr als verdoppelt. Große Runden und Exits wie der von Tractive prägen das Bild, viele kleinere Start-ups profitieren aber kaum.",
+     "id": "2026-12-30-07",
+     "title": "US-Konzerne legen zu, Europas Börsenriesen verlieren",
+     "summary": "Der Börsenwert der 100 größten Unternehmen stieg 2026 um 16 Prozent auf 63,2 Billionen Dollar. Neun der zehn wertvollsten Konzerne stammen aus den USA, getrieben vom KI-Boom, während europäische Unternehmen an Boden verlieren.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356016/oesterreichs-start-ups-bekommen-wieder-deutlich-mehr-geld-doch-die-kluft-ist-gross?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000356192/top-100-konzerne-us-konzerne-gewinnen-an-wert-europ228er-verlieren?ref=rss"
       },
       {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41579550/start-ups-in-oesterreich-erholen-sich-und-sammeln-566-mio-euro-ein",
-       "paywall": true
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html"
       }
      ]
     },
     {
-     "id": "2026-12-29-08",
-     "title": "Deutsche Rüstungsexporte erreichen Rekord von 20,7 Milliarden Euro",
-     "summary": "Die Bundesregierung genehmigte 2026 so viele Rüstungsexporte wie nie zuvor. Größter Empfänger bleibt die Ukraine, Israel liegt bereits auf Platz sechs.",
+     "id": "2026-12-30-08",
+     "title": "Österreichs Industrie verliert vor Jahreswechsel an Tempo",
+     "summary": "Die Exportaufträge sind rückläufig, die Nachfrage lässt nach und der Arbeitsmarkt verlangsamt sich. Unternehmen planen 2027 kaum Neueinstellungen, der Kostendruck bleibt hoch.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356069/deutsche-r252stungsexporte-erreichen-rekordwert?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000356243/heimische-industrie-verliert-vor-jahreswechsel-deutlich-an-tempo?ref=rss"
       },
       {
-       "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html"
-      },
-      {
-       "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/politik/deutschland/ruestungsexporte-deutschland-rekordwert-100.html"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356227/sorgenkind-arbeitsmarkt-unternehmen-wollen-2027-kaum-neues-personal-einstellen?ref=rss"
       }
      ]
     }
@@ -177,13 +160,17 @@
    "name": "Klima",
    "items": [
     {
-     "id": "2026-12-29-09",
-     "title": "Windkraftverband warnt vor bremsender ElWG-Novelle",
-     "summary": "Die Novelle des Elektrizitätswirtschaftsgesetzes soll den Ausbau erneuerbarer Energien fördern. Die Windkraftbranche warnt, dass sie ihn stattdessen verlangsamen könnte.",
+     "id": "2026-12-30-09",
+     "title": "Hallstätter Gletscher mit größtem Masseverlust seit Messbeginn",
+     "summary": "Der Gletscher am Dachstein wurde im Messjahr 2025/26 im Schnitt um 3,4 Meter dünner und verlor so viel Masse wie nie seit Beginn der Messungen. 2026 war außerdem das zweitwärmste Jahr der Messgeschichte.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356075/windkraftverband-warnt-vor-novelle-die-erneuerbaren-ausbau-stark-bremsen-koennte?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000356299/hallst228tter-gletscher-mit-gr246223tem-masseverlust-in-der-messgeschichte?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41583502/hallstaetter-gletscher-verzeichnet-groessten-masseverlust-seit-messbeginn"
       }
      ]
     }
@@ -193,40 +180,40 @@
    "name": "Tech/KI",
    "items": [
     {
-     "id": "2026-12-29-10",
-     "title": "Trump unterschreibt Gesetz zu KI-Chip-Exporten nicht, legt aber kein Veto ein",
-     "summary": "Der US-Kongress wollte den Export von KI-Chips nach China strenger kontrollieren. Trump sagte, das Gesetz würde die Beziehung zu China beschädigen, lässt es aber ohne seine Unterschrift passieren. Die Halbleiterwerte gaben nach.",
+     "id": "2026-12-30-10",
+     "title": "Google: Hacker stiehlt Code von zwei Gemini-Modellen",
+     "summary": "Ein Angreifer ist in eine Testumgebung für KI-Modelle eingedrungen und hat Kopien von Gemini 4 Hydrogen und Gemini 4 Carbon gestohlen. Laut Google nutzte er eine Sicherheitslücke im Zusammenhang mit Zugangsdaten eines Mitarbeiters.",
      "sources": [
       {
-       "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452328/"
       },
       {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-rdf"
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41584860/google-hacker-stiehlt-code-von-zwei-ki-modellen"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+       "name": "The Record",
+       "url": "https://therecord.media/google-gemini-cyberattack-ai"
       }
      ]
     },
     {
-     "id": "2026-12-29-11",
-     "title": "Singapur klagt Nvidia-Kunden Megaspeed wegen Chip-Schmuggels an",
-     "summary": "Singapur ist das erste Land, das Megaspeed anklagt. Dem Unternehmen wird mutmaßlicher Schmuggel von KI-Chips nach China vorgeworfen.",
+     "id": "2026-12-30-11",
+     "title": "KI-Chefs sollen im Februar vor dem US-Kongress aussagen",
+     "summary": "Unter anderem Musk, Altman, Amodei und Zuckerberg sollen zu Regeln für Künstliche Intelligenz befragt werden, teilten Demokraten im zuständigen Ausschuss mit. Die Anhörung findet im Februar statt.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356054/singapur-klagt-fr252heren-nvidia-kunden-megaspeed-an?ref=rss"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452341/"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356311/f252hrende-ki-chefs-im-februar-zu-anh246rung-im-us-kongress?ref=rss"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china"
+       "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei"
       }
      ]
     }
@@ -236,9 +223,20 @@
    "name": "IT-Security",
    "items": [
     {
-     "id": "2026-12-29-12",
-     "title": "Backdoor in Debian-Paket anacron entdeckt",
-     "summary": "Google fand bei einem Audit von Debian-Paketen eine Hintertür in anacron, Versionen 2.3-46 bis 2.3-53. Sie erlaubt es einem Angreifer, eine 4-KB-Payload mit einem bestimmten SHA-256-Hash als root auszuführen. Der Code steckt in einem Bugfix, der Hash-Prüfungen für anacron-Dateien ergänzt.",
+     "id": "2026-12-30-12",
+     "title": "Citrix: Einbruch in Cloud-Dienst, Zugangsdaten betroffen",
+     "summary": "Ein Angreifer ist laut Citrix am Heiligabend in einen Cloud-Dienst des Unternehmens eingedrungen und hat Kundendaten gestohlen. Betroffen sein könnten Zugangsdaten zur Geräteverwaltung, also Passwörter und Schlüssel von Kunden.",
+     "sources": [
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/citrix-cyberattack-breach-cloud"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-30-13",
+     "title": "Backdoor in Debian: anacron-Paket betroffen",
+     "summary": "Google hat bei einem Audit von Debian-Paketen eine Backdoor in anacron entdeckt, die die Versionen ab 2.3-46 betrifft. Admins sollten die installierte anacron-Version prüfen.",
      "sources": [
       {
        "name": "Schneier on Security",
@@ -247,32 +245,17 @@
      ]
     },
     {
-     "id": "2026-12-29-13",
-     "title": "Springer Nature nach Cyberangriff tagelang offline",
-     "summary": "Der Zugang zu Hunderten wissenschaftlichen Zeitschriften ist seit Tagen gestört. Details zur Ursache und ein Zeitplan für die Wiederherstellung liegen laut Ars Technica nicht vor.",
+     "id": "2026-12-30-14",
+     "title": "Niederländische Banken sperren Onlinedienste nach Cyber-Drohungen",
+     "summary": "Drei niederländische Banken mit zusammen 300.000 Kunden haben den Zugang zu Konten vorsorglich gesperrt. Auslöser waren Cyber-Drohungen, kritische Sektoren verzeichnen laut Bericht immer mehr Angriffe.",
      "sources": [
       {
-       "name": "The Record",
-       "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356285/niederl228ndische-banken-sperren-onlinedienste-nach-cyber-drohungen?ref=rss"
       },
       {
-       "name": "Ars Technica",
-       "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
-      }
-     ]
-    },
-    {
-     "id": "2026-12-29-14",
-     "title": "40C3: Root-Zugriff auf Starlink-Terminal und Datenleck bei der Congress-Orga",
-     "summary": "Zwei Forscher zeigten auf dem 40C3 den ersten vollständigen Remote-Exploit für das Starlink-Nutzerterminal. Außerdem wurden Mailinglisten-Archive der Congress-Orga veröffentlicht, offenbar wegen einer Lücke in der Archivsoftware.",
-     "sources": [
-      {
-       "name": "heise Security",
-       "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html"
-      },
-      {
-       "name": "heise Security",
-       "url": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html"
+       "name": "Rapporteur (ex-Euractiv)",
+       "url": "https://www.rapporteur.com/news/several-european-banks-take-services-offline-over-cyber-threat/"
       }
      ]
     }
@@ -282,13 +265,21 @@
    "name": "Wissenschaft",
    "items": [
     {
-     "id": "2026-12-29-15",
-     "title": "NASA braucht dritten Außeneinsatz für ISS-Kühlsystem",
-     "summary": "Einer der beiden externen Kühlkreisläufe der ISS fiel unerwartet aus. Der dritte Außeneinsatz zur Reparatur soll frühestens am Dienstag stattfinden.",
+     "id": "2026-12-30-15",
+     "title": "ISS-Astronauten reparieren Kühlpumpe bei drittem Außeneinsatz",
+     "summary": "Anil Menon (NASA) und Joshua Kutryk (CSA) haben bei einem rund sechsstündigen Außeneinsatz die defekte Kühlpumpe der ISS repariert. Kurz vor Weihnachten war einer der beiden Kühlkreisläufe ausgefallen.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356023/nasa-dritter-au223eneinsatz-zur-reparatur-von-iss-k252hlsystem-n246tig?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000356287/astronauten-starteten-dritten-au223eneinsatz-an-raumstation-iss?ref=rss"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
       }
      ]
     }
@@ -298,40 +289,28 @@
    "name": "Nahost",
    "items": [
     {
-     "id": "2026-12-29-16",
-     "title": "Gaza: Todesopfer-Zahl steigt auf 75.000",
-     "summary": "Das Gesundheitsministerium im Gazastreifen meldet 75.000 Tote seit Kriegsbeginn im Oktober 2023. Die Zahl stieg auch nach der Waffenruhe weiter an.",
+     "id": "2026-12-30-16",
+     "title": "Gaza: Zahl der Todesopfer übersteigt 75.000",
+     "summary": "Mehr als 75.000 Palästinenser wurden seit Kriegsbeginn getötet, wie der Guardian berichtet. Seit dem 10. Dezember starben demnach rund 85 weitere Menschen bei Luftangriffen und Schüssen.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356173/hamas-beh246rden-75000-tote-im-gazastreifen-seit-kriegsbeginn?ref=rss"
-      },
-      {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
       }
      ]
     },
     {
-     "id": "2026-12-29-17",
-     "title": "Israel setzt nach eskalierten Protesten Untersuchungsteam ein",
-     "summary": "Die Anti-Regierungs-Proteste waren am Wochenende erneut in Gewalt umgeschlagen. Eine Kommission soll nun „Gewalt und Aufwiegelung“ untersuchen. Oppositionsführer Netanjahu ruft zu weiteren Protesten auf.",
+     "id": "2026-12-30-17",
+     "title": "Jemen: Luftangriff auf Hafenstadt, Huthi greifen Saudi-Arabien an",
+     "summary": "Bei einem Luftangriff nahe der Meerenge Bab al-Mandab starben laut der Huthi-nahen Agentur Saba 37 Menschen. Die Huthis beanspruchen ihrerseits Angriffe auf saudische Energieanlagen, die saudisch geführte Koalition meldet Schläge gegen Raketen- und Drohnenwerkstätten.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356068/gewalt-bei-anti-regierungsprotesten-in-israel-arbeitsgruppe-kommt?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000356197/mindestens-zehn-tote-bei-saudischem-angriff-im-jemen-gemeldet?ref=rss"
       },
       {
-       "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html"
-      },
-      {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3452257/"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
       }
      ]
     }
@@ -341,40 +320,61 @@
    "name": "USA",
    "items": [
     {
-     "id": "2026-12-29-18",
-     "title": "USA greifen Kuba an, Havanna bricht Beziehungen ab",
-     "summary": "Das US-Militär griff in der Nacht auf Montag eine Marineanlage in Havanna an. Trump nennt Kuba eine „direkte Bedrohung“, belegt das aber nicht, und schließt weitere Angriffe nicht aus. Kuba brach die diplomatischen Beziehungen ab; Präsident Díaz-Canel lehnt Gespräche unter Zwang ab. Die Demokraten nennen den Angriff verfassungswidrig.",
+     "id": "2026-12-30-18",
+     "title": "Kuba-Angriff: UN-Sicherheitsrat tagt, USA weitgehend isoliert",
+     "summary": "Nach dem US-Militärschlag auf eine Werft in Havanna kam der UN-Sicherheitsrat auf Antrag von China und Russland zusammen. Generalsekretär Guterres warf den USA einen Bruch des Völkerrechts vor, auch Verbündete wie Großbritannien gingen auf Distanz, Washington verteidigte den Angriff.",
      "sources": [
       {
        "name": "ORF",
-       "url": "https://orf.at/stories/3452251/"
+       "url": "https://orf.at/stories/3452309/"
       },
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/jetzt/livebericht/3000000356044/usa-greifen-militaeranlage-in-kuba-an-trump-will-angriffswaffen-getroffen-haben?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000356259/nach-seinem-ueberraschungsangriff-auf-kuba-steht-trump-international-nahezu-allein-da?ref=rss"
       },
       {
        "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html"
+       "url": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html"
       }
      ]
     },
     {
-     "id": "2026-12-29-19",
-     "title": "UNO-Sicherheitsrat berät, EU sperrt Luftraum über Kuba",
-     "summary": "Der Sicherheitsrat tritt am Dienstag zu einer Dringlichkeitssitzung zusammen. Die EU fordert Deeskalation, Brasilien, Kanada und Mexiko mahnen die USA zur Zurückhaltung. Die EU verbietet Flüge nach und über Kuba bis 4. Jänner.",
+     "id": "2026-12-30-19",
+     "title": "Trump bestätigt Gespräche mit Havanna, Zweifel an Begründung",
+     "summary": "Trump zufolge führt Außenminister Rubio Gespräche mit der kubanischen Regierung. Experten und auch Republikaner zweifeln die Darstellung einer unmittelbaren Bedrohung durch ein kubanisches Drohnenarsenal an.",
      "sources": [
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3452241/"
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/politik/weltpolitik/trump-rubio-fuehrt-aeusserst-gute-gespraeche-mit-kuba-art-691700",
+       "paywall": true
       },
       {
-       "name": "ORF",
-       "url": "https://orf.at/stories/3452218/"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356236/trumps-begruendung-fuer-den-kuba-angriff-erweist-sich-als-loechrig-und-sein-handeln-als-unbeliebt?ref=rss"
       },
       {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba"
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-30-20",
+     "title": "Gericht: Kostenpflichtige Trump-Posts verletzen wohl die Verfassung",
+     "summary": "Ein US-Richter hält den bezahlten Vorabzugang zu Trumps Truth-Social-Beiträgen für wahrscheinlich verfassungswidrig. Er schaffe ungleichen Zugang zu marktrelevanten Regierungsinformationen.",
+     "sources": [
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41585190/wer-zahlt-weiss-frueher-was-trump-will-kostenpflichtige-trump-posts-verletzen-laut-us-gericht-die-verfassung"
+      },
+      {
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/politik/weltpolitik/gericht-kostenpflichtige-trump-posts-verletzen-verfassung-art-691701",
+       "paywall": true
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
       }
      ]
     }
