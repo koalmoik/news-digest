@@ -1,0 +1,385 @@
+{
+ "date": "2026-12-31",
+ "title": "Morgen-Digest · Donnerstag, 31. Dezember 2026",
+ "generated": "2026-12-31T06:06+01:00",
+ "intro": "Der Brandanschlag auf die Wiener SPÖ-Zentrale und die Personalrochaden in der Partei prägen die heimische Politik. International dominieren die US-Angriffe auf Kuba, schwere Gefechte vor der Silvester-Waffenruhe in der Ukraine und eine Welle von Cyberangriffen auf Banken und Behörden.",
+ "topics": [
+  {
+   "name": "Innenpolitik",
+   "items": [
+    {
+     "id": "2026-12-31-01",
+     "title": "Mutmaßlicher Brandanschlag auf SPÖ-Zentrale in Wien",
+     "summary": "In der Nacht auf Mittwoch wurde in der Wiener Löwelstraße ein Fenster im Erdgeschoss eingeschlagen, danach brach ein Feuer aus; eine Polizeistreife schlug Alarm. Ermittler gehen von Brandstiftung aus, auch der Staatsschutz ermittelt. Bundespräsident Van der Bellen und viele Parteien verurteilten die Tat scharf.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452404/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356347/brandstiftung?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41585431/heftig-was-da-passiert-ist-mutmasslicher-brandanschlag-auf-spoe-zentrale-in-wien",
+       "paywall": true
+      }
+     ]
+    },
+    {
+     "id": "2026-12-31-02",
+     "title": "SPÖ will Anfang Jänner neue Parteispitze bekanntgeben",
+     "summary": "Die SPÖ sucht eine neue Chefin oder einen neuen Chef und will die Personalrochaden Anfang Jänner verkünden. Marterbauer ist laut Bericht nur als Vizekanzler fix und offenbar nicht geneigt, zusätzlich den Parteivorsitz zu übernehmen. Weitere prominente Namen sind im Gespräch.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356348/die-spoe-sucht-chefin-oder-chef-marterbauer-nur-als-vizekanzler-fix?ref=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "EU",
+   "items": [
+    {
+     "id": "2026-12-31-03",
+     "title": "EU-Verbot für russisches Flüssiggas gilt ab Jahreswechsel",
+     "summary": "Ab 1. Jänner darf russisches LNG nicht mehr in die EU importiert werden. Energieexperten warnen wegen niedriger Gasspeicher vor einem teuren Winter. Eco Austria erwartet für 2027 hohe Gaspreise, aber keine Versorgungskrise.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356288/die-eu-dreht-russischem-fluessiggas-den-hahn-zu-hoehere-preise-duerften-folgen?ref=rss"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356324/eco-austria-chefin-hohe-gaspreise-2027-aber-keine-versorgungskrise?ref=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-31-04",
+     "title": "25 Jahre Euro als Bargeld",
+     "summary": "Mit Jahresbeginn 2002 wurde der Euro in zwölf EU-Staaten als Bargeld eingeführt, darunter Österreich. Laut Umfragen bewerten 71 Prozent der Österreicher die Einführung positiv. OeNB-Gouverneur Kocher zieht eine positive Bilanz.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452313/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356338/umfragen-zeigen-breite-unterst252tzung-f252r-euro-auch-in-214sterreich?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41575063/oenb-gouverneur-kocher-der-euro-war-sogar-leicht-stabiler-als-der-schilling",
+       "paywall": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Welt",
+   "items": [
+    {
+     "id": "2026-12-31-05",
+     "title": "Ukraine: Schwere Angriffe vor der zweiten Neujahrs-Waffenruhe",
+     "summary": "Russland griff die Ukraine kurz vor Beginn der 48-stündigen Waffenruhe massiv mit Raketen und Drohnen an, besonders Kyjiw. Beide Seiten tauschten zudem Kriegsgefangene aus, insgesamt sind 1.400 geplant. Der Kreml hält neue Friedensgespräche im Jänner für möglich.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452409/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356421/russland-griff-die-ukraine-einmal-mehr-direkt-vor-einer-kampfpause-besonders-hart-an?ref=rss"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-31-06",
+     "title": "Pentagon: China rüstet für Taiwan-Invasion weiter auf",
+     "summary": "Laut Jahresbericht des US-Verteidigungsministeriums baut China seine Fähigkeiten für eine mögliche Invasion Taiwans weiter aus. Die Armee mache erhebliche Fortschritte.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356333/pentagon-sieht-china-f252r-taiwan-invasion-zunehmend-ger252stet?ref=rss"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452387/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wirtschaft",
+   "items": [
+    {
+     "id": "2026-12-31-07",
+     "title": "RBI erhält Schadenersatz von Rasperia: Sondergewinn von 2,57 Mrd. Euro",
+     "summary": "Nach dem Ende des jahrelangen Rechtsstreits mit der russischen Rasperia verbucht die Raiffeisen Bank International einen Sondergewinn von 2,57 Milliarden Euro.",
+     "sources": [
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41587459/rbi-erhaelt-schadenersatz-von-rasperia"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-31-08",
+     "title": "US-Notenbank: Fed-Mitglieder sehen weitere Zinserhöhungen",
+     "summary": "Laut Sitzungsprotokoll rechnen fast alle Fed-Verantwortlichen wegen Inflationssorgen mit weiteren Zinsanhebungen. Einige sind auch für Schritte über 0,25 Prozentpunkte offen.",
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Klima",
+   "items": [
+    {
+     "id": "2026-12-31-09",
+     "title": "Rekord-El-Niño treibt Globaltemperatur wieder über 2 Grad",
+     "summary": "Laut Guardian liegen die globalen Temperaturen wieder mehr als 2 Grad über dem vorindustriellen Niveau. Überschwemmungen, Erdrutsche und Dürren verursachen auf beiden Seiten des Pazifiks schwere Schäden.",
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tech/KI",
+   "items": [
+    {
+     "id": "2026-12-31-10",
+     "title": "Google bestätigt Diebstahl von Code zweier Gemini-4-Modelle",
+     "summary": "Über Weihnachten erbeutete ein Angreifer Code der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon, vermutlich über Zugangsdaten eines Mitarbeiters. Unklar ist, ob auch Modellgewichte gestohlen wurden. Es gibt Sorgen, dass Sicherheitsvorkehrungen der Modelle entfernt werden könnten.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356349/google-bestaetigt-diebstahl-von-gemini-4-code-brisante-frage-bleibt-offen?ref=rss"
+      },
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-31-11",
+     "title": "Snap legt US-Jugendschutzklagen für bis zu 500 Mio. Dollar bei",
+     "summary": "Snap zahlt bis zu 500 Millionen Dollar, um Klagen zu beenden, die der App vorwerfen, junge Nutzer süchtig zu machen. Zudem sind neue Funktionen wie tägliche Bildschirmzeit-Limits für Teenager vorgesehen.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356445/snap-legt-us-streit-252ber-jugendschutz-f252r-bis-zu-500-mio-dollar-bei?ref=rss"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "IT-Security",
+   "items": [
+    {
+     "id": "2026-12-31-12",
+     "title": "Beispiellose Cyberangriffswelle auf Frankreich",
+     "summary": "Die Website der Nationalversammlung wurde gekapert, auch die Seite zu den Parlamentswahlen war betroffen. Premier Lecornu spricht von Angriffen „beispielloser Intensität“ und macht KI verantwortlich, die Attacken im industriellen Maßstab ermögliche.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356443/premier-gro223e-welle-von-cyberangriffen-trifft-frankreich?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41587238/welle-von-cyberangriffen-trifft-frankreich"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-31-13",
+     "title": "Hackerangriffe auf Banken in Europa und China",
+     "summary": "Banken in Belgien, den Niederlanden, Hamburg, Malta und China sind betroffen, Online-Zugänge bleiben teils gesperrt. Chinas Großbanken prüfen Firmenzahlungen wieder manuell, nachdem einige Unternehmen Millionen Yuan verloren haben sollen. Der Bafin-Chef warnt vor gefährlicheren Angriffen.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356414/hackerangriffe-belgische-und-niederl228ndische-banken-schr228nken-dienste-weiter-ein?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41586833/hackerangriffe-machen-banken-von-belgien-bis-china-zu-schaffen"
+      },
+      {
+       "name": "heise Security",
+       "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-31-14",
+     "title": "US-Behörden nennen vier kryptografische Algorithmen zum Ersetzen",
+     "summary": "Die NSA und weitere Sicherheitsbehörden nennen konkret vier verwundbare kryptografische Algorithmen, die Organisationen jetzt ersetzen sollten.",
+     "sources": [
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wissenschaft",
+   "items": [
+    {
+     "id": "2026-12-31-15",
+     "title": "KI-gestützte Mathematik: Neues Konzept „Arithmetic Tensor Geometry“",
+     "summary": "Ein mit KI erstelltes Konzept gilt als bedeutendste mathematische Entdeckung des Jahres, obwohl es kaum jemand versteht. Die Presse berichtet zudem von einem starken Jahresende der Mathematik mithilfe von KI.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356362/die-groesste-mathe-entdeckung-2026-die-niemand-versteht-arithmetic-tensor-geometry?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41578724/mathematik-revolution-mit-ki-ein-ganz-neuer-blick-auf-die-zahlen",
+       "paywall": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nahost",
+   "items": [
+    {
+     "id": "2026-12-31-16",
+     "title": "Huthis greifen saudische Ölanlagen an",
+     "summary": "Die jemenitischen Huthi-Rebellen melden Angriffe auf Häfen, einen Flughafen und ein Kraftwerk in Saudi-Arabien und drohen der Schifffahrt im Roten Meer. Ein Öltanker wurde bei einer Raffinerie getroffen.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356331/houthi-rebellen-greifen-saudische-214lanlagen-an-und-drohen-schifffahrt?ref=rss"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452407/"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-31-17",
+     "title": "Israel greift Bus im Libanon an – erster Angriff im Norden seit Juni",
+     "summary": "Eine israelische Drohne traf in Tripoli einen Bus mit syrischen Kennzeichen; Israel spricht von einer Waffenlieferung für die Hisbollah. Die libanesische Armee fand nach eigenen Angaben keine Waffen.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356451/israel-greift-bus-im-libanon-an-und-spricht-von-waffenlieferung?ref=rss"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "USA",
+   "items": [
+    {
+     "id": "2026-12-31-18",
+     "title": "Kuba: Trump spricht von „guten Gesprächen“, Havanna widerspricht",
+     "summary": "Nach dem US-Militärschlag in Havanna betont Trump „äußerst gute Gespräche“ mit kubanischen Vertretern. Kuba bestreitet formelle Verhandlungen, Präsident Díaz-Canel will sich nicht unterwerfen. Die deutsche Bundesregierung zweifelt inzwischen deutlicher an der Völkerrechtskonformität des Angriffs.",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452363/"
+      },
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/ausland/kuba-washington-konflikte-kein-formeller-dialog-100.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-31-19",
+     "title": "Trump erwägt laut Bericht neue Angriffe auf Iran",
+     "summary": "Die US-Regierung ist laut Guardian vom zehnmonatigen Konflikt frustriert und erwägt neue Angriffe, möglicherweise vor dem Wechsel der Mehrheit im Kongress. In der Straße von Hormuz geraten weiter Tanker in Brand.",
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "id": "2026-12-31-20",
+     "title": "Schwerer Wintersturm trifft Kalifornien",
+     "summary": "Starkregen, Überflutungen und Schnee verursachen Stromausfälle und Evakuierungen; Yosemite wurde gesperrt. Die Rose Parade wurde erstmals in ihrer Geschichte wegen des Wetters verschoben.",
+     "sources": [
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
