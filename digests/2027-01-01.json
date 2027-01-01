@@ -1,0 +1,388 @@
+{
+ "date": "2027-01-01",
+ "title": "Morgen-Digest · Freitag, 1. Jänner 2027",
+ "generated": "2027-01-01T06:06+01:00",
+ "intro": "Zum Jahresbeginn überschatten Spannungen zwischen den USA und dem Iran sowie die Folgen des US-Angriffs auf Kuba die Nachrichtenlage; Trump setzt neue Zölle und ein Importverbot für chinesische Autos in Kraft. In der Ukraine hält die zweitägige Neujahrswaffenruhe vorerst, und Österreich übernimmt einen Sitz im UNO-Sicherheitsrat.",
+ "topics": [
+  {
+   "name": "Innenpolitik",
+   "items": [
+    {
+     "id": "2027-01-01-01",
+     "title": "Österreich ab 2027 im UNO-Sicherheitsrat, OSZE-Vorsitz 2029",
+     "summary": "Österreich ist seit 1. Jänner für zwei Jahre nicht-ständiges Mitglied des UNO-Sicherheitsrats. Zudem steht die Abfolge der OSZE-Vorsitze fest: Nach Norwegen und Aserbaidschan übernimmt Österreich 2029 den Vorsitz, danach folgt Armenien.",
+     "sources": [
+      {
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/politik/weltpolitik/oesterreich-nicht-staendiges-mitglied-im-uno-sicherheitsrat-art-691967",
+       "paywall": true
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356502/vier-laender-teilen-sich-den-osze-vorsitz?ref=rss"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-01-02",
+     "title": "Wertekurse: Integrationsministerin kritisiert hohe Abbruchquote",
+     "summary": "Ministerin Bauer hält die Abbruchquote bei Deutsch- und Wertekursen für zu hoch. Laut Integrationsministerium bleibt jeder vierte Platz in einem Wertekurs unentschuldigt leer; ab 2027 wird der Kursbesuch durch das novellierte Integrationsgesetz Pflicht.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356402/ministerin-bauer-kritisiert-abbruchquote-bei-deutsch-und-wertekursen-als-zu-hoch?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41585844/integration-jeder-vierte-platz-in-einem-wertekurs-bleibt-unentschuldigt-frei",
+       "paywall": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "EU",
+   "items": [
+    {
+     "id": "2027-01-01-03",
+     "title": "Litauen übernimmt EU-Ratspräsidentschaft",
+     "summary": "Litauen führt turnusmäßig seit dem Jahreswechsel den Vorsitz im Rat der EU. Das Motto lautet „Einigkeit in Aktion, Aktion in Einigkeit“.",
+     "sources": [
+      {
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/politik/weltpolitik/litauen-uebernimmt-eu-ratspraesidentschaft-art-691966",
+       "paywall": true
+      }
+     ]
+    },
+    {
+     "id": "2027-01-01-04",
+     "title": "EU-Verbot für russisches Flüssiggas in Kraft",
+     "summary": "Das EU-Verbot für russisches LNG gilt nun, während die Spannungen mit den USA und Katar zunehmen. Die Wintergasvorräte der EU sind laut Bericht so niedrig wie seit Jahren nicht.",
+     "sources": [
+      {
+       "name": "Rapporteur (ex-Euractiv)",
+       "url": "https://www.rapporteur.com/news/eu-bans-russian-lng-as-tension-with-us-qatar-rises/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Welt",
+   "items": [
+    {
+     "id": "2027-01-01-05",
+     "title": "Ukraine: Neujahrswaffenruhe hält bei gegenseitigen Vorwürfen",
+     "summary": "Die 48-stündige Waffenruhe gilt weitgehend, beide Seiten werfen einander aber Verstöße vor; Kiew meldet drei Tote. Russland und die Ukraine tauschten zudem je 350 Kriegsgefangene aus, Teil des bisher größten Austauschs mit mehr als 3.400 Ukrainern und Russen.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/jetzt/livebericht/3000000356449/zweitaegige-waffenruhe-in-kraft-getreten?ref=rss"
+      },
+      {
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/politik/weltpolitik/kiew-und-moskau-melden-verstoesse-gegen-feuerpause-zu-neujahr-art-691896",
+       "paywall": true
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-01-06",
+     "title": "Lawine in Kaschmir: Mehr als 60 Tote, weitere Vermisste",
+     "summary": "Im indisch verwalteten Gurez-Tal verschüttete eine Lawine ein Dorf; je nach Quelle wurden 31 bis 65 Todesopfer gemeldet, rund 60 Menschen gelten als vermisst. Extremes Wetter erschwert die Bergung, Anwohner protestieren für eine schnellere Rettung.",
+     "sources": [
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41588592/grosse-tragoedie-mindestens-31-tote-durch-lawine-in-kaschmir"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-01-07",
+     "title": "Ungarn: Neunjähriges Roma-Mädchen erschossen",
+     "summary": "Ein 56-jähriger Verdächtiger, der zuvor rassistische Drohungen auf Facebook verbreitet haben soll, wurde am Tatort festgenommen. Premier Péter Magyar brach seinen Urlaub in Österreich ab und reiste zum Tatort.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356484/neunj228hriges-roma-m228dchen-get246tet-magyar-unterbrach-skiurlaub?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41588613/magyar-unterbricht-oesterreich-urlaub"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wirtschaft",
+   "items": [
+    {
+     "id": "2027-01-01-08",
+     "title": "Neue US-Zölle auf Kupfer und kanadische Autos",
+     "summary": "Seit 1. Jänner gilt ein Zoll von 15 Prozent auf raffiniertes Kupfer, 2028 soll er auf 30 Prozent steigen; der Kupferpreis legte um bis zu neun Prozent zu. Die Zölle auf Autos und Autoteile aus Kanada steigen von 25 auf 35 Prozent.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356474/trump-verh228ngt-z246lle-auf-kupfer-preise-schnellen-hoch?ref=rss"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41587832/trump-verhaengt-neuen-zoll"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-01-09",
+     "title": "Ölpreis springt nach Berichten über mögliche Iran-Angriffe",
+     "summary": "Der Ölpreis stieg um mehr als fünf Prozent, Brent liegt damit im Jahresverlauf etwa 45 Prozent im Plus. Die US-Börsen schlossen im Minus, der Dow Jones verlor 0,9 Prozent; belastend wirkten die Sorge vor einer Eskalation im Nahen Osten und mögliche Zinserhöhungen.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356503/us-boersen-schliessen-im-minus?ref=rss"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Klima",
+   "items": [
+    {
+     "id": "2027-01-01-10",
+     "title": "Schwerer Sturm in Südkalifornien: Rose Parade erstmals verschoben",
+     "summary": "Starkregen, Tornado und Überschwemmungsgefahr treffen Südkalifornien, Evakuierungsanordnungen wurden erlassen. Über 35.000 Haushalte waren ohne Strom, erstmals in der Geschichte wurde die Neujahrsparade in Pasadena verschoben.",
+     "sources": [
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41587815/neujahrsparade-wegen-schwerer-unwetter-verschoben"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tech/KI",
+   "items": [
+    {
+     "id": "2027-01-01-11",
+     "title": "Niederländisches Gericht verbietet Meta-Datenbrillen",
+     "summary": "Ein Gericht in den Niederlanden hat Metas Smart Glasses aus Datenschutzgründen verboten.",
+     "sources": [
+      {
+       "name": "Schneier on Security",
+       "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "IT-Security",
+   "items": [
+    {
+     "id": "2027-01-01-12",
+     "title": "Frankreich: Staatliche Webseiten nach Hackerangriffen vom Netz",
+     "summary": "Die französische Regierung nahm die Steuerwebseite und das Portal für Ausweise, Pässe und Führerscheine vorsorglich offline, nachdem Nutzerdaten betroffen waren. Auch bei der Webseite der Nationalversammlung wurden Daten abgegriffen, womöglich personenbezogene.",
+     "sources": [
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/france-cyberattacks-website-offline"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach"
+      },
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-01-13",
+     "title": "NIST zieht Aus für P-256 und Ed25519 auf Ende 2027 vor",
+     "summary": "Nach einer ersten Liste Anfang Dezember stufen US-Behörden nun ein, welche Verfahren zuerst abgelöst werden müssen. Die NSA nennt auch die weitverbreitete P-256-Kurve als anfällig und verweist auf die Sorge vor KI-gestützten Angriffen.",
+     "sources": [
+      {
+       "name": "heise Security",
+       "url": "https://www.heise.de/news/Post-Quanten-Migration-US-Behoerden-legen-Reihenfolge-und-Fristen-fest-11573969.html"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356459/nsa-benennt-anf228llige-verschl252sselungen-sorge-vor-ki-angriffen?ref=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wissenschaft",
+   "items": [
+    {
+     "id": "2027-01-01-14",
+     "title": "KI-Zitate in Studien: Viele erfundene Personen",
+     "summary": "Eine neue Studie findet in wissenschaftlichen Arbeiten, die KI zitiert, viele Halluzinationen – darunter erfundene Personen oder unbeteiligte Männer. Die Forschenden zeigen sich über die Menge „schockiert“.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356344/ki-zitiert-bei-wissenschaftlichen-arbeiten-erfundene-personen-oder-unbeteiligte-maenner?ref=rss"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-01-15",
+     "title": "KI als Motor der Mathematik: Rückblick und Ausblick",
+     "summary": "Die Künstliche Intelligenz sorgte 2026 für den Durchbruch des Jahres in der Mathematik, darunter ein mit KI erstelltes Konzept namens Arithmetic Tensor Geometry. Fachleute sehen darin wohl erst den Anfang für die Forschung 2027.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356111/was-die-ki-der-forschung-2027-bescheren-koennte?ref=rss"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356362/die-groesste-mathe-entdeckung-2026-die-niemand-versteht-arithmetic-tensor-geometry?ref=rss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nahost",
+   "items": [
+    {
+     "id": "2027-01-01-16",
+     "title": "Iran: Trump weist auf kein unmittelbares Bevorstehen neuer Angriffe hin",
+     "summary": "Nach Berichten über Beratungen zu neuen US-Militärschlägen sagte Trump, es sei „nichts unmittelbar bevorstehend“. Teheran erklärte, „locked and loaded“ zu sein; regionale Vermittlungsbemühungen nehmen zu.",
+     "sources": [
+      {
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/politik/weltpolitik/trump-keine-baldigen-iran-angriffe-art-691972",
+       "paywall": true
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-01-17",
+     "title": "Israel setzt „Friedensrat“ Frist zur Hamas-Entwaffnung",
+     "summary": "Der neue Verteidigungsminister Avigdor Liberman gab dem von Trump geleiteten „Friedensrat“ bis Mitte April Zeit, die Hamas zu entwaffnen. Israels Sicherheitskabinett tagt zudem wegen der Spannungen mit dem Iran.",
+     "sources": [
+      {
+       "name": "Salzburger Nachrichten",
+       "url": "https://www.sn.at/politik/weltpolitik/israel-setzt-trumps-friedensrat-frist-zu-hamas-entwaffnung-art-691968",
+       "paywall": true
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452510/"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356489/erh246hte-bereitschaft-in-israel-wegen-iran-spannungen?ref=rss"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-01-18",
+     "title": "UNIFIL-Mission im Libanon endet nach fast 50 Jahren",
+     "summary": "Das Mandat der UN-Blauhelme, die die Waffenruhe zwischen Israel und dem Libanon überwachten, läuft aus. Für Regierung und Bevölkerung im Südlibanon wächst die Unsicherheit.",
+     "sources": [
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html"
+      },
+      {
+       "name": "SRF",
+       "url": "https://www.srf.ch/news/dialog/uno-abzug-im-libanon-die-letzte-patrouille"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "USA",
+   "items": [
+    {
+     "id": "2027-01-01-19",
+     "title": "Nach US-Angriff auf Kuba: CIA-Bericht widerspricht Trumps Begründung",
+     "summary": "Laut Medienberichten hätten die angeblichen kubanischen Drohnen die USA nicht erreichen können. Kuba bestreitet formelle Verhandlungen mit Washington; die USA raten ihren Bürgern zur Ausreise.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356491/medien-kubas-drohnen-h228tten-usa-laut-cia-nicht-erreicht?ref=rss"
+      },
+      {
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html"
+      },
+      {
+       "name": "ZDFheute",
+       "url": "https://www.zdfheute.de/politik/ausland/kuba-washington-konflikte-kein-formeller-dialog-100.html"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-01-20",
+     "title": "USA setzen Importverbot für chinesische Autos in Kraft",
+     "summary": "Trump unterzeichnete das Gesetz, das chinesischen Herstellern den Verkauf in den USA bis mindestens 2042 verbietet. Peking protestiert scharf und wirft Washington vor, den Begriff der nationalen Sicherheit zu überdehnen.",
+     "sources": [
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41588747/trump-verbietet-chinesische-autos-bis-2042"
+      },
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356477/usa-verbieten-einfuhr-chinesischer-autos-scharfe-kritik-aus-peking?ref=rss"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700?maca=de-rss-de-all-1119-rdf"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
