@@ -1,41 +1,43 @@
 {
- "date": "2027-01-01",
- "title": "Morgen-Digest · Freitag, 1. Jänner 2027",
- "generated": "2027-01-01T06:06+01:00",
- "intro": "Zum Jahresbeginn überschatten Spannungen zwischen den USA und dem Iran sowie die Folgen des US-Angriffs auf Kuba die Nachrichtenlage; Trump setzt neue Zölle und ein Importverbot für chinesische Autos in Kraft. In der Ukraine hält die zweitägige Neujahrswaffenruhe vorerst, und Österreich übernimmt einen Sitz im UNO-Sicherheitsrat.",
+ "date": "2027-01-02",
+ "title": "Morgen-Digest · Samstag, 2. Jänner 2027",
+ "generated": "2027-01-02T06:06+01:00",
+ "intro": "Die USA und Israel haben den Iran in der Nacht auf Samstag erneut massiv angegriffen; Trump hält den Tod des obersten Führers Modschtaba Chamenei für möglich. Dazu: Sturm „Eric“ zieht über Mitteleuropa, die Neujahrswaffenruhe in der Ukraine ist vorbei, und in Kaschmir sucht man nach einer Lawine nach Verschütteten.",
  "topics": [
   {
    "name": "Innenpolitik",
    "items": [
     {
-     "id": "2027-01-01-01",
-     "title": "Österreich ab 2027 im UNO-Sicherheitsrat, OSZE-Vorsitz 2029",
-     "summary": "Österreich ist seit 1. Jänner für zwei Jahre nicht-ständiges Mitglied des UNO-Sicherheitsrats. Zudem steht die Abfolge der OSZE-Vorsitze fest: Nach Norwegen und Aserbaidschan übernimmt Österreich 2029 den Vorsitz, danach folgt Armenien.",
+     "id": "2027-01-02-01",
+     "title": "Van der Bellen wirbt in Neujahrsrede für Zusammenhalt der Generationen",
+     "summary": "Bundespräsident Alexander Van der Bellen hat in seiner TV-Ansprache zum Jahreswechsel zu gegenseitigem Zuhören und Fairness aufgerufen. Man müsse einander nicht in allem recht geben, aber offen füreinander bleiben. Er stellte den Generationenkonflikt ins Zentrum und wandte sich gegen Vereinfachungen.",
      "sources": [
       {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/politik/weltpolitik/oesterreich-nicht-staendiges-mitglied-im-uno-sicherheitsrat-art-691967",
-       "paywall": true
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356515/bundespraesident-van-der-bellen-appelliert-an-verstaendnis-zwischen-generationen?ref=rss"
       },
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356502/vier-laender-teilen-sich-den-osze-vorsitz?ref=rss"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452544/"
+      },
+      {
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41589109/bundespraesident-macht-generationenkonflikt-zum-thema-seiner-neujahrsansprache"
       }
      ]
     },
     {
-     "id": "2027-01-01-02",
-     "title": "Wertekurse: Integrationsministerin kritisiert hohe Abbruchquote",
-     "summary": "Ministerin Bauer hält die Abbruchquote bei Deutsch- und Wertekursen für zu hoch. Laut Integrationsministerium bleibt jeder vierte Platz in einem Wertekurs unentschuldigt leer; ab 2027 wird der Kursbesuch durch das novellierte Integrationsgesetz Pflicht.",
+     "id": "2027-01-02-02",
+     "title": "Parteien legen Vermögensbilanz vor – nur die ÖVP im Minus",
+     "summary": "Die Parteien haben ihre Vermögensbilanzen eingereicht, der Rechnungshof prüft sie nun. Nur die ÖVP weist ein negatives Ergebnis aus, die FPÖ steigerte ihr Reinvermögen besonders deutlich.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356402/ministerin-bauer-kritisiert-abbruchquote-bei-deutsch-und-wertekursen-als-zu-hoch?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000356536/parteien-legten-verm246gensbilanz-vor-nur-214vp-im-minus?ref=rss"
       },
       {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41585844/integration-jeder-vierte-platz-in-einem-wertekurs-bleibt-unentschuldigt-frei",
-       "paywall": true
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452556/"
       }
      ]
     }
@@ -45,25 +47,32 @@
    "name": "EU",
    "items": [
     {
-     "id": "2027-01-01-03",
-     "title": "Litauen übernimmt EU-Ratspräsidentschaft",
-     "summary": "Litauen führt turnusmäßig seit dem Jahreswechsel den Vorsitz im Rat der EU. Das Motto lautet „Einigkeit in Aktion, Aktion in Einigkeit“.",
+     "id": "2027-01-02-03",
+     "title": "EU-Importverbot für russisches Flüssiggas ist in Kraft",
+     "summary": "Seit dem Jahreswechsel darf kein LNG aus Russland mehr in die EU eingeführt werden. Die EU will damit ihre Energieabhängigkeit verringern und Moskau Einnahmen entziehen. Die Gasspeicher sind laut Bericht so niedrig wie seit Jahren nicht, zudem wächst der Streit mit den USA und Katar.",
      "sources": [
       {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/politik/weltpolitik/litauen-uebernimmt-eu-ratspraesidentschaft-art-691966",
-       "paywall": true
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/eu-importverbot-für-russisches-flüssigerdgas-in-kraft/a-80330504?maca=de-rss-de-all-1119-rdf"
+      },
+      {
+       "name": "Rapporteur (ex-Euractiv)",
+       "url": "https://www.rapporteur.com/news/eu-bans-russian-lng-as-tension-with-us-qatar-rises/"
       }
      ]
     },
     {
-     "id": "2027-01-01-04",
-     "title": "EU-Verbot für russisches Flüssiggas in Kraft",
-     "summary": "Das EU-Verbot für russisches LNG gilt nun, während die Spannungen mit den USA und Katar zunehmen. Die Wintergasvorräte der EU sind laut Bericht so niedrig wie seit Jahren nicht.",
+     "id": "2027-01-02-04",
+     "title": "EU-Indonesien-Freihandelsabkommen tritt in Kraft",
+     "summary": "Bereits 80 Prozent der Zolltarife sind aufgehoben. Bis 2040 wird ein Anstieg der EU-Exporte nach Indonesien um 40 Prozent erwartet.",
      "sources": [
       {
-       "name": "Rapporteur (ex-Euractiv)",
-       "url": "https://www.rapporteur.com/news/eu-bans-russian-lng-as-tension-with-us-qatar-rises/"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356532/eu-indonesien-freihandelsabkommen-in-kraft-getreten?ref=rss"
       }
      ]
     }
@@ -73,60 +82,40 @@
    "name": "Welt",
    "items": [
     {
-     "id": "2027-01-01-05",
-     "title": "Ukraine: Neujahrswaffenruhe hält bei gegenseitigen Vorwürfen",
-     "summary": "Die 48-stündige Waffenruhe gilt weitgehend, beide Seiten werfen einander aber Verstöße vor; Kiew meldet drei Tote. Russland und die Ukraine tauschten zudem je 350 Kriegsgefangene aus, Teil des bisher größten Austauschs mit mehr als 3.400 Ukrainern und Russen.",
+     "id": "2027-01-02-05",
+     "title": "Neujahrswaffenruhe in der Ukraine beendet, Luftalarm im ganzen Land",
+     "summary": "Die Waffenruhe zwischen Russland und der Ukraine ist offiziell ausgelaufen, kurz danach gab es wieder Raketenalarm. Laut Kiew wurden während der Feuerpause sechs Zivilisten getötet und mindestens 15 verletzt. Beide Seiten werfen einander tausende Verstöße vor.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/jetzt/livebericht/3000000356449/zweitaegige-waffenruhe-in-kraft-getreten?ref=rss"
+       "url": "https://www.derstandard.at/jetzt/livebericht/3000000356505/selenskyj-erste-gripen-kampfjets-aus-schweden-im-februar?ref=rss"
       },
       {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/politik/weltpolitik/kiew-und-moskau-melden-verstoesse-gegen-feuerpause-zu-neujahr-art-691896",
-       "paywall": true
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452585/"
       },
       {
-       "name": "France 24",
-       "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html"
       }
      ]
     },
     {
-     "id": "2027-01-01-06",
-     "title": "Lawine in Kaschmir: Mehr als 60 Tote, weitere Vermisste",
-     "summary": "Im indisch verwalteten Gurez-Tal verschüttete eine Lawine ein Dorf; je nach Quelle wurden 31 bis 65 Todesopfer gemeldet, rund 60 Menschen gelten als vermisst. Extremes Wetter erschwert die Bergung, Anwohner protestieren für eine schnellere Rettung.",
+     "id": "2027-01-02-06",
+     "title": "Kaschmir: Lawine verschüttet Dorf, mindestens 72 Tote",
+     "summary": "In Indisch-Kaschmir hat eine Lawine ein Dorf unter sich begraben und blieb tagelang unentdeckt. Die Zahl der Toten liegt bei mindestens 72, einige Menschen werden noch vermisst. Tiefer Schnee und Frost behindern die Rettungsarbeiten.",
      "sources": [
-      {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41588592/grosse-tragoedie-mindestens-31-tote-durch-lawine-in-kaschmir"
-      },
       {
        "name": "BBC",
        "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
       },
       {
        "name": "France 24",
-       "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
-      }
-     ]
-    },
-    {
-     "id": "2027-01-01-07",
-     "title": "Ungarn: Neunjähriges Roma-Mädchen erschossen",
-     "summary": "Ein 56-jähriger Verdächtiger, der zuvor rassistische Drohungen auf Facebook verbreitet haben soll, wurde am Tatort festgenommen. Premier Péter Magyar brach seinen Urlaub in Österreich ab und reiste zum Tatort.",
-     "sources": [
-      {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356484/neunj228hriges-roma-m228dchen-get246tet-magyar-unterbrach-skiurlaub?ref=rss"
-      },
-      {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41588613/magyar-unterbricht-oesterreich-urlaub"
+       "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days"
       },
       {
        "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed"
+       "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
       }
      ]
     }
@@ -136,36 +125,33 @@
    "name": "Wirtschaft",
    "items": [
     {
-     "id": "2027-01-01-08",
-     "title": "Neue US-Zölle auf Kupfer und kanadische Autos",
-     "summary": "Seit 1. Jänner gilt ein Zoll von 15 Prozent auf raffiniertes Kupfer, 2028 soll er auf 30 Prozent steigen; der Kupferpreis legte um bis zu neun Prozent zu. Die Zölle auf Autos und Autoteile aus Kanada steigen von 25 auf 35 Prozent.",
+     "id": "2027-01-02-07",
+     "title": "USA erhöhen Zölle auf Autos aus Kanada auf 35 Prozent",
+     "summary": "Die US-Regierung hebt die Einfuhrzölle auf kanadische Autos und Autoteile von 25 auf 35 Prozent an. Kanadas Premier Carney droht mit Gegenmaßnahmen, Trump deutet aber eine Einigung an. Experten warnen vor Störungen in der nordamerikanischen Autoindustrie.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356474/trump-verh228ngt-z246lle-auf-kupfer-preise-schnellen-hoch?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000356509/usa-k252ndigen-35-prozent-zoll-auf-autos-aus-kanada-an?ref=rss"
       },
       {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41587832/trump-verhaengt-neuen-zoll"
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html"
       },
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
       }
      ]
     },
     {
-     "id": "2027-01-01-09",
-     "title": "Ölpreis springt nach Berichten über mögliche Iran-Angriffe",
-     "summary": "Der Ölpreis stieg um mehr als fünf Prozent, Brent liegt damit im Jahresverlauf etwa 45 Prozent im Plus. Die US-Börsen schlossen im Minus, der Dow Jones verlor 0,9 Prozent; belastend wirkten die Sorge vor einer Eskalation im Nahen Osten und mögliche Zinserhöhungen.",
+     "id": "2027-01-02-08",
+     "title": "Österreich öffnet den Glücksspielmarkt",
+     "summary": "Mit 1. Jänner 2027 fällt das Glücksspielmonopol, auch Online-Glücksspiellizenzen können nun erworben werden. Als Ziel werden Einnahmen von 850 Millionen Euro genannt.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356503/us-boersen-schliessen-im-minus?ref=rss"
-      },
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41589100/850-millionen-euro-als-ziel-oesterreich-oeffnet-seinen-gluecksspielmarkt",
+       "paywall": true
       }
      ]
     }
@@ -175,21 +161,21 @@
    "name": "Klima",
    "items": [
     {
-     "id": "2027-01-01-10",
-     "title": "Schwerer Sturm in Südkalifornien: Rose Parade erstmals verschoben",
-     "summary": "Starkregen, Tornado und Überschwemmungsgefahr treffen Südkalifornien, Evakuierungsanordnungen wurden erlassen. Über 35.000 Haushalte waren ohne Strom, erstmals in der Geschichte wurde die Neujahrsparade in Pasadena verschoben.",
+     "id": "2027-01-02-09",
+     "title": "Sturm „Eric“: 550.000 Haushalte in Frankreich ohne Strom",
+     "summary": "Das Sturmtief zog über Frankreich, die Schweiz und Deutschland nach Österreich, wo es in Vorarlberg und Tirol zu zahlreichen Feuerwehreinsätzen kam. Die Böen erreichten bis zu 100 km/h, in der Schweiz wurden Straßen gesperrt. In Kalifornien sorgt parallel ein Wintersturm für Überschwemmungen und Stromausfälle.",
      "sources": [
       {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41587815/neujahrsparade-wegen-schwerer-unwetter-verschoben"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356559/sturm-eric-in-frankreich-400000-haushalte-ohne-strom?ref=rss"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452572/"
       },
       {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
       }
      ]
     }
@@ -199,13 +185,32 @@
    "name": "Tech/KI",
    "items": [
     {
-     "id": "2027-01-01-11",
-     "title": "Niederländisches Gericht verbietet Meta-Datenbrillen",
-     "summary": "Ein Gericht in den Niederlanden hat Metas Smart Glasses aus Datenschutzgründen verboten.",
+     "id": "2027-01-02-10",
+     "title": "China will Kontrollverlust bei KI per Gesetz verhindern",
+     "summary": "Ein Gesetzentwurf würde Peking Befugnisse geben, KI-Systeme abzuschalten. Eine verpflichtende unabhängige Sicherheitsprüfung ist nicht vorgesehen. Der Entwurf weckt Hoffnung auf ein Sicherheitsabkommen mit den USA.",
      "sources": [
       {
-       "name": "Schneier on Security",
-       "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html"
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452552/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-02-11",
+     "title": "Griechenland: Social-Media-Verbot für unter 15-Jährige gilt",
+     "summary": "Plattformen wie TikTok, Instagram und Facebook müssen das Alter ihrer Nutzer prüfen. Bei Verstößen drohen hohe Strafen. Ziel sind weniger Mobbing und Abhängigkeit, auch andere europäische Länder verfolgen ähnliche Pläne.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356510/social-media-verbot-f252r-unter-15-j228hrige-in-griechenland-in-kraft?ref=rss"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/griechenland-social-media-verbot-für-kinder-startet/a-80330519?maca=de-rss-de-all-1119-rdf"
       }
      ]
     }
@@ -215,36 +220,43 @@
    "name": "IT-Security",
    "items": [
     {
-     "id": "2027-01-01-12",
-     "title": "Frankreich: Staatliche Webseiten nach Hackerangriffen vom Netz",
-     "summary": "Die französische Regierung nahm die Steuerwebseite und das Portal für Ausweise, Pässe und Führerscheine vorsorglich offline, nachdem Nutzerdaten betroffen waren. Auch bei der Webseite der Nationalversammlung wurden Daten abgegriffen, womöglich personenbezogene.",
+     "id": "2027-01-02-12",
+     "title": "Hacker stehlen Code von zwei Gemini-Modellen von Google",
+     "summary": "Google hat eingeräumt, dass „Kopien von Code“ zweier seiner fortschrittlichsten Gemini-Modelle gestohlen wurden. Es ist der erste derartige Fall; das Ausmaß der Gefahr wird diskutiert.",
      "sources": [
       {
-       "name": "The Record",
-       "url": "https://therecord.media/france-cyberattacks-website-offline"
-      },
-      {
        "name": "France 24",
-       "url": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach"
-      },
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag"
+       "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models"
       }
      ]
     },
     {
-     "id": "2027-01-01-13",
-     "title": "NIST zieht Aus für P-256 und Ed25519 auf Ende 2027 vor",
-     "summary": "Nach einer ersten Liste Anfang Dezember stufen US-Behörden nun ein, welche Verfahren zuerst abgelöst werden müssen. Die NSA nennt auch die weitverbreitete P-256-Kurve als anfällig und verweist auf die Sorge vor KI-gestützten Angriffen.",
+     "id": "2027-01-02-13",
+     "title": "Cyberangriff auf Frankreichs Ausweisbehörde",
+     "summary": "Die französische Behörde für Ausweise und Führerscheine hat ihre Onlinedienste abgeschaltet. Ein Angreifer bietet angeblich 45 GByte erbeutete Daten an.",
      "sources": [
       {
        "name": "heise Security",
-       "url": "https://www.heise.de/news/Post-Quanten-Migration-US-Behoerden-legen-Reihenfolge-und-Fristen-fest-11573969.html"
+       "url": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-02-14",
+     "title": "Angriffe und Vorsichtsmaßnahmen: deutsche Landtage, Banken in Italien und NL",
+     "summary": "Mehrere deutsche Landtage nahmen ihre Webangebote vom Netz, vermutlich nach einem Angriff auf einen gemeinsamen IT-Dienstleister. In Italien und den Niederlanden schränkten Banken ihre Online-Dienste vorsorglich wegen erwarteter Angriffe über die Feiertage ein.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356546/mutma223licher-cyberangriff-auf-mehrere-deutsche-landtage?ref=rss"
       },
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356459/nsa-benennt-anf228llige-verschl252sselungen-sorge-vor-ki-angriffen?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000356541/banken-online-dienste-in-italien-und-niederlanden-eingeschr228nkt?ref=rss"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452570/"
       }
      ]
     }
@@ -254,28 +266,13 @@
    "name": "Wissenschaft",
    "items": [
     {
-     "id": "2027-01-01-14",
-     "title": "KI-Zitate in Studien: Viele erfundene Personen",
-     "summary": "Eine neue Studie findet in wissenschaftlichen Arbeiten, die KI zitiert, viele Halluzinationen – darunter erfundene Personen oder unbeteiligte Männer. Die Forschenden zeigen sich über die Menge „schockiert“.",
+     "id": "2027-01-02-15",
+     "title": "KI entdeckt Atomtestblitz auf Apollo-8-Foto von 1968",
+     "summary": "Auf einer Aufnahme der Apollo-8-Mission vom 27. Dezember 1968 hat eine KI zufällig die Explosion einer chinesischen Wasserstoffbombe entdeckt.",
      "sources": [
       {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356344/ki-zitiert-bei-wissenschaftlichen-arbeiten-erfundene-personen-oder-unbeteiligte-maenner?ref=rss"
-      }
-     ]
-    },
-    {
-     "id": "2027-01-01-15",
-     "title": "KI als Motor der Mathematik: Rückblick und Ausblick",
-     "summary": "Die Künstliche Intelligenz sorgte 2026 für den Durchbruch des Jahres in der Mathematik, darunter ein mit KI erstelltes Konzept namens Arithmetic Tensor Geometry. Fachleute sehen darin wohl erst den Anfang für die Forschung 2027.",
-     "sources": [
-      {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356111/was-die-ki-der-forschung-2027-bescheren-koennte?ref=rss"
-      },
-      {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356362/die-groesste-mathe-entdeckung-2026-die-niemand-versteht-arithmetic-tensor-geometry?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000356174/ki-entdeckt-atomtestblitz-auf-einem-58-jahre-alten-foto-aus-dem-all?ref=rss"
       }
      ]
     }
@@ -285,57 +282,59 @@
    "name": "Nahost",
    "items": [
     {
-     "id": "2027-01-01-16",
-     "title": "Iran: Trump weist auf kein unmittelbares Bevorstehen neuer Angriffe hin",
-     "summary": "Nach Berichten über Beratungen zu neuen US-Militärschlägen sagte Trump, es sei „nichts unmittelbar bevorstehend“. Teheran erklärte, „locked and loaded“ zu sein; regionale Vermittlungsbemühungen nehmen zu.",
+     "id": "2027-01-02-16",
+     "title": "USA und Israel greifen den Iran erneut massiv an",
+     "summary": "Nach Monaten ohne größere Kämpfe haben die USA und Israel in der Nacht auf Samstag wieder Ziele im Iran bombardiert, darunter offenbar den obersten Führer Modschtaba Chamenei. Trump sprach von einer „50:50“-Chance, dass er getötet wurde; der Iran reagierte mit Raketen auf Israel. Großbritannien zog sein Botschaftspersonal aus Teheran ab.",
      "sources": [
       {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/politik/weltpolitik/trump-keine-baldigen-iran-angriffe-art-691972",
-       "paywall": true
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
-      },
-      {
-       "name": "BBC",
-       "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "id": "2027-01-01-17",
-     "title": "Israel setzt „Friedensrat“ Frist zur Hamas-Entwaffnung",
-     "summary": "Der neue Verteidigungsminister Avigdor Liberman gab dem von Trump geleiteten „Friedensrat“ bis Mitte April Zeit, die Hamas zu entwaffnen. Israels Sicherheitskabinett tagt zudem wegen der Spannungen mit dem Iran.",
-     "sources": [
-      {
-       "name": "Salzburger Nachrichten",
-       "url": "https://www.sn.at/politik/weltpolitik/israel-setzt-trumps-friedensrat-frist-zu-hamas-entwaffnung-art-691968",
-       "paywall": true
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356566/usa-und-israel-starten-erneut-massive-angriffe-auf-den-iran-trump-warnt-tehera?ref=rss"
       },
       {
        "name": "ORF",
-       "url": "https://orf.at/stories/3452510/"
+       "url": "https://orf.at/stories/3452590/"
       },
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356489/erh246hte-bereitschaft-in-israel-wegen-iran-spannungen?ref=rss"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss"
       }
      ]
     },
     {
-     "id": "2027-01-01-18",
-     "title": "UNIFIL-Mission im Libanon endet nach fast 50 Jahren",
-     "summary": "Das Mandat der UN-Blauhelme, die die Waffenruhe zwischen Israel und dem Libanon überwachten, läuft aus. Für Regierung und Bevölkerung im Südlibanon wächst die Unsicherheit.",
+     "id": "2027-01-02-17",
+     "title": "Israelische Angriffe in Gaza töten mindestens 18 Menschen",
+     "summary": "Trotz der seit Oktober 2025 geltenden Waffenruhe kamen laut Hamas mindestens 18 Menschen ums Leben, darunter zwei Kinder, der Zivilschutz nennt 20 Tote. Seit Amtsantritt von Ministerpräsident Gadi Eisenkot greift Israels Armee fast täglich an.",
      "sources": [
       {
-       "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356517/nahost-pal228stinenser-neun-tote-bei-israelischen-angriffen-in-gaza?ref=rss"
       },
       {
-       "name": "SRF",
-       "url": "https://www.srf.ch/news/dialog/uno-abzug-im-libanon-die-letzte-patrouille"
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41589368/zahlreiche-tote-bei-neuen-angriffen-israels-in-gaza"
+      },
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "id": "2027-01-02-18",
+     "title": "UNIFIL beginnt „geordneten Rückzug“ aus dem Libanon",
+     "summary": "Das Mandat der UNO-Blauhelmmission ist nach fast 50 Jahren ausgelaufen. Das Bundesheer war zuletzt mit knapp 180 Personen beteiligt. Befürchtet wird ein Sicherheitsvakuum im Süden des Landes.",
+     "sources": [
+      {
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356557/blauhelm-mission-unifil-beginnt-geordneten-r252ckzug-aus-dem-libanon?ref=rss"
+      },
+      {
+       "name": "ORF",
+       "url": "https://orf.at/stories/3452573/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
       }
      ]
     }
@@ -345,40 +344,40 @@
    "name": "USA",
    "items": [
     {
-     "id": "2027-01-01-19",
-     "title": "Nach US-Angriff auf Kuba: CIA-Bericht widerspricht Trumps Begründung",
-     "summary": "Laut Medienberichten hätten die angeblichen kubanischen Drohnen die USA nicht erreichen können. Kuba bestreitet formelle Verhandlungen mit Washington; die USA raten ihren Bürgern zur Ausreise.",
+     "id": "2027-01-02-19",
+     "title": "Trump schließt Bodentruppen in Kuba nicht aus",
+     "summary": "Für einen Machtwechsel seien „alle Optionen offen“, sagt Trump nach dem US-Angriff auf Kuba. Laut „Wall Street Journal“ bereiten die USA eine mögliche zweite Angriffswelle vor. Raúl Castro zeigte sich in seiner Neujahrsbotschaft zuversichtlich.",
      "sources": [
       {
-       "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356491/medien-kubas-drohnen-h228tten-usa-laut-cia-nicht-erreicht?ref=rss"
+       "name": "Die Presse",
+       "url": "https://www.diepresse.com/41589390/trump-haelt-einsatz-von-bodentruppen-in-kuba-fuer-moeglich"
       },
       {
-       "name": "Tagesschau",
-       "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html"
+       "name": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356558/us-bericht-china-und-russland-unterst252tzen-kuba-bei-drohnen-entwicklung?ref=rss"
       },
       {
        "name": "ZDFheute",
-       "url": "https://www.zdfheute.de/politik/ausland/kuba-washington-konflikte-kein-formeller-dialog-100.html"
+       "url": "https://www.zdfheute.de/politik/ausland/trump-kuba-castro-100.html"
       }
      ]
     },
     {
-     "id": "2027-01-01-20",
-     "title": "USA setzen Importverbot für chinesische Autos in Kraft",
-     "summary": "Trump unterzeichnete das Gesetz, das chinesischen Herstellern den Verkauf in den USA bis mindestens 2042 verbietet. Peking protestiert scharf und wirft Washington vor, den Begriff der nationalen Sicherheit zu überdehnen.",
+     "id": "2027-01-02-20",
+     "title": "Kaliforniens Höchstgericht stoppt Newsoms Umwandlung von Todesurteilen",
+     "summary": "Gouverneur Gavin Newsom hatte 167 Todesurteile in Haftstrafen umgewandelt. Das Oberste Gericht des Bundesstaats blockierte die Massenumwandlung, Newsom reichte den Antrag für alle 548 Verurteilten erneut ein.",
      "sources": [
       {
-       "name": "Die Presse",
-       "url": "https://www.diepresse.com/41588747/trump-verbietet-chinesische-autos-bis-2042"
-      },
-      {
        "name": "Der Standard",
-       "url": "https://www.derstandard.at/story/3000000356477/usa-verbieten-einfuhr-chinesischer-autos-scharfe-kritik-aus-peking?ref=rss"
+       "url": "https://www.derstandard.at/story/3000000356519/kalifornien-oberstes-gericht-kippt-umwandlung-hunderter-todesurteile?ref=rss"
       },
       {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700?maca=de-rss-de-all-1119-rdf"
+       "name": "Tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/usa-kalifornien-todesstrafe-umwandlung-100.html"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row"
       }
      ]
     }
